@@ -8,7 +8,7 @@ from datetime import datetime
 import hashlib
 import json
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import platform
 import re
 import shutil
@@ -67,6 +67,41 @@ def sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def prepare_v4_data(output):
+    """Rebase the two frozen v4 lists to this checkout, without changing the archived export."""
+    cfg = yaml.safe_load(DATA.read_text(encoding="utf-8-sig"))
+    if cfg["names"] != {0: "diffraction_ring", 1: "dark_spot"}:
+        raise ValueError("Unexpected v4 class order")
+    old_root = PurePosixPath(cfg["path"].replace("\\", "/")).parent
+    root = DATA.parent.parent
+    parents = json.loads((DATA.parent / "manifest.json").read_text(encoding="utf-8-sig"))["scenes"]
+    output = output.resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    for split in ("train", "val"):
+        source = DATA.parent / cfg[split]
+        entries = source.read_text(encoding="utf-8-sig").splitlines()
+        paths = []
+        for entry in entries:
+            if not entry.strip():
+                continue
+            relative = PurePosixPath(entry.strip().replace("\\", "/")).relative_to(old_root)
+            image = (root / relative).resolve()
+            if not image.is_relative_to(root) or image.parts[-3:-1] != ("images", split):
+                raise ValueError(f"Invalid {split} path: {entry}")
+            paths.append(image)
+        expected = {Path(p["image"].replace("\\", "/")).stem for p in parents if p["split"] == split}
+        actual = {re.sub(r"_x\d+_y\d+$", "", p.stem) if split == "train" else p.stem for p in paths}
+        if actual != expected:
+            raise ValueError(f"{split} parents differ from the frozen v4 split: {actual ^ expected}")
+        listing = output / f"{split}.txt"
+        listing.write_text("".join(f"{p.as_posix()}\n" for p in paths), encoding="utf-8")
+        cfg[split] = listing.name
+    cfg["path"] = output.as_posix()
+    data = output / "data.yaml"
+    data.write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
+    return data
+
+
 def audit_data(data_file):
     cfg = yaml.safe_load(data_file.read_text(encoding="utf-8-sig"))
     base = Path(cfg["path"])
@@ -79,12 +114,16 @@ def audit_data(data_file):
         if len(images) != expected_count or len(set(images)) != len(images):
             raise ValueError(f"Unexpected or duplicate {split} image entries: {len(images)}")
         parent_ids, counts, empty = set(), Counter(), 0
+        digest = hashlib.sha256()
         for image in images:
             with Image.open(image) as pixels:
                 if pixels.size != (expected_size, expected_size):
                     raise ValueError(f"Unexpected image size: {image}: {pixels.size}")
                 pixels.verify()
-            label = Path(image.as_posix().replace("/images/", "/labels/")).with_suffix(".txt")
+            if image.parent.parent.name != "images":
+                raise ValueError(f"Expected an images/<split> path: {image}")
+            label = image.parents[2] / "labels" / image.parent.name / image.with_suffix(".txt").name
+            digest.update(f"{image.name} {sha256(image)} {sha256(label)}\n".encode())
             lines = label.read_text(encoding="utf-8-sig").splitlines()
             rows = [[float(x) for x in line.split()] for line in lines if line.strip()]
             if not rows:
@@ -106,6 +145,7 @@ def audit_data(data_file):
         report[split] = {"images": len(images), "independent_parents": len(parent_ids),
                          "size": expected_size, "empty_images": empty,
                          "label_counts_in_exported_images": dict(counts),
+                         "content_sha256": digest.hexdigest(),
                          "image_list_sha256": sha256(listing)}
     if parents["train"] & parents["val"]:
         raise ValueError("Parent-scene leakage between train and validation")
@@ -141,20 +181,27 @@ def main(default_model="yolo26n"):
                         help="Pretrained model variant; weights must be cached locally")
     parser.add_argument("--smoke", action="store_true", help="One full epoch on all 603 training tiles")
     parser.add_argument("--check-only", action="store_true")
+    parser.add_argument("--evaluate", action="store_true",
+                        help="Run the v4 development diagnostics on best.pt after successful training")
     parser.add_argument("--epochs", type=int, default=50)
     parser.add_argument("--batch", type=int, default=4)
     parser.add_argument("--device", default="0")
     parser.add_argument("--data", type=Path, default=DATA)
     args = parser.parse_args()
     args.data = args.data.resolve()
+    if args.evaluate and args.data != DATA:
+        parser.error("--evaluate only supports the bundled v4 baseline")
     if args.epochs < 1 or args.batch < 1:
         parser.error("epochs and batch must be positive")
     if args.device != "cpu" and not torch.cuda.is_available():
         raise RuntimeError("CUDA unavailable; review the environment before starting GPU training")
     torch.set_num_threads(4)
-    audit = audit_data(args.data.resolve())
-    stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+    stamp = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     run_name = f"{'smoke' if args.smoke else 'baseline'}_{args.model}_{stamp}"
+    plans_dir = ROOT / "training" / "plans"
+    if args.data == DATA:
+        args.data = prepare_v4_data(plans_dir / run_name)
+    audit = audit_data(args.data)
     weights = ROOT / "training" / "weights" / f"{args.model}.pt"
     if not weights.is_file() or weights.stat().st_size == 0:
         raise FileNotFoundError(f"Local pretrained weights are missing: {weights}")
@@ -171,7 +218,6 @@ def main(default_model="yolo26n"):
         "data_audit": audit,
         "limitations": "Development candidates; full visual sign-off and final held-out test set remain pending."
     }
-    plans_dir = ROOT / "training" / "plans"
     write_json(plans_dir / f"{run_name}.json", plan)
     print(json.dumps(plan, ensure_ascii=False, indent=2), flush=True)
     if args.check_only:
@@ -203,9 +249,15 @@ def main(default_model="yolo26n"):
     )
     actual_run = Path(model.trainer.save_dir)
     plan["output_directory"] = str(actual_run)
+    plan["epochs_completed"] = len((actual_run / "results.csv").read_text().strip().splitlines()) - 1
+    plan["best_weights_sha256"] = sha256(actual_run / "weights" / "best.pt")
     plan["status"] = "completed"
     write_json(actual_run / "run_summary.json", plan)
     print(f"TRAINING COMPLETED: {actual_run}", flush=True)
+    if args.evaluate:
+        from evaluate_baseline import evaluate
+
+        evaluate(actual_run / "weights" / "best.pt", actual_run / "diagnostics", args.device)
 
 
 if __name__ == "__main__":
