@@ -1,5 +1,41 @@
 # YOLO26s 首轮训练入口（同时保留 YOLO26n）
 
+## Linux 运行命令
+
+在本目录中运行，使用已安装 CUDA 版 PyTorch 和配套 torchvision 的环境。
+
+```bash
+python -m pip install 'ultralytics==8.4.12' scipy polars
+bash autodl.sh check
+bash autodl.sh train
+```
+
+仅在需要恢复时使用 `bash autodl.sh resume "$RUN"`。仅重新评估和导出时使用 `bash autodl.sh collect "$RUN"`。RUN 为已有运行目录的绝对路径。结果包保存在本机。
+
+## 轻量定位模块的独立运行命令
+
+在本目录执行。将 WEIGHTS 指向本次训练生成的 best.pt，RUN 为同一次训练的绝对路径。以下脚本单独运行，使用同一批候选框。默认使用 CPU，可为 source_families.py 指定 --device 0。
+
+```bash
+read -r -p '请输入本次训练运行目录的绝对路径 ' RUN
+(
+set -e
+WEIGHTS="${RUN:?缺少运行目录}/weights/best.pt"
+test -f "$WEIGHTS"
+STUDY="$(mktemp -d "$RUN/peak_XXXXXX")"
+CACHE="$STUDY/cache"
+OUT="$STUDY/models"
+python source_families.py --weights "$WEIGHTS" --cache "$CACHE"
+python peak_features.py --cache "$CACHE"
+python peak_head.py --cache "$CACHE" --out "$OUT"
+python peak_evaluation.py calibrate --cache "$CACHE" --out "$OUT"
+python peak_evaluation.py evaluate --cache "$CACHE" --out "$OUT"
+python peak_audit.py --cache "$CACHE" --out "$OUT"
+)
+```
+
+若还需要验证母图复核，可在最后一条命令后加上 `--evaluation "$RUN/diagnostics"`，使用与 WEIGHTS 相同的诊断结果目录。换权重时使用新的 STUDY 目录。
+
 数据版本：现有 v4 的 94 张母图候选集。首轮训练所需的图像、YOLO 标签、母图划分和清单已准备完成。
 
 - 类别：0 = diffraction_ring；1 = dark_spot。划痕不纳入。

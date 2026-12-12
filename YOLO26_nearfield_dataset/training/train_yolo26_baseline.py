@@ -35,6 +35,13 @@ NATIVE_VAL_SIZE = 2048
 class NativeParentTrainer(DetectionTrainer):
     """Keep training at 768 while constructing a separate 2048 validation loader."""
 
+    def check_resume(self, overrides):
+        super().check_resume(overrides)
+        if self.resume:
+            # Resume only the selected run, using the freshly audited local v4 list.
+            self.args.data = str(overrides["data"])
+            self.args.save_dir = str(Path(self.args.resume).resolve().parents[1])
+
     def build_dataset(self, img_path, mode="train", batch=None):
         if mode != "val":
             return super().build_dataset(img_path, mode, batch)
@@ -183,14 +190,22 @@ def main(default_model="yolo26n"):
     parser.add_argument("--check-only", action="store_true")
     parser.add_argument("--evaluate", action="store_true",
                         help="Run the v4 development diagnostics on best.pt after successful training")
+    parser.add_argument("--resume", type=Path, help="Interrupted v4 run's weights/last.pt")
+    parser.add_argument("--bundle", action="store_true", help="Evaluate best.pt and build a local result ZIP")
     parser.add_argument("--epochs", type=int, default=50)
     parser.add_argument("--batch", type=int, default=4)
     parser.add_argument("--device", default="0")
     parser.add_argument("--data", type=Path, default=DATA)
     args = parser.parse_args()
     args.data = args.data.resolve()
-    if args.evaluate and args.data != DATA:
-        parser.error("--evaluate only supports the bundled v4 baseline")
+    if args.resume:
+        args.resume = args.resume.resolve()
+        if args.smoke or args.check_only or args.data != DATA:
+            parser.error("Resume is only for interrupted default v4 runs")
+        if args.resume.name != "last.pt" or args.resume.parent.name != "weights" or not args.resume.is_file():
+            parser.error("Provide the original run's existing weights/last.pt")
+    if (args.bundle or args.evaluate) and args.data != DATA:
+        parser.error("--evaluate and --bundle require the bundled v4 baseline")
     if args.epochs < 1 or args.batch < 1:
         parser.error("epochs and batch must be positive")
     if args.device != "cpu" and not torch.cuda.is_available():
@@ -218,6 +233,15 @@ def main(default_model="yolo26n"):
         "data_audit": audit,
         "limitations": "Development candidates; full visual sign-off and final held-out test set remain pending."
     }
+    if args.resume:
+        prior = args.resume.parents[1] / "run_plan.json"
+        saved = json.loads(prior.read_text(encoding="utf-8"))
+        if saved["model"] != plan["model"] or saved["initial_weights_sha256"] != plan["initial_weights_sha256"]:
+            raise ValueError("Resume model differs from the original run")
+        for split in ("train", "val"):
+            if saved["data_audit"][split]["content_sha256"] != audit[split]["content_sha256"]:
+                raise ValueError("Cannot resume with different training or validation data")
+        plan.update(epochs=saved["epochs"], batch=saved["batch"], resumed_from=sha256(args.resume))
     write_json(plans_dir / f"{run_name}.json", plan)
     print(json.dumps(plan, ensure_ascii=False, indent=2), flush=True)
     if args.check_only:
@@ -226,7 +250,12 @@ def main(default_model="yolo26n"):
     # The installed AMP check opens yolo26n.pt relative to the process directory.
     # Use this verified local cache so its check does not trigger another download.
     os.chdir(weights.parent)
-    model = YOLO(str(weights))
+    model = YOLO(str(args.resume or weights))
+    if args.resume:
+        ckpt = model.ckpt
+        if (ckpt.get("optimizer") is None or not 0 <= ckpt.get("epoch", -1) < plan["epochs"]-1
+                or ckpt["train_args"]["epochs"] != plan["epochs"]):
+            raise ValueError("Checkpoint is finished, stripped or differs from run_plan.json")
     expected_scale = args.model.removeprefix("yolo26")
     actual_scale = model.model.yaml.get("scale")
     if actual_scale != expected_scale:
@@ -235,9 +264,14 @@ def main(default_model="yolo26n"):
     plan["initial_model_parameters"] = sum(p.numel() for p in model.model.parameters())
     write_json(plans_dir / f"{run_name}.json", plan)
     model.add_callback("on_train_start", record_start)
+
+    def record_plan(trainer):
+        write_json(trainer.save_dir / "run_plan.json", plan)
+
+    model.add_callback("on_train_start", record_plan)
     model.train(
-        trainer=NativeParentTrainer, data=str(args.data.resolve()),
-        epochs=plan["epochs"], imgsz=768, batch=args.batch, device=args.device,
+        trainer=NativeParentTrainer, data=str(args.data.resolve()), resume=bool(args.resume),
+        epochs=plan["epochs"], imgsz=768, batch=plan["batch"], device=args.device,
         workers=0, cache=False, seed=20261209, deterministic=True,
         pretrained=True, optimizer="AdamW", lr0=0.001, patience=15,
         amp=True, rect=False, multi_scale=False,
@@ -254,7 +288,11 @@ def main(default_model="yolo26n"):
     plan["status"] = "completed"
     write_json(actual_run / "run_summary.json", plan)
     print(f"TRAINING COMPLETED: {actual_run}", flush=True)
-    if args.evaluate:
+    if args.bundle:
+        from baseline_bundle import finish
+
+        finish(actual_run, args.device)
+    elif args.evaluate:
         from evaluate_baseline import evaluate
 
         evaluate(actual_run / "weights" / "best.pt", actual_run / "diagnostics", args.device)

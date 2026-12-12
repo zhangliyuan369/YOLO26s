@@ -32,22 +32,31 @@ def scatter(r, radius, transmission, phase, distance):
     return np.interp(r, axis, envelope) * np.exp(1j*np.pi*r*r/lz)
 
 
-def scene(seed, spacing, strength, distance, samples=4, single=None, *, omit_cross=False):
-    """Reuse geometry, background and noise draws across z. Only the optical field changes."""
+def geometry(seed, spacing):
     rng = np.random.default_rng(seed)
     theta = rng.uniform(0, 2*np.pi)
     offset = spacing/2 * np.array([np.cos(theta), np.sin(theta)])
     xy = rng.uniform(90, 166, 2) + np.array([-offset, offset])
     radii = rng.uniform(45, 75, 2)
+    return rng, xy, radii
+
+
+def perturbation(axis, pos, radius, state, distance):
+    r = PITCH * np.hypot(axis - pos[0], axis[:, None] - pos[1])
+    amp, phase = {"C": (.45, .35), "W": (.80, .20)}[state]
+    return scatter(r, radius, amp, phase, distance)
+
+
+def scene(seed, spacing, strength, distance, samples=4, single=None, *, omit_cross=False):
+    """Reuse geometry, background and noise draws across z. Only the optical field changes."""
+    rng, xy, radii = geometry(seed, spacing)
     if single is not None:
         xy, radii, strength = xy[[single]], radii[[single]], strength[single]
     axis = (np.arange(SIZE*samples)+.5) / samples
     field = np.ones((len(axis), len(axis)), dtype=np.complex128)
     parts = []
     for pos, radius, state in zip(xy, radii, strength):
-        r = PITCH * np.hypot(axis - pos[0], axis[:, None] - pos[1])
-        amp, phase = (.45, .35) if state == "C" else (.80, .20)
-        part = scatter(r, radius, amp, phase, distance)
+        part = perturbation(axis, pos, radius, state, distance)
         field += part
         if omit_cross:
             parts.append(part)
@@ -58,14 +67,22 @@ def scene(seed, spacing, strength, distance, samples=4, single=None, *, omit_cro
         if np.min(signal) < 0:
             raise ValueError("Ablated intensity would be negative before the camera response")
     intensity = signal.reshape(SIZE, samples, SIZE, samples).mean(axis=(1, 3))
-    background = np.ones_like(intensity)
+    return camera(intensity, *noise_draws(rng)), xy, radii
+
+
+def noise_draws(rng):
+    background = np.ones((SIZE, SIZE))
     for scale, contrast in ((31, .05), (4, .017)):
-        noise = gaussian_filter(rng.standard_normal(intensity.shape), scale)
+        noise = gaussian_filter(rng.standard_normal(background.shape), scale)
         background += contrast * (noise-noise.mean()) / noise.std()
-    intensity *= background
+    return background, rng.standard_normal(background.shape)
+
+
+def camera(intensity, background, noise):
+    intensity = intensity * background
     sigma = np.sqrt(np.maximum(0, intensity)*25000 + 12**2) / 25000
-    noisy = intensity + sigma * rng.standard_normal(intensity.shape)
-    return np.rint(np.clip(noisy/1.8, 0, 1) * 255).astype(np.uint8), xy, radii
+    noisy = intensity + sigma * noise
+    return np.rint(np.clip(noisy/1.8, 0, 1) * 255).astype(np.uint8)
 
 
 def score_points(truth, predictions):
