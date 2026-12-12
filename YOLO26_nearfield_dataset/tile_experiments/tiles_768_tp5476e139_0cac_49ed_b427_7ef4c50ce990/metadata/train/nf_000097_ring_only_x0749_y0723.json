@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000",
+  "parentImage": "images\\train\\nf_000097_ring_only.png",
+  "parentSeed": 2.026201E+7,
+  "split": "train",
+  "originXY_px": [
+    749,
+    723
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    10,
+    13,
+    14,
+    19
+  ],
+  "boxPxLocal": [
+    [
+      576.4727168,
+      603.1714944,
+      649.29310463999991,
+      675.99188224
+    ],
+    [
+      563.13956096000015,
+      632.61270272,
+      635.76669952,
+      705.23984127999984
+    ],
+    [
+      42.07206143999997,
+      634.23658240000009,
+      114.59958527999993,
+      706.76410624
+    ],
+    [
+      91.939479040000037,
+      168.16237823999995,
+      152.20110080000006,
+      228.42399999999998
+    ],
+    [
+      364.88670976000003,
+      131.82882048,
+      424.99811072000011,
+      191.94022144000007
+    ],
+    [
+      206.5615232,
+      520.09591039999987,
+      267.44645375999994,
+      580.98084096
+    ],
+    [
+      271.04507647999992,
+      578.43251455999985,
+      331.58647552,
+      638.97391360000006
+    ],
+    [
+      277.19231231999993,
+      621.70863872,
+      337.33070592000013,
+      681.84703232000015
+    ],
+    [
+      604.22075136000012,
+      409.38130688,
+      677.04308480000009,
+      482.20364032
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

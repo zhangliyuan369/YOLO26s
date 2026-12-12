@@ -1,0 +1,2643 @@
+{
+  "version": "observed-annular-pair-v2",
+  "accepted": false,
+  "ringCount": 33,
+  "rejectedRingIds": [
+    1,
+    2,
+    13,
+    14,
+    19,
+    20,
+    25,
+    26,
+    31,
+    32
+  ],
+  "geometryRejectedRingIds": [
+    1,
+    2,
+    13,
+    14,
+    19,
+    20,
+    25,
+    26,
+    31,
+    32
+  ],
+  "observationRejectedRingIds": [],
+  "objects": [
+    {
+      "id": 1,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 2,
+      "nearestDistance_px": 31.209436777301033,
+      "minimumSpacingRatio": 0.72043392278368967,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.30293527658190855,
+        0.30191098102744374,
+        0.295023821227552,
+        0.30144900607521241,
+        0.30407464311121846,
+        0.27894812259227353,
+        0.3882318183072706,
+        0.29831661681894966
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 2,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 1,
+      "nearestDistance_px": 31.209436777301033,
+      "minimumSpacingRatio": 0.72043392278368967,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.42679864811677415,
+        0.43980193959999203,
+        0.40523535200878252,
+        0.43506779750046454,
+        0.43298632142360094,
+        0.44378786754715993,
+        0.43392092146542582,
+        0.44349338606582528
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          null
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 0.875,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 3,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 25,
+      "nearestDistance_px": 79.9106198040512,
+      "minimumSpacingRatio": 2.0262881543922426,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.23035763592436378,
+        0.23330786209847912,
+        0.2296093361494666,
+        0.23371849872130934,
+        0.23580177442245998,
+        0.23145848997073173,
+        0.23016011709696063,
+        0.23571452402440513
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 4,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 12,
+      "nearestDistance_px": 50.833549531105874,
+      "minimumSpacingRatio": 1.3067484429575937,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.45818455147016168,
+        0.46387750370857361,
+        0.45721062594525036,
+        0.46148179405273937,
+        0.4536571943508283,
+        0.45369403618936094,
+        0.4606414161577278,
+        0.45834435976815474
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 5,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 3,
+      "nearestDistance_px": 95.241565224882933,
+      "minimumSpacingRatio": 2.4226286066179696,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.27591487364813722,
+        0.27172763819363371,
+        0.28018654529496012,
+        0.27484707536409525,
+        0.27975840172501604,
+        0.27999026368274721,
+        0.27261724760361905,
+        0.2767471752225133
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 6,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 22,
+      "nearestDistance_px": 253.42182150061427,
+      "minimumSpacingRatio": 5.96586158546583,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.16747271992239093,
+        0.16414639789301769,
+        0.16342190561839678,
+        0.15765099949163808,
+        0.16180954700032363,
+        0.16322466316642709,
+        0.16527362891246214,
+        0.16027782345801861
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 7,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 8,
+      "nearestDistance_px": 40.402033060287565,
+      "minimumSpacingRatio": 1.0269340656738812,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.23851693625062628,
+        0.24745194263191217,
+        0.24793289209177008,
+        0.23739329916972107,
+        0.23133866787660087,
+        0.24269112245443702,
+        0.24240331527970482,
+        0.24246379597088449
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 8,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 7,
+      "nearestDistance_px": 40.402033060287565,
+      "minimumSpacingRatio": 1.0269340656738812,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.33289009168886252,
+        0.33309387909261584,
+        0.34004257564301216,
+        0.33462743239793763,
+        0.33152890984959993,
+        0.33957446668859209,
+        0.33532899825556239,
+        0.33261808035961365
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 9,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 18,
+      "nearestDistance_px": 99.821160918300976,
+      "minimumSpacingRatio": 3.0109651680832985,
+      "referenceRadii_px": [
+        9.5,
+        15.5
+      ],
+      "sectorPairContrast": [
+        0.081954519620688615,
+        0.081571254836213539,
+        0.08069932584455608,
+        0.083001906827653085,
+        0.084137716132332632,
+        0.085801693240078511,
+        0.083501433169519274,
+        0.081265240718098486
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 10,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 30,
+      "nearestDistance_px": 80.225019921260071,
+      "minimumSpacingRatio": 1.9323953041353878,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.39599213679452328,
+        0.3896660342565223,
+        0.39584396407063732,
+        0.39409249653310124,
+        0.38977538838218245,
+        0.38970076087178085,
+        0.39126369486797952,
+        0.40037384602999604
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 11,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 15,
+      "nearestDistance_px": 132.92692365848123,
+      "minimumSpacingRatio": 3.5367063530526166,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.44208573706414933,
+        0.44200851586702589,
+        0.4436780148924761,
+        0.43754253324208292,
+        0.44015284980118968,
+        0.44245280765008765,
+        0.44451647317371562,
+        0.42954073905367818
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 12,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 4,
+      "nearestDistance_px": 50.833549531105874,
+      "minimumSpacingRatio": 1.3067484429575937,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.1651693217348226,
+        -0.87389058403264941,
+        -0.83168132005719775,
+        0.15120737303062137,
+        0.16197656057730095,
+        0.16504822313221951,
+        0.16360555433435855,
+        0.15798180427395525
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          0
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 0.75,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 13,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 14,
+      "nearestDistance_px": 28.958728317323512,
+      "minimumSpacingRatio": 0.67016804130106356,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.44876863394391636,
+        0.46112094772063306,
+        0.45191262341946087,
+        0.45520909062094361,
+        0.44589025124071385,
+        0.467052158600618,
+        0.44665150780611129,
+        0.44293156713970677
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 14,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 13,
+      "nearestDistance_px": 28.958728317323512,
+      "minimumSpacingRatio": 0.67016804130106356,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.18835282416746696,
+        0.28409719917684534,
+        0.18405896957925252,
+        0.17963993862258848,
+        0.18498478130186344,
+        0.18605380094973384,
+        0.19312464615145425,
+        0.17041264742657536
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 15,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 11,
+      "nearestDistance_px": 132.92692365848123,
+      "minimumSpacingRatio": 3.5367063530526166,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.17718280664179076,
+        0.17222656632700817,
+        0.17198475522732837,
+        0.17186697801632861,
+        0.17528311649698131,
+        0.17831962349148928,
+        0.17939420686710436,
+        0.1796487603382331
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 16,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 27,
+      "nearestDistance_px": 75.976898981441039,
+      "minimumSpacingRatio": 2.1536173250545514,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.43929288102571862,
+        0.44386210142266386,
+        0.45066150194779719,
+        0.44234818947317872,
+        0.445803813083103,
+        0.44363665499672711,
+        0.43734017636885081,
+        0.44274260953025069
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 17,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 4,
+      "nearestDistance_px": 109.54124221053296,
+      "minimumSpacingRatio": 2.3198239670861627,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.30716479914913003,
+        0.3030609665788796,
+        0.3024685702980966,
+        0.30720052032689493,
+        0.30545963917065877,
+        0.31082374050011341,
+        0.307493683912806,
+        0.30849250800737005
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 18,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 9,
+      "nearestDistance_px": 99.821160918300976,
+      "minimumSpacingRatio": 3.1119582497295837,
+      "referenceRadii_px": [
+        9.5,
+        15.5
+      ],
+      "sectorPairContrast": [
+        0.12543724079774077,
+        0.13056697055053978,
+        0.12680548271944586,
+        0.12835531524796054,
+        0.12909371262094779,
+        0.12380340809334306,
+        0.12435353083372215,
+        0.12282157108222624
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 19,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 20,
+      "nearestDistance_px": 37.229789582785763,
+      "minimumSpacingRatio": 0.94630235868039181,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.24242878248061861,
+        0.24124148071546436,
+        0.23531039152075267,
+        0.228970387727998,
+        0.24160891334057927,
+        0.25008175971221586,
+        0.24218611802395951,
+        0.23557383220961067
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 20,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 19,
+      "nearestDistance_px": 37.229789582785763,
+      "minimumSpacingRatio": 0.94630235868039181,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.33355815605974071,
+        0.34801305343654726,
+        0.33248654634739205,
+        0.32940909828685561,
+        0.32667718904641496,
+        0.33274640481855139,
+        0.33984448220487407,
+        0.33153587421850317
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 21,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 1,
+      "nearestDistance_px": 130.13449523980964,
+      "minimumSpacingRatio": 3.243774267193992,
+      "referenceRadii_px": [
+        9.5,
+        15.5
+      ],
+      "sectorPairContrast": [
+        0.083603395933242092,
+        0.0849483565216128,
+        0.08295356317022462,
+        0.0803758456701868,
+        0.081791076798880744,
+        0.083923078479722274,
+        0.084031651446667188,
+        0.081252943303165182
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 22,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 8,
+      "nearestDistance_px": 250.33186788274415,
+      "minimumSpacingRatio": 5.3371126466200369,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.51359942802202219,
+        0.51404054877139449,
+        0.51301537013283349,
+        0.52251045992313161,
+        0.51311823884760854,
+        0.521089250084761,
+        0.507791762865483,
+        0.52528270665884624
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 23,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 33,
+      "nearestDistance_px": 268.48421274089191,
+      "minimumSpacingRatio": 6.3260761324538572,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.44934305683197207,
+        0.45343961392327742,
+        0.46254672498885763,
+        0.46463462318923815,
+        0.45739279855285264,
+        0.45727016440101065,
+        0.45808547592887,
+        0.45389524852435159
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 24,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 2,
+      "nearestDistance_px": 104.52219614405472,
+      "minimumSpacingRatio": 2.5085059614201026,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.21466076379615956,
+        0.20635297805660024,
+        0.20370687683739255,
+        0.20572425566588509,
+        0.20973668451800681,
+        0.20750343098664356,
+        0.21037340207504812,
+        0.20970692246587078
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 25,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 26,
+      "nearestDistance_px": 30.211859222585961,
+      "minimumSpacingRatio": 0.76627695881758784,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.44361405618716609,
+        0.44328020904838006,
+        0.4341543381013393,
+        0.45096273577391305,
+        0.44135688442600207,
+        0.48783382095878369,
+        0.44187103201758826,
+        0.4369379602686162
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 26,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 25,
+      "nearestDistance_px": 30.211859222585961,
+      "minimumSpacingRatio": 0.76627695881758784,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.33614602260116178,
+        0.38023525021824228,
+        0.32455956380885609,
+        0.33877135419457327,
+        0.31749593095582129,
+        0.33273844389370327,
+        0.33375714401545237,
+        0.34026070232517341
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 27,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 16,
+      "nearestDistance_px": 75.976898981441039,
+      "minimumSpacingRatio": 2.1536173250545514,
+      "referenceRadii_px": [
+        9.5,
+        15.5
+      ],
+      "sectorPairContrast": [
+        0.13159660826216657,
+        0.12302871418887298,
+        0.12518062620668746,
+        0.12477154842686933,
+        0.12343629473396014,
+        0.13043119854884475,
+        0.128624792618303,
+        0.12508369605992359
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 28,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 18,
+      "nearestDistance_px": 213.86852381742185,
+      "minimumSpacingRatio": 5.8773956164675063,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.44276821926786025,
+        0.44753385571593629,
+        0.44700363064733994,
+        0.43768357057725527,
+        0.44546046058218808,
+        0.43756881933549358,
+        0.44724044572910782,
+        0.44556586637956941
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 29,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 17,
+      "nearestDistance_px": 144.15723023713068,
+      "minimumSpacingRatio": 3.3277037204626203,
+      "referenceRadii_px": [
+        7.5,
+        13.5
+      ],
+      "sectorPairContrast": [
+        0.4368837785475731,
+        0.44515002757518229,
+        0.44459776511592575,
+        0.45123144388989428,
+        0.43742979084297817,
+        0.44362024049683318,
+        0.44136471739017535,
+        0.44507325335356462
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 30,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 10,
+      "nearestDistance_px": 80.225019921260071,
+      "minimumSpacingRatio": 1.9323953041353878,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.17739623301819718,
+        0.17379881980440423,
+        0.17328588461011468,
+        0.17403735404734416,
+        0.1768691406805496,
+        0.17570451381512134,
+        0.17606077287783278,
+        0.17674427439763557
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    {
+      "id": 31,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 32,
+      "nearestDistance_px": 36.87191691957144,
+      "minimumSpacingRatio": 0.93720599393855253,
+      "referenceRadii_px": [
+        7.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.33812664995974068,
+        0.33667344560674872,
+        0.33370869545228221,
+        0.34439821135490067,
+        0.36680228896646949,
+        0.33400764315414239,
+        0.34016141380775922,
+        0.330050004121589
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 32,
+      "geometryAccepted": false,
+      "observedAccepted": true,
+      "accepted": false,
+      "nearestRingId": 31,
+      "nearestDistance_px": 36.87191691957144,
+      "minimumSpacingRatio": 0.93720599393855253,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.23685997355851579,
+        0.24157359603575004,
+        0.2357922548033311,
+        0.24352537434262808,
+        0.24211682674955659,
+        0.24257638688566202,
+        0.239330880662509,
+        0.23152060571397387
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "ring centers too close for the candidate baseline"
+    },
+    {
+      "id": 33,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 2,
+      "nearestDistance_px": 155.84047555909137,
+      "minimumSpacingRatio": 4.14635338577937,
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.18144193028385183,
+        0.17404869601091477,
+        0.17664967510009519,
+        0.17380481158434685,
+        0.17729876478339565,
+        0.17548845967883486,
+        0.17225806466463994,
+        0.17606773985551727
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    }
+  ],
+  "knownSyntheticBackgroundUsed": true,
+  "finalImageQuantizationBits": 8,
+  "manualReviewRequired": true,
+  "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+}

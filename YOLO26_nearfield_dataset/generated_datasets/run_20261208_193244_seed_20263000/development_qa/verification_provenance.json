@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "matlabSourceFiles": 43,
+  "allSnapshotHashesMatch": true,
+  "allCurrentMatlabSourcesMatchSnapshot": true,
+  "verificationSources": [
+    {
+      "file": "run_separability_validation.m",
+      "sha256": "44f8350b0715f6ef42028fd21b5dd05c0671ef9af4dcbe199867cd5dd9fa7b09"
+    },
+    {
+      "file": "probe_observed_separability.m",
+      "sha256": "3110aa35c7280a7da5e0698737c0ceeacede08481908f89ebdcc90e2269632d9"
+    },
+    {
+      "file": "check_observed_ring_controls.m",
+      "sha256": "d54cda05076fb175af6ae2092b5f612b012d77f086e2d8db918b65b77067478a"
+    },
+    {
+      "file": "make_separability_pair_examples.m",
+      "sha256": "047f14e70741f5a5c7df70caaf292b4f30b7a776843cac15a098e1d4e0f36bd0"
+    },
+    {
+      "file": "finalize_separability_checks.m",
+      "sha256": "82211d78174f5fbe8acc5ee65c2b88848265b346a4ad9f97747b12a6371168bd"
+    },
+    {
+      "file": "audit_separability_artifacts.mjs",
+      "sha256": "1ec49f11b141ca3cceb848ee704ff90031cde5cc3e4e373189cb449ebf126fca"
+    },
+    {
+      "file": "verify_tile_geometry.mjs",
+      "sha256": "360bdb68c55abd3fcd7a3a4d8c934fa90f312b5050ade5817a1d80894a21ce83"
+    },
+    {
+      "file": "verify_separability_guard.mjs",
+      "sha256": "11b0437e7c8d4c4678a44c897ce8a4e3bb7128846c44fb3e8f56398c14150d44"
+    },
+    {
+      "file": "record_separability_visual_review.mjs",
+      "sha256": "a6b9e95e156affc4995a5f0cbccab268a031f522bff53b3166570b2e517680b0"
+    },
+    {
+      "file": "verify_separability_provenance.mjs",
+      "sha256": "6039ca07e1c41a5174e07d711e8ae39374d1454711ad097361674ab20871cd64"
+    }
+  ],
+  "scope": "Versioned simulator and QA provenance. Historical source runs are read-only inputs."
+}

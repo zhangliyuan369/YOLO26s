@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "wholeAmbiguousParentsExcluded": 6,
+  "listedParents": 94,
+  "listedTiles": 774,
+  "allListedImagesAndLabelsExist": true,
+  "allListsMatchInheritedSplit": true,
+  "noDuplicateImageAcrossSplits": true,
+  "noAmbiguousParentOrDescendantListed": true,
+  "results": [
+    {
+      "kind": "parents",
+      "split": "train",
+      "images": 75,
+      "labels": 1591,
+      "listSHA256": "8c72642af3cf3ee618c9a442877b02526d865aa469cb96b8cab3539c0e17d1d1"
+    },
+    {
+      "kind": "tiles",
+      "split": "train",
+      "images": 603,
+      "labels": 3034,
+      "listSHA256": "7106341934a5ab3290ebe02f917b5add6e79e8ae745d56a853880d56a81acce3"
+    },
+    {
+      "kind": "parents",
+      "split": "val",
+      "images": 9,
+      "labels": 185,
+      "listSHA256": "8f1e0e36d7039235206f3bc5772d0b4a8e20ef5cc703dae601a2e84236a2523c"
+    },
+    {
+      "kind": "tiles",
+      "split": "val",
+      "images": 81,
+      "labels": 326,
+      "listSHA256": "5a1c3707061ef95810d1509b85352b025ca060f649bc6926cbc41d0faf987e79"
+    },
+    {
+      "kind": "parents",
+      "split": "test",
+      "images": 10,
+      "labels": 221,
+      "listSHA256": "2eb5e24d57783bf5c891e0bdca8ad3fc7bf22f8f407077811e96c41e86b5defa"
+    },
+    {
+      "kind": "tiles",
+      "split": "test",
+      "images": 90,
+      "labels": 390,
+      "listSHA256": "1ed3455876b332a84e78d384c79fb393eeab9d52ecc1d66a4deaaeb701d42297"
+    }
+  ],
+  "limitation": "Verifies provisional file lists only. Original geometry checks apply to listed subsets; unreviewed individual annotations remain pending."
+}

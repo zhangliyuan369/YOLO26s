@@ -1,0 +1,13 @@
+{
+  "version": "observed-annular-pair-v2",
+  "accepted": true,
+  "ringCount": 0,
+  "rejectedRingIds": [],
+  "geometryRejectedRingIds": [],
+  "observationRejectedRingIds": [],
+  "objects": [],
+  "knownSyntheticBackgroundUsed": true,
+  "finalImageQuantizationBits": 8,
+  "manualReviewRequired": true,
+  "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+}

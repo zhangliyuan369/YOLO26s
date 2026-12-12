@@ -1,0 +1,7 @@
+image,split,style,seed,ring_count,dark_count,nominal_count,invisible_count,sha256
+images\train\nf_000001_ring_only.png,train,ring_only,20261301,27,0,27,0,f32517d5d1fc8b9b86393cf58aa2014b9b54a544fae066b4482d793b899015ad
+images\test\nf_000002_dark_only.png,test,dark_only,20261302,0,11,11,0,b1cc11f58c036ed15adceedf60cbd4d3a6c6fcaec7fabf6c65e1b586cadd98da
+images\train\nf_000003_mixed.png,train,mixed,20261303,19,10,29,0,3919a6e448aadcc4a818e789697c4f3639a11fec3348a83a20f8969d9beb093c
+images\val\nf_000004_weak.png,val,weak,20261304,29,6,35,0,e55918d811891d9771d06efdf8f453a25dbe306b83fd5b75203b1a9e7839467b
+images\train\nf_000005_crowded.png,train,crowded,20261305,38,12,50,0,daf66ed1715fb75b6820dbb2c82128780955446853d48db77332b946a9d7386b
+images\train\nf_000006_background_only.png,train,background_only,20261306,0,0,0,0,e2ea38865b7d3513d4a9481b2297a29dc99f025454df2230217ff51f83275f29

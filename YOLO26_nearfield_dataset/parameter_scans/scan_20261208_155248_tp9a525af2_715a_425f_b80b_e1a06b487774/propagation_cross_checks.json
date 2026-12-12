@@ -1,0 +1,38 @@
+[
+  {
+    "radius_um": 40,
+    "distance_mm": 50,
+    "fft_small_domain_mm": 4.096,
+    "fft_large_domain_mm": 8.192,
+    "fft_pitch_um": 2,
+    "cross_relative_signal_l2": 0.00021380599986556956,
+    "cross_max_abs_error": 1.7822362949893034E-5,
+    "domain_relative_signal_l2": 1.6198894456062822E-5,
+    "domain_max_abs_error": 1.2052784279514839E-6,
+    "passed": true
+  },
+  {
+    "radius_um": 80,
+    "distance_mm": 200,
+    "fft_small_domain_mm": 4.096,
+    "fft_large_domain_mm": 8.192,
+    "fft_pitch_um": 2,
+    "cross_relative_signal_l2": 0.00013595268426735225,
+    "cross_max_abs_error": 1.7481206703084951E-5,
+    "domain_relative_signal_l2": 0.0023579112030441833,
+    "domain_max_abs_error": 0.00047412797576829036,
+    "passed": true
+  },
+  {
+    "radius_um": 200,
+    "distance_mm": 1000,
+    "fft_small_domain_mm": 8.192,
+    "fft_large_domain_mm": 16.384,
+    "fft_pitch_um": 4,
+    "cross_relative_signal_l2": 2.5984316076036066E-5,
+    "cross_max_abs_error": 9.0095039761983742E-6,
+    "domain_relative_signal_l2": 0.0031594091192033527,
+    "domain_max_abs_error": 0.0012318439781540125,
+    "passed": true
+  }
+]

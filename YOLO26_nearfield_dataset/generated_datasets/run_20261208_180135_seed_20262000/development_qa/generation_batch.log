@@ -1,0 +1,208 @@
+Development batch started: 2026-12-08 18:01:33
+[1/100] crowded scene, seed 20262086
+  wrote 51 boxes in 85.7 s
+[2/100] dark_only scene, seed 20262025
+  wrote 9 boxes in 7.0 s
+[3/100] dark_only scene, seed 20262022
+  wrote 4 boxes in 7.0 s
+[4/100] mixed scene, seed 20262051
+  wrote 25 boxes in 23.8 s
+[5/100] dark_only scene, seed 20262029
+  wrote 10 boxes in 6.8 s
+[6/100] background_only scene, seed 20262093
+  wrote 0 boxes in 6.9 s
+[7/100] ring_only scene, seed 20262012
+  wrote 24 boxes in 39.1 s
+[8/100] mixed scene, seed 20262046
+  wrote 36 boxes in 43.8 s
+[9/100] mixed scene, seed 20262044
+  wrote 13 boxes in 17.4 s
+[10/100] ring_only scene, seed 20262002
+  wrote 16 boxes in 28.9 s
+[11/100] ring_only scene, seed 20262016
+  wrote 16 boxes in 26.7 s
+[12/100] background_only scene, seed 20262099
+  wrote 0 boxes in 6.6 s
+[13/100] ring_only scene, seed 20262019
+  wrote 25 boxes in 43.2 s
+[14/100] mixed scene, seed 20262058
+  wrote 29 boxes in 28.8 s
+[15/100] weak scene, seed 20262062
+  wrote 18 boxes in 23.6 s
+[16/100] mixed scene, seed 20262048
+  wrote 20 boxes in 24.8 s
+[17/100] crowded scene, seed 20262088
+  wrote 59 boxes in 96.1 s
+[18/100] dark_only scene, seed 20262039
+  wrote 5 boxes in 7.2 s
+[19/100] weak scene, seed 20262069
+  wrote 18 boxes in 23.5 s
+[20/100] mixed scene, seed 20262055
+  wrote 41 boxes in 51.2 s
+[21/100] dark_only scene, seed 20262027
+  wrote 12 boxes in 7.0 s
+[22/100] background_only scene, seed 20262091
+  wrote 0 boxes in 6.6 s
+[23/100] mixed scene, seed 20262054
+  wrote 25 boxes in 21.8 s
+[24/100] weak scene, seed 20262066
+  wrote 33 boxes in 53.3 s
+[25/100] crowded scene, seed 20262076
+  wrote 47 boxes in 73.0 s
+[26/100] dark_only scene, seed 20262036
+  wrote 5 boxes in 7.0 s
+[27/100] mixed scene, seed 20262047
+  wrote 21 boxes in 27.4 s
+[28/100] mixed scene, seed 20262041
+  wrote 30 boxes in 35.4 s
+[29/100] ring_only scene, seed 20262015
+  wrote 13 boxes in 23.2 s
+[30/100] background_only scene, seed 20262097
+  wrote 0 boxes in 6.9 s
+[31/100] crowded scene, seed 20262080
+  wrote 42 boxes in 58.1 s
+[32/100] dark_only scene, seed 20262030
+  wrote 9 boxes in 6.6 s
+[33/100] dark_only scene, seed 20262031
+  wrote 5 boxes in 6.9 s
+[34/100] crowded scene, seed 20262089
+  wrote 43 boxes in 63.9 s
+[35/100] weak scene, seed 20262075
+  wrote 27 boxes in 29.8 s
+[36/100] mixed scene, seed 20262057
+  wrote 35 boxes in 38.0 s
+[37/100] weak scene, seed 20262071
+  wrote 35 boxes in 48.4 s
+[38/100] weak scene, seed 20262070
+  wrote 22 boxes in 25.6 s
+[39/100] crowded scene, seed 20262082
+  wrote 50 boxes in 60.6 s
+[40/100] weak scene, seed 20262072
+  wrote 36 boxes in 47.2 s
+[41/100] mixed scene, seed 20262045
+  wrote 33 boxes in 34.8 s
+[42/100] mixed scene, seed 20262059
+  wrote 22 boxes in 24.0 s
+[43/100] mixed scene, seed 20262060
+  wrote 19 boxes in 25.1 s
+[44/100] dark_only scene, seed 20262033
+  wrote 5 boxes in 6.9 s
+[45/100] ring_only scene, seed 20262011
+  wrote 12 boxes in 19.7 s
+[46/100] dark_only scene, seed 20262023
+  wrote 7 boxes in 6.7 s
+[47/100] mixed scene, seed 20262053
+  wrote 27 boxes in 28.5 s
+[48/100] crowded scene, seed 20262078
+  wrote 53 boxes in 76.4 s
+[49/100] weak scene, seed 20262065
+  wrote 30 boxes in 35.9 s
+[50/100] mixed scene, seed 20262052
+  wrote 28 boxes in 29.1 s
+[51/100] crowded scene, seed 20262090
+  wrote 57 boxes in 94.9 s
+[52/100] dark_only scene, seed 20262028
+  wrote 6 boxes in 6.6 s
+[53/100] weak scene, seed 20262063
+  wrote 30 boxes in 39.1 s
+[54/100] mixed scene, seed 20262042
+  wrote 25 boxes in 20.6 s
+[55/100] ring_only scene, seed 20262008
+  wrote 15 boxes in 23.2 s
+[56/100] dark_only scene, seed 20262032
+  wrote 11 boxes in 6.9 s
+[57/100] ring_only scene, seed 20262017
+  wrote 23 boxes in 33.6 s
+[58/100] dark_only scene, seed 20262037
+  wrote 6 boxes in 6.6 s
+[59/100] background_only scene, seed 20262096
+  wrote 0 boxes in 6.4 s
+[60/100] weak scene, seed 20262067
+  wrote 25 boxes in 30.3 s
+[61/100] ring_only scene, seed 20262006
+  wrote 26 boxes in 42.3 s
+[62/100] mixed scene, seed 20262043
+  wrote 17 boxes in 18.7 s
+[63/100] dark_only scene, seed 20262026
+  wrote 5 boxes in 6.7 s
+[64/100] mixed scene, seed 20262050
+  wrote 37 boxes in 42.6 s
+[65/100] dark_only scene, seed 20262021
+  wrote 9 boxes in 6.9 s
+[66/100] background_only scene, seed 20262095
+  wrote 0 boxes in 6.6 s
+[67/100] ring_only scene, seed 20262018
+  wrote 12 boxes in 19.9 s
+[68/100] ring_only scene, seed 20262003
+  wrote 22 boxes in 35.8 s
+[69/100] weak scene, seed 20262061
+  wrote 19 boxes in 19.7 s
+[70/100] background_only scene, seed 20262098
+  wrote 0 boxes in 6.5 s
+[71/100] background_only scene, seed 20262094
+  wrote 0 boxes in 6.5 s
+[72/100] ring_only scene, seed 20262013
+  wrote 28 boxes in 48.2 s
+[73/100] ring_only scene, seed 20262009
+  wrote 26 boxes in 40.8 s
+[74/100] crowded scene, seed 20262077
+  wrote 63 boxes in 88.2 s
+[75/100] crowded scene, seed 20262079
+  wrote 53 boxes in 72.1 s
+[76/100] crowded scene, seed 20262081
+  wrote 45 boxes in 58.9 s
+[77/100] mixed scene, seed 20262049
+  wrote 25 boxes in 24.4 s
+[78/100] crowded scene, seed 20262084
+  wrote 52 boxes in 78.2 s
+[79/100] weak scene, seed 20262073
+  wrote 25 boxes in 25.7 s
+[80/100] weak scene, seed 20262074
+  wrote 20 boxes in 25.4 s
+[81/100] dark_only scene, seed 20262024
+  wrote 4 boxes in 6.8 s
+[82/100] dark_only scene, seed 20262038
+  wrote 11 boxes in 6.8 s
+[83/100] crowded scene, seed 20262083
+  wrote 50 boxes in 65.9 s
+[84/100] dark_only scene, seed 20262035
+  wrote 11 boxes in 6.9 s
+[85/100] ring_only scene, seed 20262014
+  wrote 12 boxes in 20.9 s
+[86/100] crowded scene, seed 20262087
+  wrote 56 boxes in 79.7 s
+[87/100] weak scene, seed 20262068
+  wrote 38 boxes in 60.7 s
+[88/100] ring_only scene, seed 20262004
+  wrote 12 boxes in 20.3 s
+[89/100] ring_only scene, seed 20262005
+  wrote 23 boxes in 37.5 s
+[90/100] dark_only scene, seed 20262034
+  wrote 11 boxes in 7.0 s
+[91/100] ring_only scene, seed 20262007
+  wrote 16 boxes in 30.5 s
+[92/100] ring_only scene, seed 20262020
+  wrote 16 boxes in 26.5 s
+[93/100] mixed scene, seed 20262056
+  wrote 27 boxes in 36.0 s
+[94/100] ring_only scene, seed 20262001
+  wrote 27 boxes in 47.7 s
+[95/100] background_only scene, seed 20262092
+  wrote 0 boxes in 6.6 s
+[96/100] weak scene, seed 20262064
+  wrote 22 boxes in 23.2 s
+[97/100] ring_only scene, seed 20262010
+  wrote 19 boxes in 30.6 s
+[98/100] crowded scene, seed 20262085
+  wrote 50 boxes in 66.9 s
+[99/100] background_only scene, seed 20262100
+  wrote 0 boxes in 6.3 s
+[100/100] dark_only scene, seed 20262040
+  wrote 7 boxes in 6.7 s
+YOLO dataset written to E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\generated_datasets\run_20261208_180135_seed_20262000
+Dataset audit passed: 100 images, 1609 rings, 630 dark spots.
+Exported 828 tiles; 100 independent parent scenes; 195 partial label instances.
+Tile experiment: E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\tile_experiments\tiles_768_tp5476e139_0cac_49ed_b427_7ef4c50ce990
+DEVELOPMENT_BATCH_COMPLETE
+E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\generated_datasets\run_20261208_180135_seed_20262000
+E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\tile_experiments\tiles_768_tp5476e139_0cac_49ed_b427_7ef4c50ce990

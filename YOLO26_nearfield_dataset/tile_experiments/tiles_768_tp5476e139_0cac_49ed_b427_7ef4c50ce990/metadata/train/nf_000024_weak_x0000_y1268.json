@@ -1,0 +1,63 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000",
+  "parentImage": "images\\train\\nf_000024_weak.png",
+  "parentSeed": 2.0262066E+7,
+  "split": "train",
+  "originXY_px": [
+    0,
+    1268
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    1,
+    2,
+    6,
+    27
+  ],
+  "boxPxLocal": [
+    [
+      687.6591104,
+      4.9991372800000136,
+      751.89458944,
+      69.234616319999986
+    ],
+    [
+      678.34918912,
+      47.002163200000041,
+      728.98328576000006,
+      97.636259839999866
+    ],
+    [
+      590.06061568000007,
+      53.280030720000013,
+      640.73884672,
+      103.95826175999991
+    ],
+    [
+      506.71141887999994,
+      175.48574720000011,
+      562.22305279999989,
+      230.99738112
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "strategy": "complete-training-only",
+    "guardPixels": 4,
+    "targets": 24,
+    "allTargetsHaveCompleteView": true,
+    "partialTargets": 0,
+    "tiles": 9,
+    "safeCandidates": 1958,
+    "fixedGridProposals": 9,
+    "note": "Uses training labels only. Never use this planner for validation/test inference."
+  },
+  {
+    "strategy": "complete-training-only",
+    "guardPixels": 4,
+    "targets": 19,
+    "allTargetsHaveCompleteView": true,
+    "partialTargets": 0,
+    "tiles": 9,
+    "safeCandidates": 4249,
+    "fixedGridProposals": 9,
+    "note": "Uses training labels only. Never use this planner for validation/test inference."
+  },
+  {
+    "strategy": "complete-training-only",
+    "guardPixels": 4,
+    "targets": 26,
+    "allTargetsHaveCompleteView": true,
+    "partialTargets": 0,
+    "tiles": 9,
+    "safeCandidates": 4732,
+    "fixedGridProposals": 9,
+    "note": "Uses training labels only. Never use this planner for validation/test inference."
+  },
+  {
+    "strategy": "complete-training-only",
+    "guardPixels": 4,
+    "targets": 55,
+    "allTargetsHaveCompleteView": true,
+    "partialTargets": 0,
+    "tiles": 9,
+    "safeCandidates": 3254,
+    "fixedGridProposals": 9,
+    "note": "Uses training labels only. Never use this planner for validation/test inference."
+  },
+  [],
+  [],
+  [],
+  []
+]

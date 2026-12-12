@@ -1,0 +1,109 @@
+{
+  "status": "sample_review_completed_ambiguities_quarantined",
+  "reviewer": "Codex image inspection in this chat; no external human annotation sign-off",
+  "sceneOverviewCount": 100,
+  "nativeCellsViewed": 306,
+  "uniqueTargetsReviewed": 251,
+  "targetsWithoutObviousIssue": 239,
+  "targetsNeedingReview": 12,
+  "unreviewedTargets": 1988,
+  "ambiguousParentScenes": 6,
+  "flaggedScenes": [
+    {
+      "scene": 36,
+      "image": "images\\val\\nf_000036_mixed.png",
+      "split": "val",
+      "style": "mixed",
+      "seed": 20262057,
+      "labelRows": "6;21",
+      "targetsInWholeScene": 35,
+      "reason": "两个弱环近邻，最终图中呈融合、扭曲的环结构；逐源通过不能确认单图可稳定区分两个实例。",
+      "action": "Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+    },
+    {
+      "scene": 53,
+      "image": "images\\train\\nf_000053_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 20262063,
+      "labelRows": "9;10",
+      "targetsInWholeScene": 30,
+      "reason": "两个环心接近，中心亮暗结构相互融合；需复核是否符合两个独立检测目标的视觉定义。",
+      "action": "Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+    },
+    {
+      "scene": 64,
+      "image": "images\\train\\nf_000064_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 20262050,
+      "labelRows": "4;17",
+      "targetsInWholeScene": 37,
+      "reason": "强环与较弱近邻环叠加，弱环独立归属不清晰；需复核逐源标签是否适合观察图检测。",
+      "action": "Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+    },
+    {
+      "scene": 74,
+      "image": "images\\train\\nf_000074_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 20262077,
+      "labelRows": "20;34",
+      "targetsInWholeScene": 63,
+      "reason": "同类框 IoU 约 0.636，中心相距约 10 像素，观察图中两实例分离存在歧义。",
+      "action": "Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+    },
+    {
+      "scene": 83,
+      "image": "images\\train\\nf_000083_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 20262083,
+      "labelRows": "23;25",
+      "targetsInWholeScene": 50,
+      "reason": "相邻中心的主环纹发生明显畸变和融合，需要确认两目标的标注口径。",
+      "action": "Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+    },
+    {
+      "scene": 93,
+      "image": "images\\train\\nf_000093_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 20262056,
+      "labelRows": "17;21",
+      "targetsInWholeScene": 27,
+      "reason": "强环掩盖弱环的独立中心；弱环逐源差异存在，但单图独立可辨性不足以直接签核。",
+      "action": "Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+    }
+  ],
+  "provisionalSubset": {
+    "parents": 94,
+    "tiles": 774,
+    "splitStatistics": [
+      {
+        "split": "train",
+        "parents": 75,
+        "tiles": 603,
+        "rings": 1132,
+        "dark": 459
+      },
+      {
+        "split": "val",
+        "parents": 9,
+        "tiles": 81,
+        "rings": 130,
+        "dark": 55
+      },
+      {
+        "split": "test",
+        "parents": 10,
+        "tiles": 90,
+        "rings": 173,
+        "dark": 48
+      }
+    ],
+    "configDirectory": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000\\development_qa\\provisional_baseline_lists"
+  },
+  "description": "已查看 5 页全部母图总览，以及最弱环、最高重叠对、混合遮挡、暗斑家族、尺寸极值、分层随机样本和覆盖全部 30 个弱/密集场景的原像素局部（同时查看带框版）。共 306 个局部格，251 个唯一目标；其中 12 个环、6 张母图因近邻融合或强弱环叠加标为 needs_review。其余 239 个抽查目标未见明显问题，1988 个目标尚未逐一目审。生成器的 trainingEligible 仅表示自动结构规则通过。",
+  "limitations": "Known ambiguous scenes remain in original 100-scene candidate and original tile export. Provisional lists exclude all images/tiles of these six parents without deleting any label or changing any split. The remaining 94 scenes are not exhaustively visually certified."
+}

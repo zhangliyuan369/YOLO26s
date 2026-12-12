@@ -1,0 +1,3 @@
+radius_um,distance_mm,edge_width_um,visible,support_diameter_px,support_diameter_mm,diameter_fraction_of_2048,peak_abs_contrast,resolved_extrema_pairs,search_limit_reached,convergence_relative_signal_l2,convergence_max_abs_error,convergence_passed,pixel_samples_per_axis,candidate,tag,elapsed_seconds
+40,100,4,1,52,0.832,0.025390625,0.145323224183905,2,0,0.00271770015960675,0.000132754731413831,1,8,1,a40_um_z100_mm,2.6061369
+60,100,6,1,60,0.96,0.029296875,0.269686679604328,1,0,0.00184720239730899,0.000141564568505115,1,8,1,a60_um_z100_mm,0.7215364

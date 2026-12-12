@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "sceneCount": 8,
+  "classCounts": [
+    162,
+    67
+  ],
+  "independentTargets": 229,
+  "minimumCenterDistancePx": 38.5928052627036,
+  "minimumSpacingRatio": 1.000559006379041,
+  "sourceSupportsSeparatedIndependentlyVerified": true,
+  "splitCounts": {
+    "train": 4,
+    "val": 2,
+    "test": 2
+  },
+  "generationAttempts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    3,
+    1
+  ],
+  "duplicateImages": 0,
+  "duplicateSeeds": 0,
+  "invisibleSources": 0,
+  "allMorphologyAndObservedScreensPassed": true,
+  "nearRingTargets": 77,
+  "ringRingBoxOverlapPairs": 39,
+  "maximumRingIoU": 0.17468742683601457,
+  "ringBoxRangePx": [
+    47.20175104000009,
+    79.7313024
+  ],
+  "manualReviewStatus": "agent_review_complete_expert_signoff_pending",
+  "noTrainingRun": true
+}

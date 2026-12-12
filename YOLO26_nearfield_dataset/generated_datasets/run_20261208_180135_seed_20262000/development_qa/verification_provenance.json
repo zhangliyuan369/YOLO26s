@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "generationSnapshotMatchesCurrentMATLABFiles": 38,
+  "verificationSources": [
+    {
+      "file": "tools/run_development_batch.m",
+      "sha256": "5362df8411ab8bd01cf7c36cdcea9ce08fbd5c06e6fb41272b6617ea12dfe851"
+    },
+    {
+      "file": "tools/verify_development_subset.mjs",
+      "sha256": "f0ffea6b6010f3221396abc8114a4a0d01156c3c882abdaffe9b5f030a19611e"
+    },
+    {
+      "file": "tools/record_development_visual_review.mjs",
+      "sha256": "9d58a45aa68a7a3cc5a94fd9e80851ce059fd152429a65b6bd1fa84bf4ca5cfb"
+    },
+    {
+      "file": "tools/finalize_development_checks.m",
+      "sha256": "c15d2f337f544d4c623e3d011d3b99f4ffa085e8eddc9c237e8b94350ef1be5f"
+    },
+    {
+      "file": "tools/check_development_crop_preflight.m",
+      "sha256": "8cbefd6fcc0ad9ac666c23b65e9d40340170e05f678bb72283caa2ef02d96595"
+    },
+    {
+      "file": "tools/audit_development_artifacts.mjs",
+      "sha256": "e0cf647e0052f9b1e40d4dfc98b09420e6dac9fe60fd79583b234af3a6a81f54"
+    },
+    {
+      "file": "tools/verify_tile_geometry.mjs",
+      "sha256": "360bdb68c55abd3fcd7a3a4d8c934fa90f312b5050ade5817a1d80894a21ce83"
+    },
+    {
+      "file": "tools/verify_development_guard.mjs",
+      "sha256": "48a3d4bcf7f6e3052e49dfdaf6516a1840f2cf672bc92b6ca7a001f92e228c5a"
+    },
+    {
+      "file": "tools/write_development_report.mjs",
+      "sha256": "e122c9e3ce78e42eed483c362c9f131a0b5f43df3c37853a4a32b86efff9906e"
+    },
+    {
+      "file": "tools/finalize_development_provenance.mjs",
+      "sha256": "b9ee402810d7a0a8d94923e55f4d72553df817a48b8c0e6bc915d46aef90c7ca"
+    },
+    {
+      "file": "matlab/review_nearfield_development.m",
+      "sha256": "68c6fa7950c9b82578ee457a113cb2674cdcf1d02b453ab659eae8a4462e375c"
+    }
+  ],
+  "verificationArtifacts": [
+    {
+      "file": "development_qa/development_audit.json",
+      "sha256": "b2fd299e31854eaa395e0a1f2a086d8a52e1220462f56ddd22b9d23ffe4a2d84"
+    },
+    {
+      "file": "../../tile_experiments/tiles_768_tp5476e139_0cac_49ed_b427_7ef4c50ce990/independent_guard_split_check.json",
+      "sha256": "3221e2f5d47915ec8752723d0e0f700858643445cd1058becb724f8605753fd9"
+    },
+    {
+      "file": "../../tile_experiments/tiles_768_tp5476e139_0cac_49ed_b427_7ef4c50ce990/independent_geometry_check.json",
+      "sha256": "951897177b3fce6f7a8c18509008e631fc30bfc8a43d80df86d7badcd928ee2f"
+    },
+    {
+      "file": "development_qa/oracle_mapping_check.json",
+      "sha256": "24fafe9bdc6e6ab5651a8cbec26c58514b0be4fd045858b648816248223f23c3"
+    },
+    {
+      "file": "development_qa/visual_review.json",
+      "sha256": "69b37c508b143aa29754fa2f4c762a37a62f2ab10f378ffa22596085d7bdd8d0"
+    },
+    {
+      "file": "development_qa/matlab_static_check.json",
+      "sha256": "8cd43062543b8bd2e91855e4bfba99f1f1728927a7d3d0800adc4825927d8ba4"
+    },
+    {
+      "file": "development_qa/provisional_subset_check.json",
+      "sha256": "b0009fcd17b80e4a82e227144ae06eb9673dbedbdb87ea5398070be363e4fdb1"
+    }
+  ],
+  "note": "Generation snapshot retained. Verification source snapshot is separate. Re-run snapshot after any QA report/source changes."
+}

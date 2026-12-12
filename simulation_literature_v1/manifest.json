@@ -1,0 +1,103 @@
+{
+  "scenes": [
+    {
+      "name": "scene_0001_clear",
+      "style": "clear",
+      "checks": {
+        "gridSize": 5120,
+        "finePitch_m": 8E-6,
+        "paddedFieldWidth_m": 0.040959999999999996,
+        "fieldWidth_m": 0.032768,
+        "conservativeTFStepLimit_m": 0.93356125356125352,
+        "propagationSteps_m": [
+          0.35487053857971029,
+          0.23194042870142062,
+          0.25414529928884466
+        ],
+        "maxPropagationRelativeEnergyError": 4.4408920985006262E-16,
+        "saturationFractionBeforeImpulses": 0,
+        "pixelAreaIntegrationApplied": true,
+        "globalPSFApplied": false,
+        "localContrastEnhancementApplied": false,
+        "sharpeningApplied": false,
+        "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+      }
+    },
+    {
+      "name": "scene_0002_mixed",
+      "style": "mixed",
+      "checks": {
+        "gridSize": 5120,
+        "finePitch_m": 8E-6,
+        "paddedFieldWidth_m": 0.040959999999999996,
+        "fieldWidth_m": 0.032768,
+        "conservativeTFStepLimit_m": 0.93356125356125352,
+        "propagationSteps_m": [
+          0.28427116749205339,
+          0.30525267244267273,
+          0.25855951534491239
+        ],
+        "maxPropagationRelativeEnergyError": 6.6613381477509392E-16,
+        "saturationFractionBeforeImpulses": 0,
+        "pixelAreaIntegrationApplied": true,
+        "globalPSFApplied": false,
+        "localContrastEnhancementApplied": false,
+        "sharpeningApplied": false,
+        "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+      }
+    },
+    {
+      "name": "scene_0003_weak",
+      "style": "weak",
+      "checks": {
+        "gridSize": 5120,
+        "finePitch_m": 8E-6,
+        "paddedFieldWidth_m": 0.040959999999999996,
+        "fieldWidth_m": 0.032768,
+        "conservativeTFStepLimit_m": 0.93356125356125352,
+        "propagationSteps_m": [
+          0.36520248325085636,
+          0.3030112696602697,
+          0.21067127713487907
+        ],
+        "maxPropagationRelativeEnergyError": 4.4408920985006262E-16,
+        "saturationFractionBeforeImpulses": 0,
+        "pixelAreaIntegrationApplied": true,
+        "globalPSFApplied": false,
+        "localContrastEnhancementApplied": false,
+        "sharpeningApplied": false,
+        "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+      }
+    },
+    {
+      "name": "scene_0004_crowded",
+      "style": "crowded",
+      "checks": {
+        "gridSize": 5120,
+        "finePitch_m": 8E-6,
+        "paddedFieldWidth_m": 0.040959999999999996,
+        "fieldWidth_m": 0.032768,
+        "conservativeTFStepLimit_m": 0.93356125356125352,
+        "propagationSteps_m": [
+          0.35420583372957293,
+          0.27089887854151856,
+          0.25957123853436143
+        ],
+        "maxPropagationRelativeEnergyError": 6.6613381477509392E-16,
+        "saturationFractionBeforeImpulses": 0,
+        "pixelAreaIntegrationApplied": true,
+        "globalPSFApplied": false,
+        "localContrastEnhancementApplied": false,
+        "sharpeningApplied": false,
+        "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+      }
+    }
+  ],
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "physicalCalibrationAvailable": false,
+  "backgroundSource": "Synthetic; the reference contains page screenshots only",
+  "purpose": "Simulation samples for review before dataset annotation"
+}

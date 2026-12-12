@@ -1,0 +1,10 @@
+{
+  "status": "small_validation_complete_expert_signoff_pending",
+  "qualityVersion": "observed-annular-pair-v2",
+  "sceneCount": 8,
+  "independentTargets": 229,
+  "agentVisualReviewComplete": true,
+  "trainingRun": false,
+  "fullDatasetRelease": false,
+  "nextStep": "Parameter matrix for radius, strength, center distance and cross-class occlusion; determine baseline and hard-case boundaries before scaling up."
+}

@@ -1,0 +1,8 @@
+# Diagnostic tiles; inspect manifest.json before training.
+path: "E:/Program Files/feiq/RecvFace/近场图像/YOLO26_nearfield_dataset/tile_experiments/tiles_768_tpaacbef23_7a3d_40f2_85ed_21f014a5ef34"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: diffraction_ring
+  1: dark_spot

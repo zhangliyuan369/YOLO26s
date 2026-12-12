@@ -1,0 +1,9 @@
+image,split,style,seed,ring_count,dark_count,nominal_count,invisible_count,sha256
+images\train\nf_000001_ring_only.png,train,ring_only,20263001,24,0,24,0,b28660ed9894773fcf70e0103d36bc2e6116e522b52328e3fdd9148355c9d718
+images\train\nf_000002_mixed.png,train,mixed,20263002,9,10,19,0,1d96671c806b09ec6e35ad7650a4b01c78c4ea7a41826184b7ea620107ea069a
+images\train\nf_000003_weak.png,train,weak,20263003,16,10,26,0,a1c23d448be01e3ff84c0cac8614c3dac0526e9b1b5805f5a83f7d8e47edf1ba
+images\train\nf_000004_crowded.png,train,crowded,20263004,38,17,55,0,6317c3c5921387dca279ceb0a9cf1405bf0fa05591a01d2763ad29061f4ddbac
+images\val\nf_000005_weak.png,val,weak,20263005,29,7,36,0,f70d0482112ec1a365a5b901e5211ac1baafaedb80a1ea39107796e3889a0cf1
+images\val\nf_000006_dark_only.png,val,dark_only,20263006,0,8,8,0,ac20292ede98e5554769740667315813a590066b84b533e16e2e3de6303d7a2d
+images\test\nf_000007_crowded.png,test,crowded,20263007,46,15,61,0,aca0680d1acb17ae233132edecbab3ffb6e6210ff7bef6872834df5ed99746fe
+images\test\nf_000008_background_only.png,test,background_only,20263008,0,0,0,0,eab912a755c1616f197990170e7695362e9afe9edeceedaee7396a9db1d2b9c0

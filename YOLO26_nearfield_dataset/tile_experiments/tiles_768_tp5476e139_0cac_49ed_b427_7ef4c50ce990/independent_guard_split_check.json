@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "trainTiles": 648,
+  "evaluationTiles": 180,
+  "parents": 100,
+  "trainingGuardPixels": 4,
+  "expandedBoxIntersectionChecks": 16225,
+  "allTrainingIntersectionsContainWholeGuardedBox": true,
+  "evaluationFixedNineTileGrid": true,
+  "eachParentUsesOnlyOwnSplit": true,
+  "noDuplicateCropOriginsWithinParent": true,
+  "limitation": "Geometry check only; no detector has been trained or evaluated."
+}

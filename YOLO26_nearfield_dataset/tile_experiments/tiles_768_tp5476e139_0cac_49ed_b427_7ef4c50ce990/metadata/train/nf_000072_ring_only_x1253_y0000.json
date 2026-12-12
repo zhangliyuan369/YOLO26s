@@ -1,0 +1,43 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000",
+  "parentImage": "images\\train\\nf_000072_ring_only.png",
+  "parentSeed": 2.0262013E+7,
+  "split": "train",
+  "originXY_px": [
+    1253,
+    0
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    15,
+    21
+  ],
+  "boxPxLocal": [
+    [
+      4.7249996799998826,
+      649.05954304,
+      77.611496960000068,
+      721.94604032
+    ],
+    [
+      67.723036159999992,
+      498.86397439999996,
+      127.87568383999997,
+      559.01662207999993
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

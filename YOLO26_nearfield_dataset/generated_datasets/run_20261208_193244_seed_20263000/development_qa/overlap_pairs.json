@@ -1,0 +1,386 @@
+[
+  {
+    "scene": 1,
+    "first": 1,
+    "second": 2,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.17468742683601457
+  },
+  {
+    "scene": 1,
+    "first": 4,
+    "second": 5,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.07101222527289244
+  },
+  {
+    "scene": 1,
+    "first": 7,
+    "second": 8,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.062111983219709656
+  },
+  {
+    "scene": 1,
+    "first": 13,
+    "second": 14,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.07604849535735621
+  },
+  {
+    "scene": 1,
+    "first": 19,
+    "second": 20,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.16605383163262624
+  },
+  {
+    "scene": 2,
+    "first": 25,
+    "second": 26,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.06560270141194875
+  },
+  {
+    "scene": 2,
+    "first": 30,
+    "second": 33,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.04674835397705419
+  },
+  {
+    "scene": 2,
+    "first": 31,
+    "second": 32,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.17352026721722882
+  },
+  {
+    "scene": 3,
+    "first": 44,
+    "second": 45,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.1217242126182156
+  },
+  {
+    "scene": 3,
+    "first": 50,
+    "second": 51,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.128585518008839
+  },
+  {
+    "scene": 3,
+    "first": 54,
+    "second": 57,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.09131633095059723
+  },
+  {
+    "scene": 4,
+    "first": 70,
+    "second": 71,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.07461559487841551
+  },
+  {
+    "scene": 4,
+    "first": 70,
+    "second": 76,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.04423098459648643
+  },
+  {
+    "scene": 4,
+    "first": 76,
+    "second": 77,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.09220421411512006
+  },
+  {
+    "scene": 4,
+    "first": 76,
+    "second": 91,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.0013017517119447615
+  },
+  {
+    "scene": 4,
+    "first": 77,
+    "second": 91,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.009029726247892627
+  },
+  {
+    "scene": 4,
+    "first": 81,
+    "second": 92,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.044273292693371144
+  },
+  {
+    "scene": 4,
+    "first": 81,
+    "second": 122,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.021772258961720223
+  },
+  {
+    "scene": 4,
+    "first": 82,
+    "second": 83,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.1559351950800479
+  },
+  {
+    "scene": 4,
+    "first": 82,
+    "second": 119,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.012224804432858222
+  },
+  {
+    "scene": 4,
+    "first": 85,
+    "second": 93,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.001722893247764566
+  },
+  {
+    "scene": 4,
+    "first": 88,
+    "second": 89,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.08147580408273872
+  },
+  {
+    "scene": 4,
+    "first": 92,
+    "second": 96,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.0007056443786746831
+  },
+  {
+    "scene": 4,
+    "first": 94,
+    "second": 95,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.16951365209535155
+  },
+  {
+    "scene": 4,
+    "first": 96,
+    "second": 123,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.007525937695373141
+  },
+  {
+    "scene": 4,
+    "first": 100,
+    "second": 101,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.12756208631321572
+  },
+  {
+    "scene": 4,
+    "first": 106,
+    "second": 107,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.06893449809199284
+  },
+  {
+    "scene": 4,
+    "first": 107,
+    "second": 111,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.013619235821167752
+  },
+  {
+    "scene": 5,
+    "first": 125,
+    "second": 126,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.047253501328949656
+  },
+  {
+    "scene": 5,
+    "first": 128,
+    "second": 140,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.02705800726604729
+  },
+  {
+    "scene": 5,
+    "first": 131,
+    "second": 132,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.06142220212897
+  },
+  {
+    "scene": 5,
+    "first": 137,
+    "second": 138,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.09072523954851384
+  },
+  {
+    "scene": 5,
+    "first": 143,
+    "second": 144,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.10935582939980865
+  },
+  {
+    "scene": 5,
+    "first": 149,
+    "second": 150,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.1351533111162601
+  },
+  {
+    "scene": 7,
+    "first": 169,
+    "second": 174,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.008362379863881109
+  },
+  {
+    "scene": 7,
+    "first": 171,
+    "second": 185,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.004326289962771064
+  },
+  {
+    "scene": 7,
+    "first": 173,
+    "second": 199,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.00029776136628894553
+  },
+  {
+    "scene": 7,
+    "first": 174,
+    "second": 206,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.05921320415403914
+  },
+  {
+    "scene": 7,
+    "first": 178,
+    "second": 209,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.07637029848682039
+  },
+  {
+    "scene": 7,
+    "first": 178,
+    "second": 228,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.0979737002087919
+  },
+  {
+    "scene": 7,
+    "first": 182,
+    "second": 207,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.16990532570613598
+  },
+  {
+    "scene": 7,
+    "first": 182,
+    "second": 224,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.0012334249529170668
+  },
+  {
+    "scene": 7,
+    "first": 183,
+    "second": 225,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.00294703139988669
+  },
+  {
+    "scene": 7,
+    "first": 184,
+    "second": 217,
+    "firstClass": 0,
+    "secondClass": 1,
+    "iou": 0.09741602296592451
+  },
+  {
+    "scene": 7,
+    "first": 190,
+    "second": 210,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.05378338441906686
+  },
+  {
+    "scene": 7,
+    "first": 193,
+    "second": 194,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.13402885016312077
+  },
+  {
+    "scene": 7,
+    "first": 201,
+    "second": 209,
+    "firstClass": 0,
+    "secondClass": 0,
+    "iou": 0.0845253936612853
+  },
+  {
+    "scene": 7,
+    "first": 221,
+    "second": 222,
+    "firstClass": 1,
+    "secondClass": 1,
+    "iou": 0.19117658352938838
+  }
+]

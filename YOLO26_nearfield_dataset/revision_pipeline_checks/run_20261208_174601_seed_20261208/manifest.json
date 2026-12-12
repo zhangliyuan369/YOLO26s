@@ -1,0 +1,50 @@
+{
+  "createdAt": "2026-12-08 17:46:07",
+  "seed": 2.0261208E+7,
+  "sceneCount": 1,
+  "splitRatios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "splitCounts": [
+    0,
+    1,
+    0
+  ],
+  "classNames": [
+    "diffraction_ring",
+    "dark_spot"
+  ],
+  "classCounts": [
+    0,
+    0
+  ],
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "labelFormat": "YOLO normalized cx cy width height",
+  "ringLabelRule": "Resolved alternating principal fringes from signed source removal; annular/sector contrast and camera noise; one-pixel outer margin. Unresolved sources keep v2 fallback.",
+  "darkSpotLabelRule": "Visible attenuation support; randomized circle, ellipse and smooth irregular radial shape families.",
+  "limitations": "Synthetic single-plane model with uncalibrated imaging parameters; annular noise independence is approximate after preprocessing.",
+  "scenes": {
+    "image": "images\\val\\nf_000001_background_only.png",
+    "split": "val",
+    "style": "background_only",
+    "seed": 2.0262999E+7,
+    "ringCount": 0,
+    "darkSpotCount": 0,
+    "labelCount": 0,
+    "previewSaved": false
+  },
+  "profile": "small_defect_revision",
+  "scenePlan": {
+    "style": "background_only",
+    "split": "val",
+    "sceneSeed": 2.0262999E+7
+  },
+  "splitAllocation": "Explicit per-style scene plan",
+  "annotationRuleVersion": "synthetic-principal-fringes-v3-candidate",
+  "releaseStatus": "Revision validation only; visual sign-off pending."
+}

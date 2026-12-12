@@ -1,0 +1,1941 @@
+{
+  "createdAt": "2026-12-08 18:52:48",
+  "seed": 2.0262E+7,
+  "sceneCount": 100,
+  "splitRatios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "splitCounts": [
+    80,
+    10,
+    10
+  ],
+  "classNames": [
+    "diffraction_ring",
+    "dark_spot"
+  ],
+  "classCounts": [
+    1609,
+    630
+  ],
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "labelFormat": "YOLO normalized cx cy width height",
+  "ringLabelRule": "One independent box per visible source using source-specific principal-fringe support. Overlapping or nested boxes never merge or suppress an instance. Unresolved morphology retains a legacy fallback and is flagged for review.",
+  "darkSpotLabelRule": "Visible attenuation support; randomized circle, ellipse and smooth irregular radial shape families.",
+  "limitations": "Synthetic single-plane model with uncalibrated imaging parameters; annular noise independence is approximate after preprocessing.",
+  "scenes": [
+    {
+      "image": "images\\train\\nf_000001_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262086E+7,
+      "ringCount": 33,
+      "darkSpotCount": 18,
+      "labelCount": 51,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 1,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000002_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262025E+7,
+      "ringCount": 0,
+      "darkSpotCount": 9,
+      "labelCount": 9,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 2,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000003_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262022E+7,
+      "ringCount": 0,
+      "darkSpotCount": 4,
+      "labelCount": 4,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 3,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000004_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262051E+7,
+      "ringCount": 13,
+      "darkSpotCount": 12,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 4,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000005_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262029E+7,
+      "ringCount": 0,
+      "darkSpotCount": 10,
+      "labelCount": 10,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 5,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000006_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262093E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 6,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000007_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262012E+7,
+      "ringCount": 24,
+      "darkSpotCount": 0,
+      "labelCount": 24,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 7,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000008_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262046E+7,
+      "ringCount": 24,
+      "darkSpotCount": 12,
+      "labelCount": 36,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 8,
+      "ringOverlapPairCount": 6,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000009_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262044E+7,
+      "ringCount": 10,
+      "darkSpotCount": 3,
+      "labelCount": 13,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 9,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000010_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262002E+7,
+      "ringCount": 16,
+      "darkSpotCount": 0,
+      "labelCount": 16,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 10,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000011_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262016E+7,
+      "ringCount": 16,
+      "darkSpotCount": 0,
+      "labelCount": 16,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 11,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000012_background_only.png",
+      "split": "val",
+      "style": "background_only",
+      "seed": 2.0262099E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 12,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000013_ring_only.png",
+      "split": "test",
+      "style": "ring_only",
+      "seed": 2.0262019E+7,
+      "ringCount": 25,
+      "darkSpotCount": 0,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 13,
+      "ringOverlapPairCount": 6,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000014_mixed.png",
+      "split": "val",
+      "style": "mixed",
+      "seed": 2.0262058E+7,
+      "ringCount": 17,
+      "darkSpotCount": 12,
+      "labelCount": 29,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 14,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000015_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262062E+7,
+      "ringCount": 14,
+      "darkSpotCount": 4,
+      "labelCount": 18,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 15,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000016_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262048E+7,
+      "ringCount": 15,
+      "darkSpotCount": 5,
+      "labelCount": 20,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 16,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000017_crowded.png",
+      "split": "val",
+      "style": "crowded",
+      "seed": 2.0262088E+7,
+      "ringCount": 47,
+      "darkSpotCount": 12,
+      "labelCount": 59,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 17,
+      "ringOverlapPairCount": 16,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000018_dark_only.png",
+      "split": "test",
+      "style": "dark_only",
+      "seed": 2.0262039E+7,
+      "ringCount": 0,
+      "darkSpotCount": 5,
+      "labelCount": 5,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 18,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000019_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262069E+7,
+      "ringCount": 13,
+      "darkSpotCount": 5,
+      "labelCount": 18,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 19,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000020_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262055E+7,
+      "ringCount": 29,
+      "darkSpotCount": 12,
+      "labelCount": 41,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 20,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000021_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262027E+7,
+      "ringCount": 0,
+      "darkSpotCount": 12,
+      "labelCount": 12,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 21,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000022_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262091E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 22,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000023_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262054E+7,
+      "ringCount": 13,
+      "darkSpotCount": 12,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 23,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000024_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262066E+7,
+      "ringCount": 30,
+      "darkSpotCount": 3,
+      "labelCount": 33,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 24,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000025_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262076E+7,
+      "ringCount": 34,
+      "darkSpotCount": 13,
+      "labelCount": 47,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 25,
+      "ringOverlapPairCount": 16,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000026_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262036E+7,
+      "ringCount": 0,
+      "darkSpotCount": 5,
+      "labelCount": 5,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 26,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000027_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262047E+7,
+      "ringCount": 17,
+      "darkSpotCount": 4,
+      "labelCount": 21,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 27,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000028_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262041E+7,
+      "ringCount": 21,
+      "darkSpotCount": 9,
+      "labelCount": 30,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 28,
+      "ringOverlapPairCount": 6,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000029_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262015E+7,
+      "ringCount": 13,
+      "darkSpotCount": 0,
+      "labelCount": 13,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 29,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000030_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262097E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 30,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000031_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.026208E+7,
+      "ringCount": 32,
+      "darkSpotCount": 10,
+      "labelCount": 42,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 31,
+      "ringOverlapPairCount": 9,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000032_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.026203E+7,
+      "ringCount": 0,
+      "darkSpotCount": 9,
+      "labelCount": 9,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 32,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000033_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262031E+7,
+      "ringCount": 0,
+      "darkSpotCount": 5,
+      "labelCount": 5,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 33,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000034_crowded.png",
+      "split": "test",
+      "style": "crowded",
+      "seed": 2.0262089E+7,
+      "ringCount": 35,
+      "darkSpotCount": 8,
+      "labelCount": 43,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 34,
+      "ringOverlapPairCount": 10,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000035_weak.png",
+      "split": "test",
+      "style": "weak",
+      "seed": 2.0262075E+7,
+      "ringCount": 18,
+      "darkSpotCount": 9,
+      "labelCount": 27,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 35,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000036_mixed.png",
+      "split": "val",
+      "style": "mixed",
+      "seed": 2.0262057E+7,
+      "ringCount": 23,
+      "darkSpotCount": 12,
+      "labelCount": 35,
+      "previewSaved": true,
+      "reviewStatus": "needs_review_known_case",
+      "sceneNumber": 36,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000037_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262071E+7,
+      "ringCount": 29,
+      "darkSpotCount": 6,
+      "labelCount": 35,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 37,
+      "ringOverlapPairCount": 12,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000038_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.026207E+7,
+      "ringCount": 16,
+      "darkSpotCount": 6,
+      "labelCount": 22,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 38,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000039_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262082E+7,
+      "ringCount": 33,
+      "darkSpotCount": 17,
+      "labelCount": 50,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 39,
+      "ringOverlapPairCount": 8,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000040_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262072E+7,
+      "ringCount": 28,
+      "darkSpotCount": 8,
+      "labelCount": 36,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 40,
+      "ringOverlapPairCount": 10,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000041_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262045E+7,
+      "ringCount": 21,
+      "darkSpotCount": 12,
+      "labelCount": 33,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 41,
+      "ringOverlapPairCount": 6,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000042_mixed.png",
+      "split": "test",
+      "style": "mixed",
+      "seed": 2.0262059E+7,
+      "ringCount": 15,
+      "darkSpotCount": 7,
+      "labelCount": 22,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 42,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000043_mixed.png",
+      "split": "test",
+      "style": "mixed",
+      "seed": 2.026206E+7,
+      "ringCount": 16,
+      "darkSpotCount": 3,
+      "labelCount": 19,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 43,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000044_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262033E+7,
+      "ringCount": 0,
+      "darkSpotCount": 5,
+      "labelCount": 5,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 44,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000045_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262011E+7,
+      "ringCount": 12,
+      "darkSpotCount": 0,
+      "labelCount": 12,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 45,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000046_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262023E+7,
+      "ringCount": 0,
+      "darkSpotCount": 7,
+      "labelCount": 7,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 46,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000047_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262053E+7,
+      "ringCount": 18,
+      "darkSpotCount": 9,
+      "labelCount": 27,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 47,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000048_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262078E+7,
+      "ringCount": 40,
+      "darkSpotCount": 13,
+      "labelCount": 53,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 48,
+      "ringOverlapPairCount": 13,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000049_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262065E+7,
+      "ringCount": 23,
+      "darkSpotCount": 7,
+      "labelCount": 30,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 49,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000050_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262052E+7,
+      "ringCount": 17,
+      "darkSpotCount": 11,
+      "labelCount": 28,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 50,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000051_crowded.png",
+      "split": "test",
+      "style": "crowded",
+      "seed": 2.026209E+7,
+      "ringCount": 48,
+      "darkSpotCount": 9,
+      "labelCount": 57,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 51,
+      "ringOverlapPairCount": 20,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000052_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262028E+7,
+      "ringCount": 0,
+      "darkSpotCount": 6,
+      "labelCount": 6,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 52,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000053_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262063E+7,
+      "ringCount": 24,
+      "darkSpotCount": 6,
+      "labelCount": 30,
+      "previewSaved": true,
+      "reviewStatus": "needs_review_known_case",
+      "sceneNumber": 53,
+      "ringOverlapPairCount": 6,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000054_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262042E+7,
+      "ringCount": 13,
+      "darkSpotCount": 12,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 54,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000055_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262008E+7,
+      "ringCount": 15,
+      "darkSpotCount": 0,
+      "labelCount": 15,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 55,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000056_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262032E+7,
+      "ringCount": 0,
+      "darkSpotCount": 11,
+      "labelCount": 11,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 56,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000057_ring_only.png",
+      "split": "val",
+      "style": "ring_only",
+      "seed": 2.0262017E+7,
+      "ringCount": 23,
+      "darkSpotCount": 0,
+      "labelCount": 23,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 57,
+      "ringOverlapPairCount": 8,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000058_dark_only.png",
+      "split": "val",
+      "style": "dark_only",
+      "seed": 2.0262037E+7,
+      "ringCount": 0,
+      "darkSpotCount": 6,
+      "labelCount": 6,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 58,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000059_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262096E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 59,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000060_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262067E+7,
+      "ringCount": 19,
+      "darkSpotCount": 6,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 60,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000061_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262006E+7,
+      "ringCount": 26,
+      "darkSpotCount": 0,
+      "labelCount": 26,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 61,
+      "ringOverlapPairCount": 6,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000062_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262043E+7,
+      "ringCount": 12,
+      "darkSpotCount": 5,
+      "labelCount": 17,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 62,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000063_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262026E+7,
+      "ringCount": 0,
+      "darkSpotCount": 5,
+      "labelCount": 5,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 63,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000064_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.026205E+7,
+      "ringCount": 25,
+      "darkSpotCount": 12,
+      "labelCount": 37,
+      "previewSaved": true,
+      "reviewStatus": "needs_review_known_case",
+      "sceneNumber": 64,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000065_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262021E+7,
+      "ringCount": 0,
+      "darkSpotCount": 9,
+      "labelCount": 9,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 65,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000066_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262095E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 66,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000067_ring_only.png",
+      "split": "val",
+      "style": "ring_only",
+      "seed": 2.0262018E+7,
+      "ringCount": 12,
+      "darkSpotCount": 0,
+      "labelCount": 12,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 67,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000068_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262003E+7,
+      "ringCount": 22,
+      "darkSpotCount": 0,
+      "labelCount": 22,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 68,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000069_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262061E+7,
+      "ringCount": 12,
+      "darkSpotCount": 7,
+      "labelCount": 19,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 69,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000070_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262098E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 70,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000071_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262094E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 71,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000072_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262013E+7,
+      "ringCount": 28,
+      "darkSpotCount": 0,
+      "labelCount": 28,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 72,
+      "ringOverlapPairCount": 10,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000073_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262009E+7,
+      "ringCount": 26,
+      "darkSpotCount": 0,
+      "labelCount": 26,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 73,
+      "ringOverlapPairCount": 9,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000074_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262077E+7,
+      "ringCount": 45,
+      "darkSpotCount": 18,
+      "labelCount": 63,
+      "previewSaved": true,
+      "reviewStatus": "needs_review_known_case",
+      "sceneNumber": 74,
+      "ringOverlapPairCount": 22,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000075_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262079E+7,
+      "ringCount": 37,
+      "darkSpotCount": 16,
+      "labelCount": 53,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 75,
+      "ringOverlapPairCount": 13,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000076_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262081E+7,
+      "ringCount": 32,
+      "darkSpotCount": 13,
+      "labelCount": 45,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 76,
+      "ringOverlapPairCount": 10,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000077_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262049E+7,
+      "ringCount": 15,
+      "darkSpotCount": 10,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 77,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000078_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262084E+7,
+      "ringCount": 41,
+      "darkSpotCount": 11,
+      "labelCount": 52,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 78,
+      "ringOverlapPairCount": 26,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000079_weak.png",
+      "split": "val",
+      "style": "weak",
+      "seed": 2.0262073E+7,
+      "ringCount": 15,
+      "darkSpotCount": 10,
+      "labelCount": 25,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 79,
+      "ringOverlapPairCount": 4,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000080_weak.png",
+      "split": "val",
+      "style": "weak",
+      "seed": 2.0262074E+7,
+      "ringCount": 16,
+      "darkSpotCount": 4,
+      "labelCount": 20,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 80,
+      "ringOverlapPairCount": 7,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000081_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262024E+7,
+      "ringCount": 0,
+      "darkSpotCount": 4,
+      "labelCount": 4,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 81,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\val\\nf_000082_dark_only.png",
+      "split": "val",
+      "style": "dark_only",
+      "seed": 2.0262038E+7,
+      "ringCount": 0,
+      "darkSpotCount": 11,
+      "labelCount": 11,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 82,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000083_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262083E+7,
+      "ringCount": 35,
+      "darkSpotCount": 15,
+      "labelCount": 50,
+      "previewSaved": true,
+      "reviewStatus": "needs_review_known_case",
+      "sceneNumber": 83,
+      "ringOverlapPairCount": 19,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000084_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262035E+7,
+      "ringCount": 0,
+      "darkSpotCount": 11,
+      "labelCount": 11,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 84,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000085_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262014E+7,
+      "ringCount": 12,
+      "darkSpotCount": 0,
+      "labelCount": 12,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 85,
+      "ringOverlapPairCount": 2,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000086_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262087E+7,
+      "ringCount": 41,
+      "darkSpotCount": 15,
+      "labelCount": 56,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 86,
+      "ringOverlapPairCount": 20,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000087_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262068E+7,
+      "ringCount": 29,
+      "darkSpotCount": 9,
+      "labelCount": 38,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 87,
+      "ringOverlapPairCount": 8,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000088_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262004E+7,
+      "ringCount": 12,
+      "darkSpotCount": 0,
+      "labelCount": 12,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 88,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000089_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262005E+7,
+      "ringCount": 23,
+      "darkSpotCount": 0,
+      "labelCount": 23,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 89,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000090_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.0262034E+7,
+      "ringCount": 0,
+      "darkSpotCount": 11,
+      "labelCount": 11,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 90,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000091_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262007E+7,
+      "ringCount": 16,
+      "darkSpotCount": 0,
+      "labelCount": 16,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 91,
+      "ringOverlapPairCount": 10,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000092_ring_only.png",
+      "split": "test",
+      "style": "ring_only",
+      "seed": 2.026202E+7,
+      "ringCount": 16,
+      "darkSpotCount": 0,
+      "labelCount": 16,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 92,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000093_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0262056E+7,
+      "ringCount": 22,
+      "darkSpotCount": 5,
+      "labelCount": 27,
+      "previewSaved": true,
+      "reviewStatus": "needs_review_known_case",
+      "sceneNumber": 93,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000094_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0262001E+7,
+      "ringCount": 27,
+      "darkSpotCount": 0,
+      "labelCount": 27,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 94,
+      "ringOverlapPairCount": 9,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000095_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0262092E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 95,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000096_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0262064E+7,
+      "ringCount": 13,
+      "darkSpotCount": 9,
+      "labelCount": 22,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 96,
+      "ringOverlapPairCount": 5,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000097_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.026201E+7,
+      "ringCount": 19,
+      "darkSpotCount": 0,
+      "labelCount": 19,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 97,
+      "ringOverlapPairCount": 3,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\train\\nf_000098_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0262085E+7,
+      "ringCount": 38,
+      "darkSpotCount": 12,
+      "labelCount": 50,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 98,
+      "ringOverlapPairCount": 9,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000099_background_only.png",
+      "split": "test",
+      "style": "background_only",
+      "seed": 2.02621E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 99,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    },
+    {
+      "image": "images\\test\\nf_000100_dark_only.png",
+      "split": "test",
+      "style": "dark_only",
+      "seed": 2.026204E+7,
+      "ringCount": 0,
+      "darkSpotCount": 7,
+      "labelCount": 7,
+      "previewSaved": true,
+      "reviewStatus": "pending_visual_audit",
+      "sceneNumber": 100,
+      "ringOverlapPairCount": 0,
+      "nestedRingPairCount": 0
+    }
+  ],
+  "profile": "ring_source_instance_v4_existing_images",
+  "scenePlan": [
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262086E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262025E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262022E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262051E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262029E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262093E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262012E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262046E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262044E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262002E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262016E+7
+    },
+    {
+      "style": "background_only",
+      "split": "val",
+      "sceneSeed": 2.0262099E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "test",
+      "sceneSeed": 2.0262019E+7
+    },
+    {
+      "style": "mixed",
+      "split": "val",
+      "sceneSeed": 2.0262058E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262062E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262048E+7
+    },
+    {
+      "style": "crowded",
+      "split": "val",
+      "sceneSeed": 2.0262088E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "test",
+      "sceneSeed": 2.0262039E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262069E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262055E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262027E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262091E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262054E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262066E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262076E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262036E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262047E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262041E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262015E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262097E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.026208E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.026203E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262031E+7
+    },
+    {
+      "style": "crowded",
+      "split": "test",
+      "sceneSeed": 2.0262089E+7
+    },
+    {
+      "style": "weak",
+      "split": "test",
+      "sceneSeed": 2.0262075E+7
+    },
+    {
+      "style": "mixed",
+      "split": "val",
+      "sceneSeed": 2.0262057E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262071E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.026207E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262082E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262072E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262045E+7
+    },
+    {
+      "style": "mixed",
+      "split": "test",
+      "sceneSeed": 2.0262059E+7
+    },
+    {
+      "style": "mixed",
+      "split": "test",
+      "sceneSeed": 2.026206E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262033E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262011E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262023E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262053E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262078E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262065E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262052E+7
+    },
+    {
+      "style": "crowded",
+      "split": "test",
+      "sceneSeed": 2.026209E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262028E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262063E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262042E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262008E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262032E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "val",
+      "sceneSeed": 2.0262017E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "val",
+      "sceneSeed": 2.0262037E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262096E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262067E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262006E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262043E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262026E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.026205E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262021E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262095E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "val",
+      "sceneSeed": 2.0262018E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262003E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262061E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262098E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262094E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262013E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262009E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262077E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262079E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262081E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262049E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262084E+7
+    },
+    {
+      "style": "weak",
+      "split": "val",
+      "sceneSeed": 2.0262073E+7
+    },
+    {
+      "style": "weak",
+      "split": "val",
+      "sceneSeed": 2.0262074E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262024E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "val",
+      "sceneSeed": 2.0262038E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262083E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262035E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262014E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262087E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262068E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262004E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262005E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "train",
+      "sceneSeed": 2.0262034E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262007E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "test",
+      "sceneSeed": 2.026202E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0262056E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0262001E+7
+    },
+    {
+      "style": "background_only",
+      "split": "train",
+      "sceneSeed": 2.0262092E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0262064E+7
+    },
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.026201E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0262085E+7
+    },
+    {
+      "style": "background_only",
+      "split": "test",
+      "sceneSeed": 2.02621E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "test",
+      "sceneSeed": 2.026204E+7
+    }
+  ],
+  "splitAllocation": "Explicit per-style scene plan",
+  "annotationRuleVersion": "ring-source-instance-v4",
+  "releaseStatus": "V4 relabel candidate; no scene is represented as fully visually signed off.",
+  "sourceImageRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000",
+  "reviewPolicy": "Known scenes S036, S053, S064, S074, S083, S093 require review; all other scenes remain pending visual audit."
+}

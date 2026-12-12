@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000",
+  "parentImage": "images\\train\\nf_000016_mixed.png",
+  "parentSeed": 2.0262048E+7,
+  "split": "train",
+  "originXY_px": [
+    601,
+    640
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    3,
+    4,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "boxPxLocal": [
+    [
+      374.99715328,
+      516.56624128,
+      430.81412352000007,
+      572.38321152
+    ],
+    [
+      330.84471039999994,
+      514.47605247999991,
+      403.63366143999997,
+      587.26500351999994
+    ],
+    [
+      245.90168832000006,
+      316.95619072,
+      306.83540224,
+      377.88990463999994
+    ],
+    [
+      240.89456383999993,
+      351.01487104,
+      301.8252672,
+      411.94557439999994
+    ],
+    [
+      587.2889728,
+      149.54640383999993,
+      659.82063359999984,
+      222.07806463999998
+    ],
+    [
+      593.02077184,
+      192.05358592000005,
+      665.86712831999989,
+      264.8999424
+    ],
+    [
+      284.0738688,
+      507.74615040000003,
+      348.31506176000005,
+      571.98734335999984
+    ],
+    [
+      350.99998976000006,
+      163.00000255999998,
+      373.99999232000005,
+      186.00000511999997
+    ],
+    [
+      384.99999488000003,
+      192.99999744000002,
+      416.99999488000003,
+      221.00000767999995
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

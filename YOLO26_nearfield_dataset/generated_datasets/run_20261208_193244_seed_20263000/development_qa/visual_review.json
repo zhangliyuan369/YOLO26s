@@ -1,0 +1,21 @@
+{
+  "status": "agent_visual_review_complete",
+  "sceneCount": 8,
+  "uniqueTargetsReviewed": 229,
+  "ringTargetsReviewed": 162,
+  "darkTargetsReviewed": 67,
+  "rawPages": 7,
+  "boxedPages": 7,
+  "allMotherOverviewsReviewed": true,
+  "needsReviewTargets": [],
+  "reviewMethod": "Visual inspection by the coding agent of every all_targets_01..07 raw and boxed native-pixel gallery cell and the 8-scene overview. No sharpening or local contrast enhancement used.",
+  "reviewer": "Codex agent; not independent expert human annotation sign-off",
+  "challengingRetainedObjects": [
+    178,
+    184,
+    209,
+    217,
+    228
+  ],
+  "limitations": "Small hand-inspected validation only. The gate uses known synthetic centers/background. Conservative spacing, residual image-family bias and real-world transfer remain unresolved."
+}

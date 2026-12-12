@@ -1,0 +1,40 @@
+[
+  {
+    "radius_um": 40,
+    "distance_mm": 100,
+    "edge_width_um": 4,
+    "visible": true,
+    "support_diameter_px": 52,
+    "support_diameter_mm": 0.832,
+    "diameter_fraction_of_2048": 0.025390625,
+    "peak_abs_contrast": 0.14532322418390464,
+    "resolved_extrema_pairs": 2,
+    "search_limit_reached": false,
+    "convergence_relative_signal_l2": 0.0027177001596067466,
+    "convergence_max_abs_error": 0.0001327547314138311,
+    "convergence_passed": true,
+    "pixel_samples_per_axis": 8,
+    "candidate": true,
+    "tag": "a40_um_z100_mm",
+    "elapsed_seconds": 2.6061369
+  },
+  {
+    "radius_um": 60,
+    "distance_mm": 100,
+    "edge_width_um": 6,
+    "visible": true,
+    "support_diameter_px": 60,
+    "support_diameter_mm": 0.96,
+    "diameter_fraction_of_2048": 0.029296875,
+    "peak_abs_contrast": 0.26968667960432835,
+    "resolved_extrema_pairs": 1,
+    "search_limit_reached": false,
+    "convergence_relative_signal_l2": 0.0018472023973089935,
+    "convergence_max_abs_error": 0.00014156456850511479,
+    "convergence_passed": true,
+    "pixel_samples_per_axis": 8,
+    "candidate": true,
+    "tag": "a60_um_z100_mm",
+    "elapsed_seconds": 0.7215364
+  }
+]

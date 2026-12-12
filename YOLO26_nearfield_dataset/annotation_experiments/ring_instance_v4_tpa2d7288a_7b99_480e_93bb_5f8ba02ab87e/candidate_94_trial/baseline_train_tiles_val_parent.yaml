@@ -1,0 +1,12 @@
+# This file selects full validation parents; it does not enforce native sampling.
+# Validate at the native 2048 scale, or use fixed windows and score mapped parent detections.
+# A 768-size full-parent validation would shrink objects to 0.375 of their native size.
+# YOLO26 exploratory baseline: training tiles, full parent-image validation.
+# The inherited development test split is intentionally omitted from this config.
+path: "E:/Program Files/feiq/RecvFace/近场图像/YOLO26_nearfield_dataset/annotation_experiments/ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e/candidate_94_trial"
+train: training_lists/train_tiles.txt
+val: training_lists/val_parents.txt
+names:
+  0: diffraction_ring
+  1: dark_spot
+

@@ -1,0 +1,809 @@
+{
+  "status": "passed",
+  "isolated": {
+    "version": "observed-annular-pair-v2",
+    "accepted": true,
+    "ringCount": 1,
+    "rejectedRingIds": [],
+    "geometryRejectedRingIds": [],
+    "observationRejectedRingIds": [],
+    "objects": {
+      "id": 1,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 0,
+      "nearestDistance_px": [],
+      "minimumSpacingRatio": [],
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.27058823529411768,
+        0.27058823529411768,
+        0.27058823529411768,
+        0.27058823529411768,
+        0.27058823529411768,
+        0.27058823529411768,
+        0.27058823529411768,
+        0.27058823529411768
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "featureless": {
+    "version": "observed-annular-pair-v2",
+    "accepted": false,
+    "ringCount": 1,
+    "rejectedRingIds": 1,
+    "geometryRejectedRingIds": [],
+    "observationRejectedRingIds": 1,
+    "objects": {
+      "id": 1,
+      "geometryAccepted": true,
+      "observedAccepted": false,
+      "accepted": false,
+      "nearestRingId": 0,
+      "nearestDistance_px": [],
+      "minimumSpacingRatio": [],
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        -0,
+        -0,
+        -0,
+        -0,
+        -0,
+        -0,
+        -0,
+        -0
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "sectorPass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "passingSectorFraction": 0,
+      "reason": "final-image reference fringe pair unresolved in at least five sectors"
+    },
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "monotoneBlob": {
+    "version": "observed-annular-pair-v2",
+    "accepted": false,
+    "ringCount": 1,
+    "rejectedRingIds": 1,
+    "geometryRejectedRingIds": [],
+    "observationRejectedRingIds": 1,
+    "objects": {
+      "id": 1,
+      "geometryAccepted": true,
+      "observedAccepted": false,
+      "accepted": false,
+      "nearestRingId": 0,
+      "nearestDistance_px": [],
+      "minimumSpacingRatio": [],
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.047058823529411792,
+        0.047058823529411792,
+        0.047058823529411792,
+        0.047058823529411792,
+        0.047058823529411792,
+        0.047058823529411792,
+        0.047058823529411792,
+        0.047058823529411792
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ],
+        [
+          null,
+          0
+        ]
+      ],
+      "sectorPass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "passingSectorFraction": 0,
+      "reason": "final-image reference fringe pair unresolved in at least five sectors"
+    },
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "blurredRing": {
+    "version": "observed-annular-pair-v2",
+    "accepted": false,
+    "ringCount": 1,
+    "rejectedRingIds": 1,
+    "geometryRejectedRingIds": [],
+    "observationRejectedRingIds": 1,
+    "objects": {
+      "id": 1,
+      "geometryAccepted": true,
+      "observedAccepted": false,
+      "accepted": false,
+      "nearestRingId": 0,
+      "nearestDistance_px": [],
+      "minimumSpacingRatio": [],
+      "referenceRadii_px": [
+        8.5,
+        14.5
+      ],
+      "sectorPairContrast": [
+        0.01176470588235279,
+        0.01176470588235279,
+        0.01176470588235279,
+        0.01176470588235279,
+        0.01176470588235279,
+        0.01176470588235279,
+        0.01176470588235279,
+        0.01176470588235279
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ],
+        [
+          null,
+          2
+        ]
+      ],
+      "sectorPass": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "passingSectorFraction": 0,
+      "reason": "final-image reference fringe pair unresolved in at least five sectors"
+    },
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "partialOverlap48px": {
+    "version": "observed-annular-pair-v2",
+    "accepted": true,
+    "ringCount": 2,
+    "rejectedRingIds": [],
+    "geometryRejectedRingIds": [],
+    "observationRejectedRingIds": [],
+    "objects": [
+      {
+        "id": 1,
+        "geometryAccepted": true,
+        "observedAccepted": true,
+        "accepted": true,
+        "nearestRingId": 2,
+        "nearestDistance_px": 48,
+        "minimumSpacingRatio": 1.2286560521848156,
+        "referenceRadii_px": [
+          8.5,
+          14.5
+        ],
+        "sectorPairContrast": [
+          0.27058823529411768,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.28235294117647064,
+          0.28235294117647064,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.27058823529411768
+        ],
+        "sectorRequiredContrast": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "sectorRadiusErrors_px": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "sectorPass": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passingSectorFraction": 1,
+        "reason": "passed candidate spacing and observed fringe-pair screens"
+      },
+      {
+        "id": 2,
+        "geometryAccepted": true,
+        "observedAccepted": true,
+        "accepted": true,
+        "nearestRingId": 1,
+        "nearestDistance_px": 48,
+        "minimumSpacingRatio": 1.2286560521848156,
+        "referenceRadii_px": [
+          8.5,
+          14.5
+        ],
+        "sectorPairContrast": [
+          0.28235294117647064,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.27058823529411768,
+          0.28235294117647064
+        ],
+        "sectorRequiredContrast": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "sectorRadiusErrors_px": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "sectorPass": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passingSectorFraction": 1,
+        "reason": "passed candidate spacing and observed fringe-pair screens"
+      }
+    ],
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "fusedPair10px": {
+    "version": "observed-annular-pair-v2",
+    "accepted": false,
+    "ringCount": 2,
+    "rejectedRingIds": [
+      1,
+      2
+    ],
+    "geometryRejectedRingIds": [
+      1,
+      2
+    ],
+    "observationRejectedRingIds": [],
+    "objects": [
+      {
+        "id": 1,
+        "geometryAccepted": false,
+        "observedAccepted": true,
+        "accepted": false,
+        "nearestRingId": 2,
+        "nearestDistance_px": 10,
+        "minimumSpacingRatio": 0.25597001087183657,
+        "referenceRadii_px": [
+          8.5,
+          14.5
+        ],
+        "sectorPairContrast": [
+          0.31764705882352939,
+          0.18823529411764703,
+          0.43529411764705883,
+          0.17647058823529424,
+          0.16470588235294126,
+          0.43529411764705883,
+          0.16470588235294126,
+          0.32941176470588235
+        ],
+        "sectorRequiredContrast": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "sectorRadiusErrors_px": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "sectorPass": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passingSectorFraction": 1,
+        "reason": "ring centers too close for the candidate baseline"
+      },
+      {
+        "id": 2,
+        "geometryAccepted": false,
+        "observedAccepted": true,
+        "accepted": false,
+        "nearestRingId": 1,
+        "nearestDistance_px": 10,
+        "minimumSpacingRatio": 0.25597001087183657,
+        "referenceRadii_px": [
+          8.5,
+          14.5
+        ],
+        "sectorPairContrast": [
+          0.16470588235294126,
+          0.43529411764705883,
+          0.16470588235294126,
+          0.32941176470588235,
+          0.31764705882352939,
+          0.18823529411764703,
+          0.43529411764705883,
+          0.17647058823529424
+        ],
+        "sectorRequiredContrast": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "sectorRadiusErrors_px": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "sectorPass": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "passingSectorFraction": 1,
+        "reason": "ring centers too close for the candidate baseline"
+      }
+    ],
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "weak80umAmplitude088": {
+    "version": "observed-annular-pair-v2",
+    "accepted": true,
+    "ringCount": 1,
+    "rejectedRingIds": [],
+    "geometryRejectedRingIds": [],
+    "observationRejectedRingIds": [],
+    "objects": {
+      "id": 1,
+      "geometryAccepted": true,
+      "observedAccepted": true,
+      "accepted": true,
+      "nearestRingId": 0,
+      "nearestDistance_px": [],
+      "minimumSpacingRatio": [],
+      "referenceRadii_px": [
+        9.5,
+        15.5
+      ],
+      "sectorPairContrast": [
+        0.12941176470588253,
+        0.12941176470588253,
+        0.12941176470588253,
+        0.12941176470588253,
+        0.12941176470588253,
+        0.12941176470588253,
+        0.12941176470588253,
+        0.12941176470588253
+      ],
+      "sectorRequiredContrast": [
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01,
+        0.01
+      ],
+      "sectorRadiusErrors_px": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sectorPass": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "passingSectorFraction": 1,
+      "reason": "passed candidate spacing and observed fringe-pair screens"
+    },
+    "knownSyntheticBackgroundUsed": true,
+    "finalImageQuantizationBits": 8,
+    "manualReviewRequired": true,
+    "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+  },
+  "note": "Deterministic unit and physics controls for this candidate heuristic only."
+}

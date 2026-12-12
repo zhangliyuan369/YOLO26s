@@ -1,0 +1,24 @@
+{
+  "darkShapeSampling": [
+    {
+      "family": "circle",
+      "maxDifference4vs8": 0.0009175856304806107,
+      "signalRelativeL2": 0.00079473480589540982
+    },
+    {
+      "family": "ellipse",
+      "maxDifference4vs8": 0.0017544495709113095,
+      "signalRelativeL2": 0.0013804150169880291
+    },
+    {
+      "family": "irregular",
+      "maxDifference4vs8": 0.0023948758306380213,
+      "signalRelativeL2": 0.0015962080013775773
+    }
+  ],
+  "flatAndUnipolarControlsRejected": true,
+  "alternatingRingControlAccepted": true,
+  "legacyWeakScenePixelsIdentical": true,
+  "legacySceneSeed": 2.0261212E+7,
+  "maximumDarkIntensityDifference": 0.0023948758306380213
+}

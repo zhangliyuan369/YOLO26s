@@ -1,0 +1,9 @@
+scene,split,parentTargets,fullyCovered
+images\train\nf_000001_ring_only.png,train,24,24
+images\train\nf_000002_mixed.png,train,19,19
+images\train\nf_000003_weak.png,train,26,26
+images\train\nf_000004_crowded.png,train,55,55
+images\val\nf_000005_weak.png,val,36,36
+images\val\nf_000006_dark_only.png,val,8,8
+images\test\nf_000007_crowded.png,test,61,61
+images\test\nf_000008_background_only.png,test,0,0

@@ -1,0 +1,482 @@
+{
+  "image": "nf_000006_dark_only.png",
+  "split": "val",
+  "baseSeed": 2.0263E+7,
+  "sceneSeed": 2.0263006E+7,
+  "style": "dark_only",
+  "configuration": {
+    "seed": 2.0263006E+7,
+    "style": "dark_only",
+    "N": 2048,
+    "objectPixelPitch_m": 1.6E-5,
+    "sensorPixelPitch_m": 6.5E-6,
+    "magnification": 0.40625,
+    "samplesPerPixel": 4,
+    "guardSensorPixels": 256,
+    "lambda_m": 3.51E-7,
+    "edgeWidth_m": 1.6E-5,
+    "beamHalfWidth_m": 0.011426194442596817,
+    "beamCenter_m": [
+      0.00024471214470484214,
+      -0.00014274418570394621
+    ],
+    "broadTextureSigma_m": 0.00065367392050672728,
+    "fineTextureSigma_m": 5.0078245723959589E-5,
+    "backgroundContrast": [
+      0.046739857783242272,
+      0.015015353340631546
+    ],
+    "electronsAtUnitIntensity": 28814.7295386244,
+    "readNoiseElectrons": 5.3343987083633913,
+    "impulseProbability": 2.8627778420082647E-5,
+    "displayWhite": 1.8,
+    "opticalCalibrationAvailable": false,
+    "backgroundSource": "Synthetic; no raw experimental background supplied",
+    "reference": "Exploratory radius/distance scan; 40/60/80 um radius, 100 mm distance",
+    "assumptions": "Single circular-screen plane, separated source supports; coherent field addition. Soft edge=0.1*radius. Observation-plane synthetic background and dark spots. No optical calibration available.",
+    "rings": [],
+    "darkSpots": [
+      {
+        "id": 1,
+        "x_m": -0.002687110891029419,
+        "y_m": 0.0018615347979112639,
+        "radius_m": 0.00021504108190806875,
+        "amplitude": 0.03,
+        "shapePhase_rad": 1.7390222186059552,
+        "shapeFamily": "irregular",
+        "aspect": 0.7277633636111297,
+        "orientation_rad": 4.3591731229678041,
+        "harmonic2": -0.0573322004702634,
+        "phase2": 1.1060295790703152,
+        "harmonic3": 0.058179984852337073,
+        "phase3": 0.14712034227961279,
+        "harmonic4": 0.036720068960963449,
+        "phase4": 3.2712056052175087,
+        "harmonic5": -0.027580826923654142,
+        "phase5": 3.5746743334433773,
+        "harmonic6": -0.032214191479754621,
+        "phase6": 3.6993984485387723
+      },
+      {
+        "id": 2,
+        "x_m": -0.0022278065748878397,
+        "y_m": 0.0025165459010032011,
+        "radius_m": 7.6567813436697016E-5,
+        "amplitude": 0.05,
+        "shapePhase_rad": 4.9299527087617934,
+        "shapeFamily": "circle",
+        "aspect": 1,
+        "orientation_rad": 1.4382591746823365,
+        "harmonic2": 0,
+        "phase2": 2.6077526513266207,
+        "harmonic3": 0,
+        "phase3": 4.6693412363449358,
+        "harmonic4": 0,
+        "phase4": 5.7209136149178939,
+        "harmonic5": 0,
+        "phase5": 1.4973015026602379,
+        "harmonic6": 0,
+        "phase6": 6.1596455742150225
+      },
+      {
+        "id": 3,
+        "x_m": 0.0050628611056677568,
+        "y_m": -0.0045873697752061935,
+        "radius_m": 0.00010393487988431733,
+        "amplitude": 0.15,
+        "shapePhase_rad": 0.61045282156054825,
+        "shapeFamily": "ellipse",
+        "aspect": 0.69428659341654142,
+        "orientation_rad": 3.6195020721696989,
+        "harmonic2": 0,
+        "phase2": 1.6624456776027845,
+        "harmonic3": 0,
+        "phase3": 1.7306463827109788,
+        "harmonic4": 0,
+        "phase4": 0.37536815927516631,
+        "harmonic5": 0,
+        "phase5": 1.2441905156843005,
+        "harmonic6": 0,
+        "phase6": 1.0658845579187906
+      },
+      {
+        "id": 4,
+        "x_m": 0.0068360474896381786,
+        "y_m": -0.0073263446364311658,
+        "radius_m": 0.00022147454590108629,
+        "amplitude": 0.2,
+        "shapePhase_rad": 3.1717815767119242,
+        "shapeFamily": "irregular",
+        "aspect": 0.83735403605757242,
+        "orientation_rad": 5.3848332036203184,
+        "harmonic2": -0.0599333374873833,
+        "phase2": 0.59341686360490931,
+        "harmonic3": -0.013620794351386453,
+        "phase3": 2.1104309959833016,
+        "harmonic4": 0.038120380821859388,
+        "phase4": 3.6295369505205568,
+        "harmonic5": 0.015209833247581525,
+        "phase5": 2.20472390792588,
+        "harmonic6": 0.023008867300054088,
+        "phase6": 4.8949668440267082
+      },
+      {
+        "id": 5,
+        "x_m": -0.0050007780337537012,
+        "y_m": -0.0040184955168112808,
+        "radius_m": 0.00022348939063739174,
+        "amplitude": 0.35,
+        "shapePhase_rad": 1.8584257128387018,
+        "shapeFamily": "circle",
+        "aspect": 1,
+        "orientation_rad": 0.079035137935324448,
+        "harmonic2": 0,
+        "phase2": 4.9126075556725226,
+        "harmonic3": 0,
+        "phase3": 6.0433169633278672,
+        "harmonic4": 0,
+        "phase4": 5.29684855837057,
+        "harmonic5": 0,
+        "phase5": 2.4891181636261464,
+        "harmonic6": 0,
+        "phase6": 4.8072196876381676
+      },
+      {
+        "id": 6,
+        "x_m": -0.004197080018691437,
+        "y_m": 0.0017954649885587866,
+        "radius_m": 0.00020365250167178936,
+        "amplitude": 0.55,
+        "shapePhase_rad": 5.7879920910732707,
+        "shapeFamily": "circle",
+        "aspect": 1,
+        "orientation_rad": 1.9384206998648521,
+        "harmonic2": 0,
+        "phase2": 5.7958698247565081,
+        "harmonic3": 0,
+        "phase3": 1.5384225514378174,
+        "harmonic4": 0,
+        "phase4": 1.5518110787194925,
+        "harmonic5": 0,
+        "phase5": 1.5335076026323617,
+        "harmonic6": 0,
+        "phase6": 1.8023779866824967
+      },
+      {
+        "id": 7,
+        "x_m": 0.0041745708038894939,
+        "y_m": -0.00055001564741031335,
+        "radius_m": 0.00012177830708655994,
+        "amplitude": 0.65,
+        "shapePhase_rad": 5.95966576027159,
+        "shapeFamily": "circle",
+        "aspect": 1,
+        "orientation_rad": 3.3805538954568548,
+        "harmonic2": 0,
+        "phase2": 4.8457901673311632,
+        "harmonic3": 0,
+        "phase3": 1.1534278091548551,
+        "harmonic4": 0,
+        "phase4": 2.4796142412930546,
+        "harmonic5": 0,
+        "phase5": 1.7055550228355345,
+        "harmonic6": 0,
+        "phase6": 4.2509085683509911
+      },
+      {
+        "id": 8,
+        "x_m": -0.0042650827156469851,
+        "y_m": -0.0059463785423581016,
+        "radius_m": 0.00014750161298008392,
+        "amplitude": 0.88,
+        "shapePhase_rad": 5.3636435577664878,
+        "shapeFamily": "ellipse",
+        "aspect": 0.74110370642958012,
+        "orientation_rad": 0.62268325972046357,
+        "harmonic2": 0,
+        "phase2": 0.71085947219897838,
+        "harmonic3": 0,
+        "phase3": 0.40871982291038905,
+        "harmonic4": 0,
+        "phase4": 0.73796768428116555,
+        "harmonic5": 0,
+        "phase5": 4.48836594870754,
+        "harmonic6": 0,
+        "phase6": 4.102195646978009
+      }
+    ],
+    "modelVariant": "small_single_plane",
+    "profile": "small_defect_separable_v3",
+    "ringEdgeFraction": 0.1,
+    "fieldTaperStart_m": 0.0048,
+    "fieldCutoff_m": 0.0056,
+    "visibilityContrast": 0.03,
+    "visibilityNoiseSigma": 3,
+    "minimumBackground": 0.15,
+    "ringAnnotationRule": "principal-fringes-v3",
+    "ringMeanContrast": 0.01,
+    "ringMeanNoiseSigma": 3,
+    "ringSectorContrast": 0.005,
+    "ringSectorFraction": 0.5,
+    "ringMinExtremaSeparation_px": 2,
+    "darkShapeVersion": "smooth-radial-families-v2",
+    "ringQualityVersion": "observed-annular-pair-v2",
+    "ringCenterFraction": 0.65,
+    "ringMinimumCenterDistance_px": 24,
+    "ringObservedSectorFraction": 0.625,
+    "ringObservedPairContrast": 0.01,
+    "ringObservedNoiseSigma": 3,
+    "ringObservedRadiusTolerance_px": 2,
+    "ringObservedMinimumPixelsPerBand": 3,
+    "generationAttempt": 1,
+    "layoutVersion": "principal-support-spacing-v1"
+  },
+  "checks": {
+    "model": "Single-plane coherent circular-screen perturbations",
+    "sourceSupportsSeparated": true,
+    "pixelSamplesPerAxis": 4,
+    "fieldTaperStart_m": 0.0048,
+    "fieldCutoff_m": 0.0056,
+    "sampledTaperFieldAmplitudeSum": 0,
+    "estimatedTaperIntensityError": 0,
+    "backgroundAppliedAfterPixelIntegration": true,
+    "saturationFractionBeforeImpulses": 0,
+    "pixelAreaIntegrationApplied": true,
+    "sharpeningApplied": false,
+    "localContrastEnhancementApplied": false,
+    "noiseModel": "Gaussian high-count photon approximation plus read noise and rare impulses",
+    "trainingEligible": true,
+    "observedRingQuality": {
+      "version": "observed-annular-pair-v2",
+      "accepted": true,
+      "ringCount": 0,
+      "rejectedRingIds": [],
+      "geometryRejectedRingIds": [],
+      "observationRejectedRingIds": [],
+      "objects": [],
+      "knownSyntheticBackgroundUsed": true,
+      "finalImageQuantizationBits": 8,
+      "manualReviewRequired": true,
+      "note": "Candidate quality control using exported pixels, known synthetic background and reference annuli; no source-removal image is used for this observed-image measurement."
+    }
+  },
+  "annotationRuleVersion": "synthetic-principal-fringes-v3-observed-screen-v2",
+  "annotations": [
+    {
+      "className": "dark_spot",
+      "id": 1,
+      "visible": true,
+      "center_m": [
+        -0.002687110891029419,
+        0.0018615347979112639
+      ],
+      "box_px": [
+        843,
+        1124,
+        870,
+        1157
+      ],
+      "legacyBox_px": [
+        843,
+        1124,
+        870,
+        1157
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 560,
+      "maxSignalToThreshold": 33.303333333324247,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 2,
+      "visible": true,
+      "center_m": [
+        -0.0022278065748878397,
+        0.0025165459010032011
+      ],
+      "box_px": [
+        877,
+        1173,
+        893,
+        1189
+      ],
+      "legacyBox_px": [
+        877,
+        1173,
+        893,
+        1189
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 152,
+      "maxSignalToThreshold": 33.249374189139694,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 3,
+      "visible": true,
+      "center_m": [
+        0.0050628611056677568,
+        -0.0045873697752061935
+      ],
+      "box_px": [
+        1331,
+        730,
+        1350,
+        745
+      ],
+      "legacyBox_px": [
+        1331,
+        730,
+        1350,
+        745
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 160,
+      "maxSignalToThreshold": 32.583273265367673,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 4,
+      "visible": true,
+      "center_m": [
+        0.0068360474896381786,
+        -0.0073263446364311658
+      ],
+      "box_px": [
+        1435,
+        550,
+        1467,
+        582
+      ],
+      "legacyBox_px": [
+        1435,
+        550,
+        1467,
+        582
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 662,
+      "maxSignalToThreshold": 31.999999999937653,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 5,
+      "visible": true,
+      "center_m": [
+        -0.0050007780337537012,
+        -0.0040184955168112808
+      ],
+      "box_px": [
+        695,
+        756,
+        728,
+        790
+      ],
+      "legacyBox_px": [
+        695,
+        756,
+        728,
+        790
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 792,
+      "maxSignalToThreshold": 29.249999999968022,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 6,
+      "visible": true,
+      "center_m": [
+        -0.004197080018691437,
+        0.0017954649885587866
+      ],
+      "box_px": [
+        746,
+        1121,
+        777,
+        1152
+      ],
+      "legacyBox_px": [
+        746,
+        1121,
+        777,
+        1152
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 660,
+      "maxSignalToThreshold": 23.249999999590838,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 7,
+      "visible": true,
+      "center_m": [
+        0.0041745708038894939,
+        -0.00055001564741031335
+      ],
+      "box_px": [
+        1275,
+        979,
+        1295,
+        1000
+      ],
+      "legacyBox_px": [
+        1275,
+        979,
+        1295,
+        1000
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 267,
+      "maxSignalToThreshold": 19.249987990251039,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    },
+    {
+      "className": "dark_spot",
+      "id": 8,
+      "visible": true,
+      "center_m": [
+        -0.0042650827156469851,
+        -0.0059463785423581016
+      ],
+      "box_px": [
+        747,
+        643,
+        768,
+        662
+      ],
+      "legacyBox_px": [
+        747,
+        643,
+        768,
+        662
+      ],
+      "supportRadius_m": 0,
+      "visiblePixels": 247,
+      "maxSignalToThreshold": 7.519999811661001,
+      "morphologyAccepted": true,
+      "morphology": {},
+      "reason": "accepted visible dark attenuation support"
+    }
+  ]
+}

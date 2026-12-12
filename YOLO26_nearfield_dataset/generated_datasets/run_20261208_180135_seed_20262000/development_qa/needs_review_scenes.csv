@@ -1,0 +1,7 @@
+"scene","image","split","style","seed","labelRows","targetsInWholeScene","reason","action"
+"36","images\val\nf_000036_mixed.png","val","mixed","20262057","6;21","35","两个弱环近邻，最终图中呈融合、扭曲的环结构；逐源通过不能确认单图可稳定区分两个实例。","Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+"53","images\train\nf_000053_weak.png","train","weak","20262063","9;10","30","两个环心接近，中心亮暗结构相互融合；需复核是否符合两个独立检测目标的视觉定义。","Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+"64","images\train\nf_000064_mixed.png","train","mixed","20262050","4;17","37","强环与较弱近邻环叠加，弱环独立归属不清晰；需复核逐源标签是否适合观察图检测。","Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+"74","images\train\nf_000074_crowded.png","train","crowded","20262077","20;34","63","同类框 IoU 约 0.636，中心相距约 10 像素，观察图中两实例分离存在歧义。","Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+"83","images\train\nf_000083_crowded.png","train","crowded","20262083","23;25","50","相邻中心的主环纹发生明显畸变和融合，需要确认两目标的标注口径。","Exclude whole parent scene from provisional baseline lists; retain original images and all labels."
+"93","images\train\nf_000093_mixed.png","train","mixed","20262056","17;21","27","强环掩盖弱环的独立中心；弱环逐源差异存在，但单图独立可辨性不足以直接签核。","Exclude whole parent scene from provisional baseline lists; retain original images and all labels."

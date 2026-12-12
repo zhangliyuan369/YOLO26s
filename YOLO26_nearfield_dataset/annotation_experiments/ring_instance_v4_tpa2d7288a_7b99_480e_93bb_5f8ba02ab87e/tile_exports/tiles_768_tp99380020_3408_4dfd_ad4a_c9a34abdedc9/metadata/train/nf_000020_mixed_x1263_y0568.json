@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\annotation_experiments\\ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e\\candidate_94_trial",
+  "parentImage": "images\\train\\nf_000020_mixed.png",
+  "parentSeed": 2.0262055E+7,
+  "split": "train",
+  "originXY_px": [
+    1263,
+    568
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    6,
+    7,
+    8,
+    10,
+    12,
+    15,
+    18,
+    37,
+    41
+  ],
+  "boxPxLocal": [
+    [
+      17.920529920000035,
+      374.2713894912,
+      73.669804339200027,
+      430.0206639104
+    ],
+    [
+      140.91053076479989,
+      465.55301140479992,
+      213.67930634239997,
+      538.3217869824
+    ],
+    [
+      135.2802832384,
+      504.38183946239997,
+      207.90936924159996,
+      577.01092546559994
+    ],
+    [
+      162.28087285759989,
+      291.81658030079996,
+      235.10350612480011,
+      364.63921356799995
+    ],
+    [
+      4.1158624255999712,
+      644.69456035839994,
+      54.771238604800146,
+      695.34993653760012
+    ],
+    [
+      68.816801484799953,
+      119.97283737600003,
+      124.30742702080011,
+      175.46346291199995
+    ],
+    [
+      117.44041072639993,
+      387.835209728,
+      168.07856609279997,
+      438.47336509440004
+    ],
+    [
+      15.000000102400008,
+      507,
+      49.000000102400008,
+      541
+    ],
+    [
+      129,
+      140,
+      145,
+      155.0000001024
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

@@ -1,0 +1,161 @@
+{
+  "createdAt": "2026-12-08 19:40:56",
+  "seed": 2.0263E+7,
+  "sceneCount": 8,
+  "splitRatios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "splitCounts": [
+    4,
+    2,
+    2
+  ],
+  "classNames": [
+    "diffraction_ring",
+    "dark_spot"
+  ],
+  "classCounts": [
+    162,
+    67
+  ],
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "labelFormat": "YOLO normalized cx cy width height",
+  "ringLabelRule": "Principal-fringes-v3 boxes retained; all sources must remain annotated. Candidate spacing and final 8-bit observed fringe-pair screens are additional scene acceptance rules.",
+  "darkSpotLabelRule": "Visible attenuation support; circle, ellipse and smooth irregular radial shape families.",
+  "limitations": "Candidate screens use known synthetic background, known source centers and isolated reference annuli. They do not prove independent visual recognition or real-world accuracy. Physical imaging parameters are uncalibrated.",
+  "scenes": [
+    {
+      "image": "images\\train\\nf_000001_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0263001E+7,
+      "ringCount": 24,
+      "darkSpotCount": 0,
+      "labelCount": 24,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000002_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0263002E+7,
+      "ringCount": 9,
+      "darkSpotCount": 10,
+      "labelCount": 19,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000003_weak.png",
+      "split": "train",
+      "style": "weak",
+      "seed": 2.0263003E+7,
+      "ringCount": 16,
+      "darkSpotCount": 10,
+      "labelCount": 26,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000004_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0263004E+7,
+      "ringCount": 38,
+      "darkSpotCount": 17,
+      "labelCount": 55,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\val\\nf_000005_weak.png",
+      "split": "val",
+      "style": "weak",
+      "seed": 2.0263005E+7,
+      "ringCount": 29,
+      "darkSpotCount": 7,
+      "labelCount": 36,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\val\\nf_000006_dark_only.png",
+      "split": "val",
+      "style": "dark_only",
+      "seed": 2.0263006E+7,
+      "ringCount": 0,
+      "darkSpotCount": 8,
+      "labelCount": 8,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\test\\nf_000007_crowded.png",
+      "split": "test",
+      "style": "crowded",
+      "seed": 2.0263007E+7,
+      "ringCount": 46,
+      "darkSpotCount": 15,
+      "labelCount": 61,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\test\\nf_000008_background_only.png",
+      "split": "test",
+      "style": "background_only",
+      "seed": 2.0263008E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true
+    }
+  ],
+  "profile": "small_defect_separable",
+  "scenePlan": [
+    {
+      "style": "ring_only",
+      "split": "train",
+      "sceneSeed": 2.0263001E+7
+    },
+    {
+      "style": "mixed",
+      "split": "train",
+      "sceneSeed": 2.0263002E+7
+    },
+    {
+      "style": "weak",
+      "split": "train",
+      "sceneSeed": 2.0263003E+7
+    },
+    {
+      "style": "crowded",
+      "split": "train",
+      "sceneSeed": 2.0263004E+7
+    },
+    {
+      "style": "weak",
+      "split": "val",
+      "sceneSeed": 2.0263005E+7
+    },
+    {
+      "style": "dark_only",
+      "split": "val",
+      "sceneSeed": 2.0263006E+7
+    },
+    {
+      "style": "crowded",
+      "split": "test",
+      "sceneSeed": 2.0263007E+7
+    },
+    {
+      "style": "background_only",
+      "split": "test",
+      "sceneSeed": 2.0263008E+7
+    }
+  ],
+  "splitAllocation": "Explicit per-style scene plan",
+  "annotationRuleVersion": "synthetic-principal-fringes-v3-observed-screen-v2",
+  "qualityRuleVersion": "observed-annular-pair-v2",
+  "rejectionPolicy": "Resample layouts only; preserve each failed candidate with labels outside images/. Fail after six unsuccessful attempts.",
+  "releaseStatus": "Small separability validation only; visual review required."
+}

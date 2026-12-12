@@ -1,0 +1,133 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\annotation_experiments\\ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e\\candidate_94_trial",
+  "parentImage": "images\\train\\nf_000078_crowded.png",
+  "parentSeed": 2.0262084E+7,
+  "split": "train",
+  "originXY_px": [
+    1185,
+    165
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    3,
+    7,
+    8,
+    11,
+    16,
+    19,
+    20,
+    24,
+    35,
+    40,
+    41
+  ],
+  "boxPxLocal": [
+    [
+      96.079933951999919,
+      531.5800695808,
+      151.94713262079995,
+      587.4472682496
+    ],
+    [
+      41.314849587200115,
+      582.6318186496,
+      102.17515356159993,
+      643.492122624
+    ],
+    [
+      36.638310502399918,
+      616.7751054336,
+      96.8975229952,
+      677.0343179264
+    ],
+    [
+      213.63850086399998,
+      703.2014734336,
+      273.79549603839996,
+      763.358468608
+    ],
+    [
+      43.860600934400054,
+      330.9213223936,
+      104.3221332992,
+      391.38285475839996
+    ],
+    [
+      109.51833876479986,
+      619.1394937856,
+      169.66889543680009,
+      679.2900504576
+    ],
+    [
+      124.31095930879997,
+      652.2670340096,
+      184.51658936319996,
+      712.472664064
+    ],
+    [
+      6.39751096319992,
+      364.39694673920008,
+      70.7238261760001,
+      428.72326195200003
+    ],
+    [
+      263.5928753152,
+      468.60260587519997,
+      324.10815703040021,
+      529.1178875904
+    ],
+    [
+      4.8550621183999283,
+      557.6051554304,
+      77.391863193599875,
+      630.1419565056
+    ],
+    [
+      164.14445404160006,
+      654.80618024960006,
+      224.4042033152,
+      715.0659295232
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

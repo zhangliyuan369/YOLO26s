@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\annotation_experiments\\ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e\\candidate_94_trial",
+  "parentImage": "images\\train\\nf_000008_mixed.png",
+  "parentSeed": 2.0262046E+7,
+  "split": "train",
+  "originXY_px": [
+    1257,
+    640
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    4,
+    9,
+    10,
+    13,
+    14,
+    23,
+    24,
+    30,
+    36
+  ],
+  "boxPxLocal": [
+    [
+      76.904127795199884,
+      140.04634316800002,
+      149.37268725760009,
+      212.5149026304
+    ],
+    [
+      80.793448755199961,
+      341.4905509888,
+      141.6782228479999,
+      402.37532508160007
+    ],
+    [
+      150.13168076800002,
+      358.3395518464,
+      211.01272709119985,
+      419.22059816959995
+    ],
+    [
+      4.49919436800019,
+      77.82690222079998,
+      77.046887321600025,
+      150.37459517440004
+    ],
+    [
+      14.400960511999983,
+      112.19452078079996,
+      74.980955955199988,
+      172.77451622399997
+    ],
+    [
+      73.427736166400109,
+      457.8072830976,
+      145.9832563712,
+      530.36280330239993
+    ],
+    [
+      253.29917849599997,
+      124.68444661759997,
+      308.7257677824,
+      180.111035904
+    ],
+    [
+      15.000000102400008,
+      644,
+      45.000000102400008,
+      671.0000001024
+    ],
+    [
+      23,
+      577,
+      59,
+      611
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

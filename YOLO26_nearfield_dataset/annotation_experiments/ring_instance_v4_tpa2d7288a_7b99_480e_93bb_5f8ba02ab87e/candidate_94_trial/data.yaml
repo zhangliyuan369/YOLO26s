@@ -1,0 +1,8 @@
+# V4 simulation candidate; visual sign-off pending.
+path: "E:/Program Files/feiq/RecvFace/近场图像/YOLO26_nearfield_dataset/annotation_experiments/ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e/candidate_94_trial"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: diffraction_ring
+  1: dark_spot

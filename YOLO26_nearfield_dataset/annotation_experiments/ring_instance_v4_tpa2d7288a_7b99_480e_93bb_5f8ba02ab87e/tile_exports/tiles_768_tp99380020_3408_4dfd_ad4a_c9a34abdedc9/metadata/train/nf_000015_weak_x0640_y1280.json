@@ -1,0 +1,73 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\annotation_experiments\\ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e\\candidate_94_trial",
+  "parentImage": "images\\train\\nf_000015_weak.png",
+  "parentSeed": 2.0262062E+7,
+  "split": "train",
+  "originXY_px": [
+    640,
+    1280
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    3,
+    4,
+    6,
+    13,
+    14
+  ],
+  "boxPxLocal": [
+    [
+      489.7015437312,
+      100.68918271999996,
+      536.93305917439989,
+      147.92069816319986
+    ],
+    [
+      625.4890355712,
+      44.03366717440008,
+      672.70589327359994,
+      91.2505248768
+    ],
+    [
+      704.8284064768,
+      207.09135226879994,
+      760.17253468160015,
+      262.43548047360014
+    ],
+    [
+      636.0928014336,
+      233.78412175359995,
+      686.73236992000011,
+      284.42369024000004
+    ],
+    [
+      641.96855306239991,
+      268.17328199679991,
+      689.98878996479993,
+      316.19351889919994
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

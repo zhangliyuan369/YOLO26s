@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "sourceRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_173529_seed_20261300",
+  "boxedGalleryPagesViewed": 5,
+  "targetsCovered": 152,
+  "additionalGalleries": [
+    "weakest_rings_boxed.png",
+    "overlapping_targets_raw.png",
+    "dark_shape_examples.png",
+    "label_comparison.png"
+  ],
+  "screening": "Assistant visual screening completed; systematic human adjudication and model performance have not been measured.",
+  "observations": [
+    "Main fringe groups are covered more consistently than v2 on selected old scenes.",
+    "Circle, ellipse, and distinct irregular dark shapes are represented.",
+    "Strongly overlapping rings remain hard examples."
+  ],
+  "individuallySignedHumanLabels": 0
+}

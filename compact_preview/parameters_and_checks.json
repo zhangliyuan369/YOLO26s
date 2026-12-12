@@ -1,0 +1,237 @@
+{
+  "purpose": "Visual size preview; not a calibrated training dataset",
+  "physicalCalibrationAvailable": false,
+  "configuration": {
+    "N": 2048,
+    "dx": 4E-6,
+    "paddingFactor": 2,
+    "lambda": 3.51E-7,
+    "seed": 21,
+    "edgeWidth": 4.8E-6,
+    "beamHalfWidth": 0.00285,
+    "includeEdgeObstruction": true,
+    "backgroundPath": "",
+    "histogramReferencePath": "",
+    "paperAlpha": 0.2,
+    "electronsAtUnitIntensity": 12000,
+    "readNoiseElectrons": 8,
+    "saltPepperProbability": 0,
+    "displayWhite": 1.65,
+    "defects": [
+      [
+        0.018000000000000002,
+        -0.00175,
+        0.0014,
+        3.08E-5,
+        0.2,
+        0
+      ],
+      [
+        0.018000000000000002,
+        0.0008,
+        0.00135,
+        4.2E-5,
+        0.6,
+        0.9
+      ],
+      [
+        0.018000000000000002,
+        0.00145,
+        -0.00075,
+        2.8000000000000003E-5,
+        0.15,
+        0
+      ],
+      [
+        0.012,
+        -0.00055,
+        0.00045,
+        3.64E-5,
+        0.15,
+        0
+      ],
+      [
+        0.012,
+        -0.0002,
+        0.00025,
+        2.5200000000000003E-5,
+        0.2,
+        0
+      ],
+      [
+        0.012,
+        0.00075,
+        0.00125,
+        2.2400000000000002E-5,
+        1,
+        1.4
+      ],
+      [
+        0.012,
+        -0.00145,
+        -0.0016,
+        3.64E-5,
+        0.25,
+        0.3
+      ],
+      [
+        0.006,
+        0.00175,
+        0.0006,
+        2.8000000000000003E-5,
+        0.25,
+        0
+      ],
+      [
+        0.006,
+        0.00125,
+        -0.001,
+        2.2400000000000002E-5,
+        1,
+        1.6
+      ],
+      [
+        0.006,
+        -0.0005,
+        -0.00135,
+        3.08E-5,
+        0.35,
+        0.5
+      ],
+      [
+        0.006,
+        -0.00185,
+        0.0015,
+        2.2400000000000002E-5,
+        0.2,
+        0
+      ]
+    ],
+    "directDisks": [
+      [
+        -0.00085,
+        -0.00065,
+        0.000155
+      ],
+      [
+        -0.00068,
+        -0.00075,
+        0.000195
+      ],
+      [
+        -0.00045,
+        -0.00083,
+        0.00012
+      ],
+      [
+        -0.00088,
+        -0.0008,
+        0.0001
+      ],
+      [
+        -0.00078,
+        -0.00112,
+        0.000145
+      ],
+      [
+        -0.00185,
+        0.00205,
+        4.4E-5
+      ],
+      [
+        -0.0017,
+        0.00183,
+        3.5E-5
+      ]
+    ],
+    "directAmplitude": 0.025
+  },
+  "fieldWidth_m": 0.008192,
+  "globalPSFApplied": false,
+  "sharpeningApplied": false,
+  "localContrastEnhancementApplied": false,
+  "cameraPixelAreaIntegrationApplied": false,
+  "ringSizeDefinition": "Isolated radial mean absolute intensity change >= 3% of unit illumination",
+  "isolatedRingMeasurements": [
+    {
+      "defectIndex": 1,
+      "diameter_sensor_px": 102.5,
+      "diameterFieldFraction": 0.050048828125,
+      "peakUnitIntensityChange": 0.4681188719181989,
+      "coarseFineRelativeL2": 0.00020296124756343463
+    },
+    {
+      "defectIndex": 2,
+      "diameter_sensor_px": 134.5,
+      "diameterFieldFraction": 0.065673828125,
+      "peakUnitIntensityChange": 0.81045648174978058,
+      "coarseFineRelativeL2": 0.00036132092119906076
+    },
+    {
+      "defectIndex": 3,
+      "diameter_sensor_px": 109.5,
+      "diameterFieldFraction": 0.053466796875,
+      "peakUnitIntensityChange": 0.4383092153254432,
+      "coarseFineRelativeL2": 0.00016927349249540639
+    },
+    {
+      "defectIndex": 4,
+      "diameter_sensor_px": 108.5,
+      "diameterFieldFraction": 0.052978515625,
+      "peakUnitIntensityChange": 0.703626500848519,
+      "coarseFineRelativeL2": 0.0010159235154112794
+    },
+    {
+      "defectIndex": 5,
+      "diameter_sensor_px": 82.5,
+      "diameterFieldFraction": 0.040283203125,
+      "peakUnitIntensityChange": 0.4678305099617619,
+      "coarseFineRelativeL2": 0.00128023108019424
+    },
+    {
+      "defectIndex": 6,
+      "diameter_sensor_px": 90.5,
+      "diameterFieldFraction": 0.044189453125,
+      "peakUnitIntensityChange": 0.99281033428445475,
+      "coarseFineRelativeL2": 0.0031896188994238917
+    },
+    {
+      "defectIndex": 7,
+      "diameter_sensor_px": 82.5,
+      "diameterFieldFraction": 0.040283203125,
+      "peakUnitIntensityChange": 0.626436600054292,
+      "coarseFineRelativeL2": 0.0012187973888379581
+    },
+    {
+      "defectIndex": 8,
+      "diameter_sensor_px": 53.5,
+      "diameterFieldFraction": 0.026123046875,
+      "peakUnitIntensityChange": 0.68984209182173417,
+      "coarseFineRelativeL2": 0.0017867402389341285
+    },
+    {
+      "defectIndex": 9,
+      "diameter_sensor_px": 66.5,
+      "diameterFieldFraction": 0.032470703125,
+      "peakUnitIntensityChange": 2.3760379529398366,
+      "coarseFineRelativeL2": 0.005959154053131405
+    },
+    {
+      "defectIndex": 10,
+      "diameter_sensor_px": 61.499999999999993,
+      "diameterFieldFraction": 0.030029296874999997,
+      "peakUnitIntensityChange": 0.60887519596571549,
+      "coarseFineRelativeL2": 0.0031978179489949321
+    },
+    {
+      "defectIndex": 11,
+      "diameter_sensor_px": 61.499999999999993,
+      "diameterFieldFraction": 0.030029296874999997,
+      "peakUnitIntensityChange": 0.59074336084370827,
+      "coarseFineRelativeL2": 0.0020639489362282394
+    }
+  ],
+  "samplingCaveat": "Local coarse/fine probes check isolated screens only, not full-scene convergence",
+  "noiseCaveat": "Gaussian shot-noise approximation; no salt-and-pepper noise in this preview",
+  "modelSource": "Copied nearfield_model functions from the original simulation"
+}

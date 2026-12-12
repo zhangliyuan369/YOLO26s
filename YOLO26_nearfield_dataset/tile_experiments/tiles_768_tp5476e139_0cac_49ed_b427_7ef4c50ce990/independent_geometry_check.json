@@ -1,0 +1,18 @@
+{
+  "tiles": 828,
+  "labels": 4226,
+  "truncated": 195,
+  "smallFragments": 62,
+  "emptyTiles": 124,
+  "splitTiles": {
+    "train": 648,
+    "val": 90,
+    "test": 90
+  },
+  "maxMappingErrorPx": 3.840023055090569e-8,
+  "minimumClippedSidePx": 0.8291225856,
+  "parentScenes": 100,
+  "fullyCoveredParentTargets": 2239,
+  "status": "passed",
+  "method": "Independent JavaScript verifier reads serialized YOLO files and recomputes intersections against parent labels. Pixel identity verified separately by MATLAB PNG round-trip."
+}

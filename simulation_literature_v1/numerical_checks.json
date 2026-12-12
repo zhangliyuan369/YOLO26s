@@ -1,0 +1,26 @@
+{
+  "fullSceneIntensityRelativeL2_1x_vs_2x": 0.00063079893113097692,
+  "coarseScenePaddingRelativeL2_256_vs_512_guard_pixels": 7.38211688331451E-7,
+  "isolatedRingProbes": [
+    {
+      "defectId": 1,
+      "diameter_sensor_px": 89,
+      "radialAbsoluteContrastThreshold": 0.03,
+      "perturbationRelativeL2_8um_vs_4um": 0.0024248268495913293
+    },
+    {
+      "defectId": 9,
+      "diameter_sensor_px": 145,
+      "radialAbsoluteContrastThreshold": 0.03,
+      "perturbationRelativeL2_8um_vs_4um": 0.00075181371508177954
+    },
+    {
+      "defectId": 17,
+      "diameter_sensor_px": 83,
+      "radialAbsoluteContrastThreshold": 0.03,
+      "perturbationRelativeL2_8um_vs_4um": 0.001415317939815092
+    }
+  ],
+  "diameterDefinition": "Last radial bin with mean |I-1| >= 0.03, within 2 mm",
+  "limitations": "Full-scene sampling checks use 1x vs 2x subpixels; 8um vs 4um checks cover three isolated screens, not full-scene convergence. Padding is compared on the 1x grid. These are numerical, not real-data fidelity checks."
+}

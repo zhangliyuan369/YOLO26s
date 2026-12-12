@@ -1,0 +1,508 @@
+{
+  "image": "nf_000004_weak.png",
+  "split": "test",
+  "baseSeed": 2.0261208E+7,
+  "sceneSeed": 2.0261212E+7,
+  "style": "weak",
+  "configuration": {
+    "seed": 2.0261212E+7,
+    "style": "weak",
+    "N": 2048,
+    "objectPixelPitch_m": 1.6E-5,
+    "sensorPixelPitch_m": 6.5E-6,
+    "magnification": 0.40625,
+    "samplesPerPixel": 2,
+    "guardSensorPixels": 256,
+    "lambda_m": 3.51E-7,
+    "edgeWidth_m": 1.6E-5,
+    "beamHalfWidth_m": 0.0114,
+    "beamCenter_m": [
+      -5.5704008173139917E-6,
+      0.00013095334769444648
+    ],
+    "broadTextureSigma_m": 0.00055,
+    "fineTextureSigma_m": 6.5E-5,
+    "backgroundContrast": [
+      0.075,
+      0.055
+    ],
+    "electronsAtUnitIntensity": 24000,
+    "readNoiseElectrons": 8,
+    "impulseProbability": 8E-5,
+    "displayWhite": 1.8,
+    "opticalCalibrationAvailable": false,
+    "backgroundSource": "Synthetic; no raw experimental background supplied",
+    "reference": "R1, pp. 8-24; radius 80-200 um and distance 0.2-1.0 m",
+    "assumptions": "Wavelength, magnification, sensor pitch, field width, screen edge width, background and camera statistics are illustrative.",
+    "rings": [
+      {
+        "id": 1,
+        "distance_m": 0.2327751461369692,
+        "x_m": 0.0063731717431569565,
+        "y_m": -0.0044541396455232132,
+        "radius_m": 0.00016132234419371496,
+        "amplitude": 0.95998188310405741,
+        "phase_rad": 0.17954360626804405,
+        "aspect": 0.96855047262634963,
+        "orientation_rad": 3.4022625723966025,
+        "irregularity": 0.028525306843923383
+      },
+      {
+        "id": 2,
+        "distance_m": 0.507954459666522,
+        "x_m": 0.0061340382993895987,
+        "y_m": -0.0039316235382525289,
+        "radius_m": 0.00019413498871020124,
+        "amplitude": 0.87578580971712117,
+        "phase_rad": 0.17200328760700645,
+        "aspect": 0.98266618137873263,
+        "orientation_rad": 2.4351665586071451,
+        "irregularity": 0.011151472422683679
+      },
+      {
+        "id": 3,
+        "distance_m": 0.87116481848725824,
+        "x_m": -0.0024667479996190378,
+        "y_m": 0.0046435706952828509,
+        "radius_m": 9.8998960680739688E-5,
+        "amplitude": 0.93305414575056489,
+        "phase_rad": 0.13887019861889671,
+        "aspect": 0.97209613258275152,
+        "orientation_rad": 5.5319679650476852,
+        "irregularity": 0.023519027396766378
+      },
+      {
+        "id": 4,
+        "distance_m": 0.2327751461369692,
+        "x_m": 0.0083779332986166632,
+        "y_m": 0.0078363359733475847,
+        "radius_m": 0.00017737628069212731,
+        "amplitude": 0.86446200682972585,
+        "phase_rad": 0.099763871494217338,
+        "aspect": 1.0797168985558674,
+        "orientation_rad": 0.82927729084084778,
+        "irregularity": 0.00665015883165446
+      },
+      {
+        "id": 5,
+        "distance_m": 0.507954459666522,
+        "x_m": -0.004499603078580848,
+        "y_m": -0.0032726450485895155,
+        "radius_m": 0.00015493060033855489,
+        "amplitude": 0.9310340503260508,
+        "phase_rad": 0.18085676031327724,
+        "aspect": 1.0869790350855513,
+        "orientation_rad": 1.4054605428782732,
+        "irregularity": 0.02334927473536275
+      },
+      {
+        "id": 6,
+        "distance_m": 0.87116481848725824,
+        "x_m": -0.0074456470409024495,
+        "y_m": 0.00030599618295841665,
+        "radius_m": 9.6211033629631216E-5,
+        "amplitude": 0.87414644324863711,
+        "phase_rad": 0.11046272286402993,
+        "aspect": 1.0969193330644946,
+        "orientation_rad": 0.631129157643638,
+        "irregularity": 0.0028081390037661882
+      },
+      {
+        "id": 7,
+        "distance_m": 0.2327751461369692,
+        "x_m": 0.0057938262296677668,
+        "y_m": -0.0026695602494812751,
+        "radius_m": 0.0001072680789962551,
+        "amplitude": 0.92411562823763571,
+        "phase_rad": 0.18949636752994103,
+        "aspect": 1.02354273021635,
+        "orientation_rad": 0.10029759878329918,
+        "irregularity": 0.029478342339711909
+      },
+      {
+        "id": 8,
+        "distance_m": 0.507954459666522,
+        "x_m": 0.00572694625664446,
+        "y_m": -0.0022147957307898673,
+        "radius_m": 9.9459745253019464E-5,
+        "amplitude": 0.78125276140866518,
+        "phase_rad": 0.17749585698979964,
+        "aspect": 0.96560287742853546,
+        "orientation_rad": 0.30076518036538213,
+        "irregularity": 0.010275295049146047
+      },
+      {
+        "id": 9,
+        "distance_m": 0.87116481848725824,
+        "x_m": 0.00381179410933583,
+        "y_m": -0.0019766596987530667,
+        "radius_m": 0.00011038328094569126,
+        "amplitude": 0.80820883181160585,
+        "phase_rad": 0.097053319251851247,
+        "aspect": 0.95973610875414739,
+        "orientation_rad": 4.9533097877512686,
+        "irregularity": 0.019776257242802645
+      },
+      {
+        "id": 10,
+        "distance_m": 0.2327751461369692,
+        "x_m": 0.005842392382555993,
+        "y_m": 0.0083451700142927656,
+        "radius_m": 9.96431894800592E-5,
+        "amplitude": 0.85640754404144981,
+        "phase_rad": 0.085399885223037861,
+        "aspect": 0.88679188932096542,
+        "orientation_rad": 3.6715886520957186,
+        "irregularity": 0.017773900944432878
+      },
+      {
+        "id": 11,
+        "distance_m": 0.507954459666522,
+        "x_m": 0.002749559704679785,
+        "y_m": -0.002971031744336378,
+        "radius_m": 0.00014515863340138955,
+        "amplitude": 0.88825079785042793,
+        "phase_rad": 0.20803176091458256,
+        "aspect": 0.92674628157921335,
+        "orientation_rad": 2.6038532530543921,
+        "irregularity": 0.010300385342021077
+      },
+      {
+        "id": 12,
+        "distance_m": 0.87116481848725824,
+        "x_m": -0.00036625779013517711,
+        "y_m": -0.0071806338666026816,
+        "radius_m": 0.00014450182936376842,
+        "amplitude": 0.86279879699371709,
+        "phase_rad": 0.10307140340444615,
+        "aspect": 1.0567777675250114,
+        "orientation_rad": 5.5920679149252486,
+        "irregularity": 0.010485018903224673
+      },
+      {
+        "id": 13,
+        "distance_m": 0.2327751461369692,
+        "x_m": 0.00593505339104912,
+        "y_m": 0.0043542532910038371,
+        "radius_m": 0.00012559099469707969,
+        "amplitude": 0.95991445631795369,
+        "phase_rad": 0.16194507296184579,
+        "aspect": 0.92111599393428389,
+        "orientation_rad": 2.2276478285283541,
+        "irregularity": 0.0073058526814013145
+      }
+    ],
+    "darkSpots": [
+      {
+        "id": 1,
+        "x_m": -0.00096415183798189211,
+        "y_m": -0.0043947273088464469,
+        "radius_m": 0.0004482164317500819,
+        "amplitude": 0.03,
+        "shapePhase_rad": 6.0712592752671286
+      },
+      {
+        "id": 2,
+        "x_m": -0.001264587270853269,
+        "y_m": -0.003653283750188481,
+        "radius_m": 0.00029822023953547032,
+        "amplitude": 0.05,
+        "shapePhase_rad": 1.9126266199070785
+      },
+      {
+        "id": 3,
+        "x_m": 0.00770735349407531,
+        "y_m": 0.007210138138329868,
+        "radius_m": 0.000160131394264191,
+        "amplitude": 0.15,
+        "shapePhase_rad": 2.744844318308159
+      },
+      {
+        "id": 4,
+        "x_m": 0.0054215350048252391,
+        "y_m": -0.0023808575483447508,
+        "radius_m": 0.00010356428770813084,
+        "amplitude": 0.2,
+        "shapePhase_rad": 0.26924281521579868
+      }
+    ]
+  },
+  "checks": {
+    "gridSize": 5120,
+    "finePitch_m": 8E-6,
+    "paddedFieldWidth_m": 0.040959999999999996,
+    "fieldWidth_m": 0.032768,
+    "conservativeTFStepLimit_m": 0.93356125356125352,
+    "propagationSteps_m": [
+      0.36321035882073627,
+      0.27517931352955277,
+      0.2327751461369692
+    ],
+    "maxPropagationRelativeEnergyError": 6.6613381477509392E-16,
+    "saturationFractionBeforeImpulses": 0,
+    "pixelAreaIntegrationApplied": true,
+    "globalPSFApplied": false,
+    "localContrastEnhancementApplied": false,
+    "sharpeningApplied": false,
+    "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+  },
+  "annotationRuleVersion": "synthetic-yolo-v1",
+  "annotations": [
+    {
+      "className": "diffraction_ring",
+      "id": 1,
+      "visible": true,
+      "center_m": [
+        0.0063731717431569565,
+        -0.0044541396455232132
+      ],
+      "box_px": [
+        1391.3482339473098,
+        714.64127215479914,
+        1453.2982339473097,
+        776.59127215479919
+      ],
+      "supportRadius_m": 0.000472
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 2,
+      "visible": true,
+      "center_m": [
+        0.0061340382993895987,
+        -0.0039316235382525289
+      ],
+      "box_px": [
+        1355.40239371185,
+        726.29852885921684,
+        1459.3523937118498,
+        830.24852885921689
+      ],
+      "supportRadius_m": 0.000792
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 4,
+      "visible": true,
+      "center_m": [
+        0.0083779332986166632,
+        0.0078363359733475847
+      ],
+      "box_px": [
+        1518.7458311635414,
+        1484.895998334224,
+        1576.4958311635414,
+        1542.645998334224
+      ],
+      "supportRadius_m": 0.00043999999999999996
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 5,
+      "visible": true,
+      "center_m": [
+        -0.004499603078580848,
+        -0.0032726450485895155
+      ],
+      "box_px": [
+        713.89980758869706,
+        790.58468446315533,
+        771.64980758869706,
+        848.33468446315533
+      ],
+      "supportRadius_m": 0.00043999999999999996
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 6,
+      "visible": true,
+      "center_m": [
+        -0.0074456470409024495,
+        0.00030599618295841665
+      ],
+      "box_px": [
+        528.722059943597,
+        1013.1997614349011,
+        588.57205994359686,
+        1073.049761434901
+      ],
+      "supportRadius_m": 0.00045599999999999997
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 7,
+      "visible": true,
+      "center_m": [
+        0.0057938262296677668,
+        -0.0026695602494812751
+      ],
+      "box_px": [
+        1366.6891393542355,
+        837.72748440742032,
+        1405.5391393542354,
+        876.57748440742023
+      ],
+      "supportRadius_m": 0.000296
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 8,
+      "visible": true,
+      "center_m": [
+        0.00572694625664446,
+        -0.0022147957307898673
+      ],
+      "box_px": [
+        1336.2591410402788,
+        839.90026682563337,
+        1427.6091410402787,
+        931.25026682563328
+      ],
+      "supportRadius_m": 0.000696
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 9,
+      "visible": true,
+      "center_m": [
+        0.00381179410933583,
+        -0.0019766596987530667
+      ],
+      "box_px": [
+        1214.4621318334894,
+        852.68376882793336,
+        1310.0121318334895,
+        948.23376882793332
+      ],
+      "supportRadius_m": 0.00072799999999999991
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 10,
+      "visible": true,
+      "center_m": [
+        0.005842392382555993,
+        0.0083451700142927656
+      ],
+      "box_px": [
+        1364.4745239097497,
+        1520.8981258932979,
+        1413.8245239097496,
+        1570.2481258932978
+      ],
+      "supportRadius_m": 0.000376
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 11,
+      "visible": true,
+      "center_m": [
+        0.002749559704679785,
+        -0.002971031744336378
+      ],
+      "box_px": [
+        1157.5224815424865,
+        799.98551597897631,
+        1234.1724815424866,
+        876.6355159789764
+      ],
+      "supportRadius_m": 0.000584
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 12,
+      "visible": true,
+      "center_m": [
+        -0.00036625779013517711,
+        -0.0071806338666026816
+      ],
+      "box_px": [
+        952.28388811655134,
+        526.38538333733231,
+        1049.9338881165513,
+        624.03538333733241
+      ],
+      "supportRadius_m": 0.000744
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 13,
+      "visible": true,
+      "center_m": [
+        0.00593505339104912,
+        0.0043542532910038371
+      ],
+      "box_px": [
+        1375.5158369405701,
+        1276.7158306877398,
+        1414.36583694057,
+        1315.5658306877397
+      ],
+      "supportRadius_m": 0.000296
+    },
+    {
+      "className": "dark_spot",
+      "id": 1,
+      "visible": true,
+      "center_m": [
+        -0.00096415183798189211,
+        -0.0043947273088464469
+      ],
+      "box_px": [
+        925.88319558612523,
+        717.20939898349161,
+        1001.5978246661383,
+        781.44968741070261
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 2,
+      "visible": true,
+      "center_m": [
+        -0.001264587270853269,
+        -0.003653283750188481
+      ],
+      "box_px": [
+        919.105676408833,
+        773.62936551643634,
+        970.82091473450828,
+        817.71016571000359
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 3,
+      "visible": true,
+      "center_m": [
+        0.00770735349407531,
+        0.007210138138329868
+      ],
+      "box_px": [
+        1490.8990818385714,
+        1461.8728039510631,
+        1520.5201049208422,
+        1487.3944633401704
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 4,
+      "visible": true,
+      "center_m": [
+        0.0054215350048252391,
+        -0.0023808575483447508
+      ],
+      "box_px": [
+        1352.5607947849271,
+        866.23688309446663,
+        1373.1310808182279,
+        884.15592336243947
+      ],
+      "supportRadius_m": null
+    }
+  ]
+}

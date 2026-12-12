@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "fullFirstScenePixelRepeatability": true,
+  "scenes": [
+    {
+      "scene": 1,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 2,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 3,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 4,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 5,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 6,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 7,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    },
+    {
+      "scene": 8,
+      "allObjectsPass": true,
+      "sameSectorFractions": true
+    }
+  ]
+}

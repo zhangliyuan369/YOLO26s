@@ -1,0 +1,11 @@
+{
+  "sourceRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_173529_seed_20261300",
+  "reviewedByCode": 152,
+  "visualDecisionsPending": 152,
+  "ringCount": 113,
+  "darkCount": 39,
+  "objectsWithBoxOverlap": 65,
+  "objectsWithCrossClassBoxOverlap": 2,
+  "weakSceneRingCount": 29,
+  "note": "Box overlap and simulation visibility score are review aids, not morphology acceptance tests."
+}

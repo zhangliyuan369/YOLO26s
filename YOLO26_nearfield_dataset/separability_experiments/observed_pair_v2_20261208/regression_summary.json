@@ -1,0 +1,25 @@
+{
+  "oldRings": 1609,
+  "accepted": 1059,
+  "spacingRejected": 549,
+  "observationRejected": 1,
+  "ambiguousFlagged": 12,
+  "ambiguousRejected": 12,
+  "ambiguousRejectedByObservationOnly": 0,
+  "previouslyReviewedNoObviousIssue": 140,
+  "previouslyReviewedButSpacingRejected": 67,
+  "observationFailures": [
+    {
+      "scene": 38,
+      "sourceId": 14,
+      "previouslyFlagged": false,
+      "geometryAccepted": true,
+      "observedAccepted": false,
+      "accepted": false,
+      "passingSectorFraction": 0.375,
+      "nearestDistance_px": 42.66467490389336,
+      "minimumSpacingRatio": 1.264149422003332
+    }
+  ],
+  "note": "The spacing screen is conservative and remains the reason all 12 earlier ambiguous instances are excluded; the observation screen alone does not separate those fused pairs."
+}

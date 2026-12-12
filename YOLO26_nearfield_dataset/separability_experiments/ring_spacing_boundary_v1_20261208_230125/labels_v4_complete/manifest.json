@@ -1,0 +1,18 @@
+{
+  "policyVersion": "ring-source-instance-v4",
+  "sourceExperiment": "YOLO26_nearfield_dataset\\separability_experiments\\ring_spacing_boundary_v1_20261208_230125",
+  "caseCount": 54,
+  "instanceCount": 108,
+  "classNames": [
+    "diffraction_ring"
+  ],
+  "imageSize": [
+    256,
+    256
+  ],
+  "annotationRule": "One YOLO box per identifiable source; overlap and containment do not merge instances.",
+  "splitStatus": "Calibration-only; no train/val/test split is assigned because cases share controlled seeds and parameters.",
+  "imageLocation": "../native_crops",
+  "geometryGate": "disabled for v4 labels; spacing remains a diagnostic attribute",
+  "verification": "All 54 crops contain exactly two valid source-specific boxes; both boxes intersect in every crop."
+}

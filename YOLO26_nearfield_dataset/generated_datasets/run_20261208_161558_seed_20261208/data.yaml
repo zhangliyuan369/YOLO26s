@@ -1,0 +1,7 @@
+path: 'E:/Program Files/feiq/RecvFace/近场图像/YOLO26_nearfield_dataset/generated_datasets/run_20261208_161558_seed_20261208'
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: diffraction_ring
+  1: dark_spot

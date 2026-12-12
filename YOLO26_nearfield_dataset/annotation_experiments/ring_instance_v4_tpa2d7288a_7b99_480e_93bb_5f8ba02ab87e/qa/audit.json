@@ -1,0 +1,39 @@
+{
+  "sceneCount": 100,
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "ringLabels": 1609,
+  "darkLabels": 630,
+  "backgroundOnlyImages": 10,
+  "invisibleSourcesNotLabeled": 0,
+  "uniqueSceneSeeds": true,
+  "uniqueImageContent": true,
+  "labelGeometryValid": true,
+  "ringBoxSizePx_min_median_max": [
+    47.1783501824,
+    60.523817984,
+    79.7850761216
+  ],
+  "darkBoxSizePx_min_median_max": [
+    12,
+    24,
+    39.0000001024
+  ],
+  "train": {
+    "images": 80,
+    "ringLabels": 1283,
+    "darkLabels": 515
+  },
+  "val": {
+    "images": 10,
+    "ringLabels": 153,
+    "darkLabels": 67
+  },
+  "test": {
+    "images": 10,
+    "ringLabels": 173,
+    "darkLabels": 48
+  }
+}

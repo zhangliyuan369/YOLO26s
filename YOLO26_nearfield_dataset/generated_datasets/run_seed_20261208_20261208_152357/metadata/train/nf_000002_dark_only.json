@@ -1,0 +1,275 @@
+{
+  "image": "nf_000002_dark_only.png",
+  "split": "train",
+  "baseSeed": 2.0261208E+7,
+  "sceneSeed": 2.026121E+7,
+  "style": "dark_only",
+  "configuration": {
+    "seed": 2.026121E+7,
+    "style": "dark_only",
+    "N": 2048,
+    "objectPixelPitch_m": 1.6E-5,
+    "sensorPixelPitch_m": 6.5E-6,
+    "magnification": 0.40625,
+    "samplesPerPixel": 2,
+    "guardSensorPixels": 256,
+    "lambda_m": 3.51E-7,
+    "edgeWidth_m": 1.6E-5,
+    "beamHalfWidth_m": 0.0114,
+    "beamCenter_m": [
+      -7.7318683372559435E-5,
+      -6.7192457322486754E-5
+    ],
+    "broadTextureSigma_m": 0.00055,
+    "fineTextureSigma_m": 6.5E-5,
+    "backgroundContrast": [
+      0.075,
+      0.055
+    ],
+    "electronsAtUnitIntensity": 24000,
+    "readNoiseElectrons": 8,
+    "impulseProbability": 8E-5,
+    "displayWhite": 1.8,
+    "opticalCalibrationAvailable": false,
+    "backgroundSource": "Synthetic; no raw experimental background supplied",
+    "reference": "R1, pp. 8-24; radius 80-200 um and distance 0.2-1.0 m",
+    "assumptions": "Wavelength, magnification, sensor pitch, field width, screen edge width, background and camera statistics are illustrative.",
+    "rings": [],
+    "darkSpots": [
+      {
+        "id": 1,
+        "x_m": -0.0054552422275256154,
+        "y_m": 0.0028962108395125018,
+        "radius_m": 0.00052601564096815649,
+        "amplitude": 0.03,
+        "shapePhase_rad": 4.77819492684559
+      },
+      {
+        "id": 2,
+        "x_m": -0.0052747591055053869,
+        "y_m": 0.0021168355495104186,
+        "radius_m": 0.00028595457982530739,
+        "amplitude": 0.05,
+        "shapePhase_rad": 5.49329416628363
+      },
+      {
+        "id": 3,
+        "x_m": 0.002564304966560058,
+        "y_m": 0.0065003385666626912,
+        "radius_m": 0.00013804543422271461,
+        "amplitude": 0.15,
+        "shapePhase_rad": 4.4747201373994754
+      },
+      {
+        "id": 4,
+        "x_m": -0.0013031969745359872,
+        "y_m": 0.0039960062232564531,
+        "radius_m": 0.00012136839647869343,
+        "amplitude": 0.2,
+        "shapePhase_rad": 0.78221367728281088
+      },
+      {
+        "id": 5,
+        "x_m": -0.0037067534771792663,
+        "y_m": 0.00710915011026516,
+        "radius_m": 8.1296336391313841E-5,
+        "amplitude": 0.35,
+        "shapePhase_rad": 5.0203416079855536
+      },
+      {
+        "id": 6,
+        "x_m": -0.0067203138855590119,
+        "y_m": 0.0078812802067500382,
+        "radius_m": 7.9294612974881672E-5,
+        "amplitude": 0.55,
+        "shapePhase_rad": 4.4611387967427243
+      },
+      {
+        "id": 7,
+        "x_m": 0.0077287166310549106,
+        "y_m": -0.0020864160103427234,
+        "radius_m": 7.4660742176805588E-5,
+        "amplitude": 0.65,
+        "shapePhase_rad": 4.7662114754222227
+      },
+      {
+        "id": 8,
+        "x_m": 0.0022814580125029645,
+        "y_m": 0.0046836080499517256,
+        "radius_m": 0.00020277431544232186,
+        "amplitude": 0.88,
+        "shapePhase_rad": 2.6351811064640018
+      },
+      {
+        "id": 9,
+        "x_m": -0.0032790495843908665,
+        "y_m": 0.0056759259380016009,
+        "radius_m": 0.0001283881165802076,
+        "amplitude": 0.92,
+        "shapePhase_rad": 2.9217168544045489
+      }
+    ]
+  },
+  "checks": {
+    "gridSize": 5120,
+    "finePitch_m": 8E-6,
+    "paddedFieldWidth_m": 0.040959999999999996,
+    "fieldWidth_m": 0.032768,
+    "conservativeTFStepLimit_m": 0.93356125356125352,
+    "propagationSteps_m": [],
+    "maxPropagationRelativeEnergyError": [],
+    "saturationFractionBeforeImpulses": 0,
+    "pixelAreaIntegrationApplied": true,
+    "globalPSFApplied": false,
+    "localContrastEnhancementApplied": false,
+    "sharpeningApplied": false,
+    "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+  },
+  "annotationRuleVersion": "synthetic-yolo-v1",
+  "annotations": [
+    {
+      "className": "dark_spot",
+      "id": 1,
+      "visible": true,
+      "center_m": [
+        -0.0054552422275256154,
+        0.0028962108395125018
+      ],
+      "box_px": [
+        638.96610950219645,
+        1167.6649263964714,
+        727.12861205710158,
+        1242.3614285425915
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 2,
+      "visible": true,
+      "center_m": [
+        -0.0052747591055053869,
+        0.0021168355495104186
+      ],
+      "box_px": [
+        669.45118951988866,
+        1135.0860740801404,
+        719.20392229193794,
+        1177.5183696086619
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 3,
+      "visible": true,
+      "center_m": [
+        0.002564304966560058,
+        0.0065003385666626912
+      ],
+      "box_px": [
+        1171.2254256721865,
+        1418.9945072366518,
+        1197.3126951478209,
+        1441.5478135961848
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 4,
+      "visible": true,
+      "center_m": [
+        -0.0013031969745359872,
+        0.0039960062232564531
+      ],
+      "box_px": [
+        930.84071737320528,
+        1263.5944327101602,
+        954.25966080979629,
+        1283.9063451968964
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 5,
+      "visible": true,
+      "center_m": [
+        -0.0037067534771792663,
+        0.00710915011026516
+      ],
+      "box_px": [
+        783.82420076499068,
+        1460.8587680860762,
+        800.83161458760094,
+        1475.7849956970688
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 6,
+      "visible": true,
+      "center_m": [
+        -0.0067203138855590119,
+        0.0078812802067500382
+      ],
+      "box_px": [
+        595.63681311457128,
+        1509.2514149299652,
+        612.32395119055229,
+        1523.9086109137895
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 7,
+      "visible": true,
+      "center_m": [
+        0.0077287166310549106,
+        -0.0020864160103427234
+      ],
+      "box_px": [
+        1499.0719300667874,
+        886.58179747929842,
+        1515.0176488150764,
+        900.6162012278611
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 8,
+      "visible": true,
+      "center_m": [
+        0.0022814580125029645,
+        0.0046836080499517256
+      ],
+      "box_px": [
+        1148.3691805460496,
+        1301.0990691242589,
+        1184.8130710168209,
+        1332.3519371197069
+      ],
+      "supportRadius_m": null
+    },
+    {
+      "className": "dark_spot",
+      "id": 9,
+      "visible": true,
+      "center_m": [
+        -0.0032790495843908665,
+        0.0056759259380016009
+      ],
+      "box_px": [
+        806.78835164915427,
+        1368.11768969091,
+        831.33045030198741,
+        1389.37305255929
+      ],
+      "supportRadius_m": null
+    }
+  ]
+}

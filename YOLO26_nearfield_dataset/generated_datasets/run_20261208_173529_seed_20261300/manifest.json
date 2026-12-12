@@ -1,0 +1,96 @@
+{
+  "createdAt": "2026-12-08 17:39:04",
+  "seed": 2.02613E+7,
+  "sceneCount": 6,
+  "splitRatios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "splitCounts": [
+    4,
+    1,
+    1
+  ],
+  "classNames": [
+    "diffraction_ring",
+    "dark_spot"
+  ],
+  "classCounts": [
+    113,
+    39
+  ],
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "labelFormat": "YOLO normalized cx cy width height",
+  "ringLabelRule": "Resolved alternating principal fringes from signed source removal; annular/sector contrast and camera noise; one-pixel outer margin. Unresolved sources keep v2 fallback.",
+  "darkSpotLabelRule": "Visible attenuation support; randomized circle, ellipse and smooth irregular radial shape families.",
+  "limitations": "Synthetic single-plane model with uncalibrated imaging parameters; annular noise independence is approximate after preprocessing.",
+  "scenes": [
+    {
+      "image": "images\\train\\nf_000001_ring_only.png",
+      "split": "train",
+      "style": "ring_only",
+      "seed": 2.0261301E+7,
+      "ringCount": 27,
+      "darkSpotCount": 0,
+      "labelCount": 27,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\test\\nf_000002_dark_only.png",
+      "split": "test",
+      "style": "dark_only",
+      "seed": 2.0261302E+7,
+      "ringCount": 0,
+      "darkSpotCount": 11,
+      "labelCount": 11,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000003_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0261303E+7,
+      "ringCount": 19,
+      "darkSpotCount": 10,
+      "labelCount": 29,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\val\\nf_000004_weak.png",
+      "split": "val",
+      "style": "weak",
+      "seed": 2.0261304E+7,
+      "ringCount": 29,
+      "darkSpotCount": 6,
+      "labelCount": 35,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000005_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0261305E+7,
+      "ringCount": 38,
+      "darkSpotCount": 12,
+      "labelCount": 50,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000006_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0261306E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true
+    }
+  ],
+  "profile": "small_defect_revision",
+  "annotationRuleVersion": "synthetic-principal-fringes-v3-candidate",
+  "releaseStatus": "Revision validation only; visual sign-off pending."
+}

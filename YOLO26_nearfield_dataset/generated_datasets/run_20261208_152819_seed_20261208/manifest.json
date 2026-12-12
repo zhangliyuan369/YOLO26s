@@ -1,0 +1,93 @@
+{
+  "createdAt": "2026-12-08 15:29:17",
+  "seed": 2.0261208E+7,
+  "sceneCount": 6,
+  "splitRatios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "splitCounts": [
+    4,
+    1,
+    1
+  ],
+  "classNames": [
+    "diffraction_ring",
+    "dark_spot"
+  ],
+  "classCounts": [
+    83,
+    30
+  ],
+  "imageSize": [
+    2048,
+    2048
+  ],
+  "labelFormat": "YOLO normalized cx cy width height",
+  "ringLabelRule": "One box per source diffraction center. The radial support is estimated from isolated Fresnel propagation at mean absolute intensity perturbation >= 0.03.",
+  "darkSpotLabelRule": "One box per generated dark spot; bounds use its irregular aperture extent plus a 2-pixel-edge transition margin.",
+  "limitations": "Synthetic-only data. Ring boxes approximate isolated-target visibility and do not account for all overlap, background, or camera effects. Physical imaging parameters are still uncalibrated.",
+  "scenes": [
+    {
+      "image": "images\\val\\nf_000001_ring_only.png",
+      "split": "val",
+      "style": "ring_only",
+      "seed": 2.0261209E+7,
+      "ringCount": 27,
+      "darkSpotCount": 0,
+      "labelCount": 27,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000002_dark_only.png",
+      "split": "train",
+      "style": "dark_only",
+      "seed": 2.026121E+7,
+      "ringCount": 0,
+      "darkSpotCount": 9,
+      "labelCount": 9,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000003_mixed.png",
+      "split": "train",
+      "style": "mixed",
+      "seed": 2.0261211E+7,
+      "ringCount": 11,
+      "darkSpotCount": 9,
+      "labelCount": 20,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\test\\nf_000004_weak.png",
+      "split": "test",
+      "style": "weak",
+      "seed": 2.0261212E+7,
+      "ringCount": 12,
+      "darkSpotCount": 4,
+      "labelCount": 16,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000005_crowded.png",
+      "split": "train",
+      "style": "crowded",
+      "seed": 2.0261213E+7,
+      "ringCount": 33,
+      "darkSpotCount": 8,
+      "labelCount": 41,
+      "previewSaved": true
+    },
+    {
+      "image": "images\\train\\nf_000006_background_only.png",
+      "split": "train",
+      "style": "background_only",
+      "seed": 2.0261214E+7,
+      "ringCount": 0,
+      "darkSpotCount": 0,
+      "labelCount": 0,
+      "previewSaved": true
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\annotation_experiments\\ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e\\candidate_94_trial",
+  "parentImage": "images\\train\\nf_000089_ring_only.png",
+  "parentSeed": 2.0262005E+7,
+  "split": "train",
+  "originXY_px": [
+    138,
+    592
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    4,
+    5,
+    6,
+    10,
+    11,
+    12,
+    15,
+    17,
+    22
+  ],
+  "boxPxLocal": [
+    [
+      657.9376311296,
+      51.58975354879999,
+      718.801811968,
+      112.45393438719998
+    ],
+    [
+      395.792444928,
+      568.28056852480017,
+      455.9492793344001,
+      628.4374029312
+    ],
+    [
+      513.67128872960006,
+      627.92068802560016,
+      586.1940356096,
+      700.4434349056
+    ],
+    [
+      625.7178451968,
+      200.3646715904,
+      685.86097295359991,
+      260.50779934719992
+    ],
+    [
+      594.22664908799993,
+      65.2038234112,
+      654.5207996416,
+      125.49797396480005
+    ],
+    [
+      317.74646241280004,
+      624.7853888512,
+      390.2249229312,
+      697.26384936959994
+    ],
+    [
+      516.90433474560007,
+      537.13088245759991,
+      596.5664815104,
+      616.7930292224
+    ],
+    [
+      412.95506647040008,
+      286.66878924800005,
+      473.08483328,
+      346.79855605759997
+    ],
+    [
+      684.0370960384,
+      375.70681692160008,
+      763.69587384319993,
+      455.3655947264001
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

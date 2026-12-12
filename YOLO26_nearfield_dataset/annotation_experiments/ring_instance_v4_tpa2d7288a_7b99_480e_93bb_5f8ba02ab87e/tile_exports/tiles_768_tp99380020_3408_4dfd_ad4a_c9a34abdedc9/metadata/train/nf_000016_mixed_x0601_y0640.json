@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\annotation_experiments\\ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e\\candidate_94_trial",
+  "parentImage": "images\\train\\nf_000016_mixed.png",
+  "parentSeed": 2.0262048E+7,
+  "split": "train",
+  "originXY_px": [
+    601,
+    640
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    3,
+    4,
+    7,
+    8,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "boxPxLocal": [
+    [
+      374.9971572736,
+      516.5662362623998,
+      430.81413509120011,
+      572.38321408
+    ],
+    [
+      330.8447166464,
+      514.476052992,
+      403.63366092799993,
+      587.26499727359987
+    ],
+    [
+      245.90168381439992,
+      316.95619829759994,
+      306.8353993728,
+      377.889913856
+    ],
+    [
+      240.89457100799996,
+      351.0148794368,
+      301.8252715008,
+      411.94557992959994
+    ],
+    [
+      587.28897740799994,
+      149.54639493119998,
+      659.8206461952,
+      222.07806371840002
+    ],
+    [
+      593.02077951999991,
+      192.05358049280005,
+      665.86713087999988,
+      264.8999318528
+    ],
+    [
+      284.07387361279996,
+      507.74614251520006,
+      348.31507537920004,
+      571.98734428160014
+    ],
+    [
+      351,
+      162.9999998976,
+      374.0000001024,
+      186
+    ],
+    [
+      385,
+      193.0000001024,
+      417,
+      221.0000001024
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

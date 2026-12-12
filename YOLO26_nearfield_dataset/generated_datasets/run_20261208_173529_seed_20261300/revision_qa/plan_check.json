@@ -1,0 +1,6 @@
+{
+  "hundredSceneQuotasValid": true,
+  "explicitPlanExecutesCorrectStyleSplitAndSeed": true,
+  "smokeRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\revision_pipeline_checks\\run_20261208_174601_seed_20261208",
+  "plannedScenariosGenerated": false
+}

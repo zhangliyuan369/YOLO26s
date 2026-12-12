@@ -1,0 +1,113 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_173529_seed_20261300",
+  "parentImage": "images\\train\\nf_000001_ring_only.png",
+  "parentSeed": 2.0261301E+7,
+  "split": "train",
+  "originXY_px": [
+    474,
+    600
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    3,
+    4,
+    7,
+    8,
+    10,
+    11,
+    12,
+    18,
+    27
+  ],
+  "boxPxLocal": [
+    [
+      360.44965376000005,
+      538.91250175999994,
+      420.73773568,
+      599.20058367999991
+    ],
+    [
+      250.78565376000006,
+      166.21460480000007,
+      311.36825855999996,
+      226.79720959999997
+    ],
+    [
+      107.75374336000004,
+      529.70845184,
+      168.25676288,
+      590.21147136000013
+    ],
+    [
+      95.999329279999984,
+      562.5965260800001,
+      168.56396287999996,
+      635.16115968000008
+    ],
+    [
+      641.14095616000009,
+      170.58164736000003,
+      720.7935743999999,
+      250.23426560000007
+    ],
+    [
+      408.24861183999997,
+      247.77958399999989,
+      469.11158784000008,
+      308.64256
+    ],
+    [
+      628.24330751999992,
+      304.26023936,
+      688.8505907199999,
+      364.86752256
+    ],
+    [
+      281.50027776,
+      174.24410624000006,
+      361.17300735999993,
+      253.91683583999998
+    ],
+    [
+      222.84466688000009,
+      540.43925504,
+      302.50381824,
+      620.09840640000016
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

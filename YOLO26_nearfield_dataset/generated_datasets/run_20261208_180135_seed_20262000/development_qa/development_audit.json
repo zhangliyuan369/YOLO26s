@@ -1,0 +1,283 @@
+{
+  "status": "engineering_checks_passed_visual_review_pending",
+  "sceneCount": 100,
+  "independentTargets": 2239,
+  "ringTargets": 1609,
+  "darkTargets": 630,
+  "backgroundScenes": 10,
+  "quotas": [
+    {
+      "style": "ring_only",
+      "train": 16,
+      "val": 2,
+      "test": 2,
+      "total": 20
+    },
+    {
+      "style": "dark_only",
+      "train": 16,
+      "val": 2,
+      "test": 2,
+      "total": 20
+    },
+    {
+      "style": "mixed",
+      "train": 16,
+      "val": 2,
+      "test": 2,
+      "total": 20
+    },
+    {
+      "style": "weak",
+      "train": 12,
+      "val": 2,
+      "test": 1,
+      "total": 15
+    },
+    {
+      "style": "crowded",
+      "train": 12,
+      "val": 1,
+      "test": 2,
+      "total": 15
+    },
+    {
+      "style": "background_only",
+      "train": 8,
+      "val": 1,
+      "test": 1,
+      "total": 10
+    }
+  ],
+  "splitStatistics": [
+    {
+      "split": "train",
+      "images": 80,
+      "rings": 1283,
+      "dark": 515
+    },
+    {
+      "split": "val",
+      "images": 10,
+      "rings": 153,
+      "dark": 67
+    },
+    {
+      "split": "test",
+      "images": 10,
+      "rings": 173,
+      "dark": 48
+    }
+  ],
+  "seedRange": [
+    20262001,
+    20262100
+  ],
+  "uniqueSeeds": 100,
+  "uniquePNGFiles": 100,
+  "overlapWithEarlier26": [],
+  "invisibleSources": 0,
+  "morphologyFallbacks": 0,
+  "trainingEligibleScenes": 100,
+  "ringLongSidePx": {
+    "n": 1609,
+    "min": 47.1783424,
+    "q10": 50.613231616,
+    "median": 60.5238272,
+    "q90": 72.831070208,
+    "max": 79.78508288
+  },
+  "darkLongSidePx": {
+    "n": 630,
+    "min": 12.00001024,
+    "q10": 16,
+    "median": 24,
+    "q90": 32.99999744,
+    "max": 39.00000256
+  },
+  "ringSignalToThreshold": {
+    "n": 1609,
+    "min": 1.7511651710625853,
+    "q10": 2.6553728605368074,
+    "median": 5.536236836012311,
+    "q90": 12.800763570342518,
+    "max": 15.437760348670844
+  },
+  "weakRingSignalToThreshold": {
+    "n": 299,
+    "min": 1.751355077994965,
+    "q10": 1.7611304070752287,
+    "median": 3.9573492467170164,
+    "q90": 6.878785278296255,
+    "max": 7.06939684806367
+  },
+  "darkSignalToThreshold": {
+    "n": 630,
+    "min": 4.338040430774189,
+    "q10": 7.334560307181257,
+    "median": 29.328136866437518,
+    "q90": 33.30461952610459,
+    "max": 40.54750114652531
+  },
+  "ringRadius_um": {
+    "40": 527,
+    "60": 531,
+    "80": 551
+  },
+  "ringDistance_mm": {
+    "100": 1609
+  },
+  "ringAmplitude": {
+    "0.35": 348,
+    "0.45": 321,
+    "0.6": 344,
+    "0.72": 184,
+    "0.8": 190,
+    "0.88": 222
+  },
+  "darkShapeFamily": {
+    "circle": 223,
+    "ellipse": 198,
+    "irregular": 209
+  },
+  "darkShapeFamilyBySplit": [
+    {
+      "split": "train",
+      "circle": 182,
+      "ellipse": 158,
+      "irregular": 175
+    },
+    {
+      "split": "val",
+      "circle": 20,
+      "ellipse": 26,
+      "irregular": 21
+    },
+    {
+      "split": "test",
+      "circle": 21,
+      "ellipse": 14,
+      "irregular": 13
+    }
+  ],
+  "ringCombinationsBySplit": [
+    {
+      "split": "train",
+      "combinations": [
+        "40.000/100/0.35",
+        "40.000/100/0.45",
+        "40.000/100/0.6",
+        "40.000/100/0.72",
+        "40.000/100/0.8",
+        "40.000/100/0.88",
+        "60.000/100/0.35",
+        "60.000/100/0.45",
+        "60.000/100/0.6",
+        "60.000/100/0.72",
+        "60.000/100/0.8",
+        "60.000/100/0.88",
+        "80.000/100/0.35",
+        "80.000/100/0.45",
+        "80.000/100/0.6",
+        "80.000/100/0.72",
+        "80.000/100/0.8",
+        "80.000/100/0.88"
+      ]
+    },
+    {
+      "split": "val",
+      "combinations": [
+        "40.000/100/0.35",
+        "40.000/100/0.45",
+        "40.000/100/0.6",
+        "40.000/100/0.72",
+        "40.000/100/0.8",
+        "40.000/100/0.88",
+        "60.000/100/0.35",
+        "60.000/100/0.45",
+        "60.000/100/0.6",
+        "60.000/100/0.72",
+        "60.000/100/0.8",
+        "60.000/100/0.88",
+        "80.000/100/0.35",
+        "80.000/100/0.45",
+        "80.000/100/0.6",
+        "80.000/100/0.72",
+        "80.000/100/0.8",
+        "80.000/100/0.88"
+      ]
+    },
+    {
+      "split": "test",
+      "combinations": [
+        "40.000/100/0.35",
+        "40.000/100/0.45",
+        "40.000/100/0.6",
+        "40.000/100/0.72",
+        "40.000/100/0.8",
+        "40.000/100/0.88",
+        "60.000/100/0.35",
+        "60.000/100/0.45",
+        "60.000/100/0.6",
+        "60.000/100/0.72",
+        "60.000/100/0.8",
+        "60.000/100/0.88",
+        "80.000/100/0.35",
+        "80.000/100/0.45",
+        "80.000/100/0.6",
+        "80.000/100/0.72",
+        "80.000/100/0.8",
+        "80.000/100/0.88"
+      ]
+    }
+  ],
+  "darkRadius_um": {
+    "n": 630,
+    "min": 64.0128646352031,
+    "q10": 80.98393182848314,
+    "median": 153.4301975240677,
+    "q90": 224.0193639699103,
+    "max": 239.23109347583005
+  },
+  "nonCircularDarkAspect": {
+    "n": 407,
+    "min": 0.6012106457742142,
+    "q10": 0.6504845273161229,
+    "median": 0.7982263788037924,
+    "q90": 0.9663789362391115,
+    "max": 0.9987856845036098
+  },
+  "objectsWithOverlappingBoxes": 910,
+  "objectsWithCrossClassOverlap": 134,
+  "maximumSameClassGTIoU": {
+    "value": 0.6360320692100291,
+    "scene": 74,
+    "rows": [
+      20,
+      34
+    ],
+    "classId": 0
+  },
+  "sameClassGTPairsAtOrAbove065": [],
+  "taperIntensityError": {
+    "n": 100,
+    "min": 0,
+    "q10": 0,
+    "median": 0.00023730104685389371,
+    "q90": 0.0006586940629545492,
+    "max": 0.0011316326681042514
+  },
+  "maximumSaturationFraction": 0,
+  "selectedReviewCells": {
+    "weak_rings": 36,
+    "overlapping": 36,
+    "highest_iou_pairs": 36,
+    "dark_shapes": 36,
+    "size_extremes": 36,
+    "stratified_sample": 36,
+    "all_difficult_scenes": 90,
+    "morphology_fallbacks": 0
+  },
+  "uniqueSelectedTargets": 251,
+  "limitation": "Synthetic development dataset; parameter distribution chosen for development, without instrument calibration. Visual decisions remain pending until sampled native-pixel galleries are reviewed. A fixed simulator seed split measures simulation-domain performance only."
+}

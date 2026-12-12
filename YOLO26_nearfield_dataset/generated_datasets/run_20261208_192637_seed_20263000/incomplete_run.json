@@ -1,0 +1,7 @@
+{
+  "status": "incomplete_debug_run_excluded",
+  "reason": "v1 gate selected a stronger neighboring peak and falsely rejected 80 um / amplitude 0.88 weak rings. Six scene3 candidates exhausted. No manifest or data.yaml from this folder is approved for use.",
+  "completedScenes": 2,
+  "rejectedCandidates": 6,
+  "qualityVersion": "observed-annular-pair-v1"
+}

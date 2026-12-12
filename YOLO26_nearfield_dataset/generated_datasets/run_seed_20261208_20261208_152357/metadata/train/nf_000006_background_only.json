@@ -1,0 +1,57 @@
+{
+  "image": "nf_000006_background_only.png",
+  "split": "train",
+  "baseSeed": 2.0261208E+7,
+  "sceneSeed": 2.0261214E+7,
+  "style": "background_only",
+  "configuration": {
+    "seed": 2.0261214E+7,
+    "style": "background_only",
+    "N": 2048,
+    "objectPixelPitch_m": 1.6E-5,
+    "sensorPixelPitch_m": 6.5E-6,
+    "magnification": 0.40625,
+    "samplesPerPixel": 2,
+    "guardSensorPixels": 256,
+    "lambda_m": 3.51E-7,
+    "edgeWidth_m": 1.6E-5,
+    "beamHalfWidth_m": 0.0114,
+    "beamCenter_m": [
+      -8.4392632650903508E-5,
+      -0.00014594052630915538
+    ],
+    "broadTextureSigma_m": 0.00055,
+    "fineTextureSigma_m": 6.5E-5,
+    "backgroundContrast": [
+      0.075,
+      0.055
+    ],
+    "electronsAtUnitIntensity": 24000,
+    "readNoiseElectrons": 8,
+    "impulseProbability": 8E-5,
+    "displayWhite": 1.8,
+    "opticalCalibrationAvailable": false,
+    "backgroundSource": "Synthetic; no raw experimental background supplied",
+    "reference": "R1, pp. 8-24; radius 80-200 um and distance 0.2-1.0 m",
+    "assumptions": "Wavelength, magnification, sensor pitch, field width, screen edge width, background and camera statistics are illustrative.",
+    "rings": [],
+    "darkSpots": []
+  },
+  "checks": {
+    "gridSize": 5120,
+    "finePitch_m": 8E-6,
+    "paddedFieldWidth_m": 0.040959999999999996,
+    "fieldWidth_m": 0.032768,
+    "conservativeTFStepLimit_m": 0.93356125356125352,
+    "propagationSteps_m": [],
+    "maxPropagationRelativeEnergyError": [],
+    "saturationFractionBeforeImpulses": 0,
+    "pixelAreaIntegrationApplied": true,
+    "globalPSFApplied": false,
+    "localContrastEnhancementApplied": false,
+    "sharpeningApplied": false,
+    "noiseModel": "Gaussian high-count shot-noise approximation plus Gaussian read noise and rare impulses"
+  },
+  "annotationRuleVersion": "synthetic-yolo-v1",
+  "annotations": []
+}

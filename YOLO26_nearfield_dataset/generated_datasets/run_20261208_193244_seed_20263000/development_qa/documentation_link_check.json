@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "documents": [
+    "SEPARABILITY_VALIDATION.md",
+    "README.md",
+    "NEXT_DEVSET_SPEC.md"
+  ],
+  "checkedLocalLinks": 41,
+  "missing": []
+}

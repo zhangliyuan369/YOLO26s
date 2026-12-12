@@ -1,0 +1,470 @@
+{
+  "image": "nf_000019_ring_only.png",
+  "split": "train",
+  "baseSeed": 2.0261208E+7,
+  "sceneSeed": 2.0261227E+7,
+  "style": "ring_only",
+  "configuration": {
+    "seed": 2.0261227E+7,
+    "style": "ring_only",
+    "N": 2048,
+    "objectPixelPitch_m": 1.6E-5,
+    "sensorPixelPitch_m": 6.5E-6,
+    "magnification": 0.40625,
+    "samplesPerPixel": 4,
+    "guardSensorPixels": 256,
+    "lambda_m": 3.51E-7,
+    "edgeWidth_m": 1.6E-5,
+    "beamHalfWidth_m": 0.011191597900240661,
+    "beamCenter_m": [
+      -0.00030333660039481272,
+      -7.5792543026529379E-6
+    ],
+    "broadTextureSigma_m": 0.00077231060531525843,
+    "fineTextureSigma_m": 9.640612257007693E-5,
+    "backgroundContrast": [
+      0.046949705170795,
+      0.017346084930453295
+    ],
+    "electronsAtUnitIntensity": 34693.705432774848,
+    "readNoiseElectrons": 6.5969041569933786,
+    "impulseProbability": 2.5556907179946639E-5,
+    "displayWhite": 1.8,
+    "opticalCalibrationAvailable": false,
+    "backgroundSource": "Synthetic; no raw experimental background supplied",
+    "reference": "Exploratory radius/distance scan; 40/60/80 um radius, 100 mm distance",
+    "assumptions": "Single circular-screen plane, separated source supports; coherent field addition. Soft edge=0.1*radius. Observation-plane synthetic background and dark spots. No optical calibration available.",
+    "rings": [
+      {
+        "id": 1,
+        "distance_m": 0.1,
+        "x_m": -0.0069924046099613738,
+        "y_m": 0.0057462397947824579,
+        "radius_m": 5.9999999999999995E-5,
+        "amplitude": 0.45,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 2,
+        "distance_m": 0.1,
+        "x_m": -0.0071958594262257446,
+        "y_m": 0.006190796678692656,
+        "radius_m": 7.9999999999999993E-5,
+        "amplitude": 0.6,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 3,
+        "distance_m": 0.1,
+        "x_m": 0.0075195233674728934,
+        "y_m": -0.0069729377939649877,
+        "radius_m": 5.9999999999999995E-5,
+        "amplitude": 0.45,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 4,
+        "distance_m": 0.1,
+        "x_m": 0.0077620397994504634,
+        "y_m": -0.0037288184218520946,
+        "radius_m": 3.9999999999999996E-5,
+        "amplitude": 0.35,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 5,
+        "distance_m": 0.1,
+        "x_m": -0.0040417034104402961,
+        "y_m": -0.0057303981462508216,
+        "radius_m": 7.9999999999999993E-5,
+        "amplitude": 0.35,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 6,
+        "distance_m": 0.1,
+        "x_m": -0.00097989984760690134,
+        "y_m": 0.002350646064124108,
+        "radius_m": 7.9999999999999993E-5,
+        "amplitude": 0.6,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 7,
+        "distance_m": 0.1,
+        "x_m": -0.0029100845407139466,
+        "y_m": 0.002454448287665785,
+        "radius_m": 7.9999999999999993E-5,
+        "amplitude": 0.45,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 8,
+        "distance_m": 0.1,
+        "x_m": -0.0029948333621840641,
+        "y_m": 0.0030307158198325697,
+        "radius_m": 3.9999999999999996E-5,
+        "amplitude": 0.35,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 9,
+        "distance_m": 0.1,
+        "x_m": 0.002523636692011012,
+        "y_m": -0.004392844299706709,
+        "radius_m": 3.9999999999999996E-5,
+        "amplitude": 0.35,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 10,
+        "distance_m": 0.1,
+        "x_m": 0.0036199986481088272,
+        "y_m": 0.0078694502881105841,
+        "radius_m": 5.9999999999999995E-5,
+        "amplitude": 0.35,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 11,
+        "distance_m": 0.1,
+        "x_m": 0.00616411944984761,
+        "y_m": -0.0015098240583338788,
+        "radius_m": 3.9999999999999996E-5,
+        "amplitude": 0.6,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 12,
+        "distance_m": 0.1,
+        "x_m": 0.0015011034828284909,
+        "y_m": 0.0018457938311865481,
+        "radius_m": 3.9999999999999996E-5,
+        "amplitude": 0.6,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      },
+      {
+        "id": 13,
+        "distance_m": 0.1,
+        "x_m": 0.0018292375889457789,
+        "y_m": 0.0064962867122211349,
+        "radius_m": 3.9999999999999996E-5,
+        "amplitude": 0.35,
+        "phase_rad": 0.35,
+        "aspect": 1,
+        "orientation_rad": 0,
+        "irregularity": 0
+      }
+    ],
+    "darkSpots": [],
+    "modelVariant": "small_single_plane",
+    "profile": "small_defect_pilot_v1",
+    "ringEdgeFraction": 0.1,
+    "fieldTaperStart_m": 0.0048,
+    "fieldCutoff_m": 0.0056,
+    "visibilityContrast": 0.03,
+    "visibilityNoiseSigma": 3,
+    "minimumBackground": 0.15
+  },
+  "checks": {
+    "model": "Single-plane coherent circular-screen perturbations",
+    "sourceSupportsSeparated": true,
+    "pixelSamplesPerAxis": 4,
+    "fieldTaperStart_m": 0.0048,
+    "fieldCutoff_m": 0.0056,
+    "sampledTaperFieldAmplitudeSum": 0.000182336930165625,
+    "estimatedTaperIntensityError": 0.00040291834634596606,
+    "backgroundAppliedAfterPixelIntegration": true,
+    "saturationFractionBeforeImpulses": 0,
+    "pixelAreaIntegrationApplied": true,
+    "sharpeningApplied": false,
+    "localContrastEnhancementApplied": false,
+    "noiseModel": "Gaussian high-count photon approximation plus read noise and rare impulses"
+  },
+  "annotationRuleVersion": "synthetic-yolo-small-v2",
+  "annotations": [
+    {
+      "className": "diffraction_ring",
+      "id": 1,
+      "visible": true,
+      "center_m": [
+        -0.0069924046099613738,
+        0.0057462397947824579
+      ],
+      "box_px": [
+        555.97471187741417,
+        1352.1399871739036,
+        617.97471187741417,
+        1414.1399871739036
+      ],
+      "supportRadius_m": 0.000496,
+      "visiblePixels": 1744,
+      "maxSignalToThreshold": 9.2388275454679452,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 2,
+      "visible": true,
+      "center_m": [
+        -0.0071958594262257446,
+        0.006190796678692656
+      ],
+      "box_px": [
+        547.258785860891,
+        1383.924792418291,
+        601.258785860891,
+        1437.924792418291
+      ],
+      "supportRadius_m": 0.000432,
+      "visiblePixels": 1687,
+      "maxSignalToThreshold": 10.053342183533355,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 3,
+      "visible": true,
+      "center_m": [
+        0.0075195233674728934,
+        -0.0069729377939649877
+      ],
+      "box_px": [
+        1462.9702104670559,
+        557.19138787718816,
+        1524.9702104670559,
+        619.19138787718816
+      ],
+      "supportRadius_m": 0.000496,
+      "visiblePixels": 1759,
+      "maxSignalToThreshold": 8.9957056229399459,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 4,
+      "visible": true,
+      "center_m": [
+        0.0077620397994504634,
+        -0.0037288184218520946
+      ],
+      "box_px": [
+        1482.127487465654,
+        763.94884863424409,
+        1536.127487465654,
+        817.94884863424409
+      ],
+      "supportRadius_m": 0.000432,
+      "visiblePixels": 1701,
+      "maxSignalToThreshold": 5.5299110304791181,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 5,
+      "visible": true,
+      "center_m": [
+        -0.0040417034104402961,
+        -0.0057303981462508216
+      ],
+      "box_px": [
+        742.39353684748153,
+        636.85011585932364,
+        800.39353684748153,
+        694.85011585932364
+      ],
+      "supportRadius_m": 0.000464,
+      "visiblePixels": 2357,
+      "maxSignalToThreshold": 14.539207477946665,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 6,
+      "visible": true,
+      "center_m": [
+        -0.00097989984760690134,
+        0.002350646064124108
+      ],
+      "box_px": [
+        935.75625952456869,
+        1143.9153790077567,
+        989.75625952456869,
+        1197.9153790077567
+      ],
+      "supportRadius_m": 0.000432,
+      "visiblePixels": 1692,
+      "maxSignalToThreshold": 9.8840214504672712,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 7,
+      "visible": true,
+      "center_m": [
+        -0.0029100845407139466,
+        0.002454448287665785
+      ],
+      "box_px": [
+        813.11971620537838,
+        1148.4030179791116,
+        871.11971620537838,
+        1206.4030179791116
+      ],
+      "supportRadius_m": 0.000464,
+      "visiblePixels": 2021,
+      "maxSignalToThreshold": 12.764705551025123,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 8,
+      "visible": true,
+      "center_m": [
+        -0.0029948333621840641,
+        0.0030307158198325697
+      ],
+      "box_px": [
+        809.822914863496,
+        1186.4197387395357,
+        863.822914863496,
+        1240.4197387395357
+      ],
+      "supportRadius_m": 0.000432,
+      "visiblePixels": 1711,
+      "maxSignalToThreshold": 5.5972521205623034,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 9,
+      "visible": true,
+      "center_m": [
+        0.002523636692011012,
+        -0.004392844299706709
+      ],
+      "box_px": [
+        1154.7272932506883,
+        722.4472312683306,
+        1208.7272932506883,
+        776.4472312683306
+      ],
+      "supportRadius_m": 0.000432,
+      "visiblePixels": 1705,
+      "maxSignalToThreshold": 5.5300508592358222,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 10,
+      "visible": true,
+      "center_m": [
+        0.0036199986481088272,
+        0.0078694502881105841
+      ],
+      "box_px": [
+        1217.2499155068017,
+        1482.8406430069115,
+        1283.2499155068017,
+        1548.8406430069115
+      ],
+      "supportRadius_m": 0.00052799999999999993,
+      "visiblePixels": 2103,
+      "maxSignalToThreshold": 10.288469783602959,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 11,
+      "visible": true,
+      "center_m": [
+        0.00616411944984761,
+        -0.0015098240583338788
+      ],
+      "box_px": [
+        1385.2574656154757,
+        905.63599635413254,
+        1433.2574656154757,
+        953.63599635413254
+      ],
+      "supportRadius_m": 0.000384,
+      "visiblePixels": 1400,
+      "maxSignalToThreshold": 3.8910197508500937,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 12,
+      "visible": true,
+      "center_m": [
+        0.0015011034828284909,
+        0.0018457938311865481
+      ],
+      "box_px": [
+        1093.8189676767806,
+        1115.3621144491592,
+        1141.8189676767806,
+        1163.3621144491592
+      ],
+      "supportRadius_m": 0.000384,
+      "visiblePixels": 1389,
+      "maxSignalToThreshold": 3.8914395034439617,
+      "reason": "accepted by noiseless target-removal visibility test"
+    },
+    {
+      "className": "diffraction_ring",
+      "id": 13,
+      "visible": true,
+      "center_m": [
+        0.0018292375889457789,
+        0.0064962867122211349
+      ],
+      "box_px": [
+        1111.3273493091112,
+        1403.017919513821,
+        1165.3273493091112,
+        1457.017919513821
+      ],
+      "supportRadius_m": 0.000432,
+      "visiblePixels": 1691,
+      "maxSignalToThreshold": 5.5300823223002666,
+      "reason": "accepted by noiseless target-removal visibility test"
+    }
+  ]
+}

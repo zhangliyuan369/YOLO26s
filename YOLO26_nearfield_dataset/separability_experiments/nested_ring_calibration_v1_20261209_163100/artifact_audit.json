@@ -1,0 +1,10 @@
+{
+  "sceneCount": 3,
+  "ringLabelCount": 6,
+  "nativeCropPixelsExact": true,
+  "labelsMatchMetadata": true,
+  "maxNormalizedLabelError": 4.5649373170419949E-11,
+  "allImagePixelsMatchInitialRun": true,
+  "physicalSourceSeparationPassed": true,
+  "trainingAdmittedCount": 0
+}

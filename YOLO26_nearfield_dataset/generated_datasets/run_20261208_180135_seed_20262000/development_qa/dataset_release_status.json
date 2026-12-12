@@ -1,0 +1,12 @@
+{
+  "originalBatch": "100-scene candidate retained",
+  "automaticGeometry": "passed",
+  "sampledVisualReview": "12 targets in 6 parent scenes require review",
+  "provisionalBaseline": {
+    "parents": 94,
+    "tiles": 774,
+    "wholeSceneExclusions": 6
+  },
+  "exhaustiveHumanSignoff": false,
+  "trainingStarted": false
+}

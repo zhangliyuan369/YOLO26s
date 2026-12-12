@@ -1,0 +1,12 @@
+{
+  "type": "file",
+  "oid": "16c0388f1a729ea9e3be835b1ce19cb803e90f49",
+  "size": 20422725,
+  "lfs": {
+    "oid": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+    "size": 20422725,
+    "pointerSize": 133
+  },
+  "xetHash": "fdff42c962b03aefa96ec9c869c0ef04cb702b29446c4e9e34967003898dfa1f",
+  "path": "yolo26s.pt"
+}

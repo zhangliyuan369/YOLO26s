@@ -1,0 +1,123 @@
+{
+  "parentRun": "E:\\Program Files\\feiq\\RecvFace\\近场图像\\YOLO26_nearfield_dataset\\generated_datasets\\run_20261208_180135_seed_20262000",
+  "parentImage": "images\\val\\nf_000036_mixed.png",
+  "parentSeed": 2.0262057E+7,
+  "split": "val",
+  "originXY_px": [
+    1280,
+    640
+  ],
+  "pixelConvention": "Zero-based pixel-edge coordinates; image pixels are origin+(1:TileSize).",
+  "tileSize": 768,
+  "parentLabelRows": [
+    4,
+    11,
+    13,
+    14,
+    17,
+    19,
+    20,
+    28,
+    33,
+    35
+  ],
+  "boxPxLocal": [
+    [
+      139.60729599999991,
+      211.35387648000005,
+      200.46932992000006,
+      272.2159104
+    ],
+    [
+      8.2674585600000228,
+      372.46514175999994,
+      87.901911040000186,
+      452.09959424
+    ],
+    [
+      20.864174080000112,
+      179.50454784,
+      81.390663679999989,
+      240.03103744000009
+    ],
+    [
+      25.368913920000068,
+      211.25096448,
+      85.610813440000129,
+      271.49286400000005
+    ],
+    [
+      113.07342848000008,
+      3.7376716800000622,
+      173.96663295999997,
+      64.630876159999957
+    ],
+    [
+      235.51260671999989,
+      488.78211072,
+      295.78696704000004,
+      549.05647104000013
+    ],
+    [
+      242.48649728000009,
+      512.00464896000017,
+      315.08064255999989,
+      584.59879424
+    ],
+    [
+      267.00000256,
+      11.000002559999984,
+      292.99999744,
+      36
+    ],
+    [
+      6.9999923200000467,
+      501.00000768000018,
+      30.999992320000047,
+      534.00000512
+    ],
+    [
+      88,
+      536.99999744,
+      116.00001023999994,
+      565.00000768
+    ]
+  ],
+  "retainedBoxAreaFraction": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "truncated": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "smallFragment": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "rule": "Every positive-area box intersection is labeled; no fragment is silently omitted."
+}

@@ -1,0 +1,25 @@
+[1/8] ring_only scene, seed 20263001
+  wrote 24 boxes in 40.2 s
+[2/8] mixed scene, seed 20263002
+  wrote 19 boxes in 17.3 s
+[3/8] weak scene, seed 20263003
+  candidate rejected; resampling layout, attempt 2
+  candidate rejected; resampling layout, attempt 3
+  candidate rejected; resampling layout, attempt 4
+  candidate rejected; resampling layout, attempt 5
+  candidate rejected; resampling layout, attempt 6
+{错误使用 assert
+Six candidates failed quality screening; inspect rejected_candidates.
+
+出错 generate_yolo_dataset (第 91 行)
+            assert(attempt < 6,'nearfield:QualityAttempts', ...
+
+出错 generate_separability_validation (第 10 行)
+runFolder = generate_yolo_dataset(Profile="small_defect_separable", ...
+
+出错 run_separability_validation (第 14 行)
+runFolder = string(generate_separability_validation);
+
+出错 run (第 112 行)
+evalin('caller', strcat(scriptStem, ';'));
+} 

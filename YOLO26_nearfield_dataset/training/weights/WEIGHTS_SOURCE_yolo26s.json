@@ -1,0 +1,12 @@
+{
+  "model": "YOLO26s",
+  "filename": "yolo26s.pt",
+  "official_repository": "https://huggingface.co/Ultralytics/YOLO26",
+  "download_endpoint": "https://hf-mirror.com/Ultralytics/YOLO26/resolve/main/yolo26s.pt",
+  "metadata_endpoint": "https://hf-mirror.com/api/models/Ultralytics/YOLO26/tree/main?recursive=false&expand=false",
+  "expected_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "metadata_route": "Official repository metadata fetched through hf-mirror",
+  "actual_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "bytes": 20422725,
+  "zip_crc_check": "passed"
+}

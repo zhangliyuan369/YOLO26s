@@ -1,0 +1,25 @@
+[1/8] ring_only scene, seed 20263001
+  wrote 24 boxes in 39.3 s
+[2/8] mixed scene, seed 20263002
+  wrote 19 boxes in 16.9 s
+[3/8] weak scene, seed 20263003
+  wrote 26 boxes in 26.2 s
+[4/8] crowded scene, seed 20263004
+  wrote 55 boxes in 75.5 s
+[5/8] weak scene, seed 20263005
+  wrote 36 boxes in 48.6 s
+[6/8] dark_only scene, seed 20263006
+  wrote 8 boxes in 6.9 s
+[7/8] crowded scene, seed 20263007
+  candidate rejected; resampling layout, attempt 2
+  candidate rejected; resampling layout, attempt 3
+  wrote 61 boxes in 271.2 s
+[8/8] background_only scene, seed 20263008
+  wrote 0 boxes in 6.4 s
+YOLO dataset written to E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\generated_datasets\run_20261208_193244_seed_20263000
+Dataset audit passed: 8 images, 162 rings, 67 dark spots.
+Exported 72 tiles; 8 independent parent scenes; 49 partial label instances.
+Tile experiment: E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\tile_experiments\tiles_768_tp1600800b_7787_455e_9ba3_51b5a6bfe7b2
+SEPARABILITY_VALIDATION_COMPLETE
+E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\generated_datasets\run_20261208_193244_seed_20263000
+E:\Program Files\feiq\RecvFace\近场图像\YOLO26_nearfield_dataset\tile_experiments\tiles_768_tp1600800b_7787_455e_9ba3_51b5a6bfe7b2

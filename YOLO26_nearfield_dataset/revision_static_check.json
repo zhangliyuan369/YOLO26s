@@ -1,0 +1,74 @@
+[
+  {
+    "file": "annotate_principal_fringes.m",
+    "issues": []
+  },
+  {
+    "file": "fresnel_propagate.m",
+    "issues": []
+  },
+  {
+    "file": "measure_ring_support.m",
+    "issues": []
+  },
+  {
+    "file": "nearfield_config.m",
+    "issues": []
+  },
+  {
+    "file": "nearfield_dark_mask.m",
+    "issues": []
+  },
+  {
+    "file": "nearfield_scene_background.m",
+    "issues": []
+  },
+  {
+    "file": "nearfield_scene_config.m",
+    "issues": []
+  },
+  {
+    "file": "principal_annotation_config.m",
+    "issues": []
+  },
+  {
+    "file": "principal_ring_support.m",
+    "issues": []
+  },
+  {
+    "file": "render_nearfield_scene.m",
+    "issues": []
+  },
+  {
+    "file": "render_small_defect_scene.m",
+    "issues": []
+  },
+  {
+    "file": "revised_small_defect_config.m",
+    "issues": []
+  },
+  {
+    "file": "simulate_axisymmetric_defect.m",
+    "issues": []
+  },
+  {
+    "file": "simulate_nearfield.m",
+    "issues": []
+  },
+  {
+    "file": "small_defect_patch.m",
+    "issues": []
+  },
+  {
+    "file": "small_defect_profile.m",
+    "issues": []
+  },
+  {
+    "file": "small_defect_scene_config.m",
+    "issues": []
+  },
+  {
+    "file": "validate_nearfield_render.m",
+    "issues": []
+  }
+]

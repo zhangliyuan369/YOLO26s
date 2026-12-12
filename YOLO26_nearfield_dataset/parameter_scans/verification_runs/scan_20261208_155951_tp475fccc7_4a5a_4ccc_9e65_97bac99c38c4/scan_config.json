@@ -1,0 +1,25 @@
+{
+  "radii_um": [
+    40,
+    60
+  ],
+  "distances_mm": 100,
+  "seed": 2.0261208E+7,
+  "detectorPixels": 256,
+  "fullFramePixels": 2048,
+  "pixelPitch_m": 1.6E-5,
+  "wavelength_m": 3.51E-7,
+  "amplitudeTransmission": 0.45,
+  "phase_rad": 0.35,
+  "edgeFraction": 0.1,
+  "electronsAtUnitIntensity": 24000,
+  "readNoiseElectrons": 8,
+  "displayWhite": 1.8,
+  "contrastThreshold": 0.03,
+  "relativeSignalTolerance": 0.01,
+  "absoluteIntensityTolerance": 0.003,
+  "opticalCalibrationAvailable": false,
+  "model": "Axisymmetric scalar paraxial Fresnel integral of T-1 plus a plane wave",
+  "purpose": "Exploratory isolated-defect scan, not a training dataset",
+  "reference": "See NUMERICAL_METHOD.md in the project root"
+}
