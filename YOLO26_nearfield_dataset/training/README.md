@@ -4,7 +4,7 @@
 
 已完成 50 轮 YOLO26s 基线与第一轮 [密集重叠环定位实验](dense_v1/README.md)。2,196 张仿真图按种子分组，冻结检测器。独立评估的 1,296 张多源图上，原始框中心严格 1 px 成功率为 21.37%，多模板融合为 54.63%。20 px 间距下弱源筛选仍有明显不足。
 
-直接查看 [分组结果](dense_v1/results/summary.csv) 或运行 `python dense_audit.py` 复核。下文 12 月 9 日的 smoke 记录仅为历史进度。
+直接查看 [分组结果](dense_v1/results/summary.csv) 或运行 `python dense_audit.py` 复核。12 月 9 日的 smoke 检查只用于验证流程，旧输出可以从提交 be1d787 恢复。
 
 ## Linux 运行命令
 
@@ -86,7 +86,7 @@ python .\YOLO26_nearfield_dataset\training\train_yolo26s.py --check-only
 
 默认随机种子 20261209，batch=4，AdamW，初始学习率 0.001；关闭 Mosaic、缩放、平移与 HSV 颜色增强，保留水平和垂直翻转。本机库另有默认低概率 Albumentations 模糊和 CLAHE 训练增强，实际启用项目保留在训练日志；导出的源图不变。每次创建独立运行目录，记录软件版本、数据清单哈希、预训练文件哈希与脚本副本。
 
-本入口已按本机 Ultralytics 8.4.12、PyTorch 2.11.0+cu126 和 RTX 4060 Laptop 8 GB 环境准备；升级库后需要重新验证自定义验证加载器。
+50 轮基线使用 Ultralytics 8.4.12、PyTorch 2.8.0+cu128 和 RTX 4090 D。升级依赖后需复查验证图尺寸。
 
 ## 输出
 
@@ -97,24 +97,3 @@ python .\YOLO26_nearfield_dataset\training\train_yolo26s.py --check-only
 - `runs/<运行名称>/run_summary.json`：完整运行成功后生成的记录；仅有运行目录不代表训练成功。
 
 首轮使用的是探索性仿真候选数据。尚未完成全量人工签核和新的最终封存测试集；这些工作后续继续，不再作为首轮试训的阻碍。3 张新近邻校准图和 6 张已知疑难母图仍留在该训练入口之外。
-
-
-## 本机实际执行结果（2026-12-09）
-
-已完成 `--smoke` 的 1 个完整 epoch，使用全部 603 张训练切块，并完成 9 张原分辨率母图验证与最终权重验证。输出为 `runs/smoke_yolo26n_20261209_164441/`；`run_summary.json` 状态为 completed。
-
-本轮用于验证训练流程；不是最终性能结果。50 轮完整基线尚未开始。
-
-## 下一步的基线实验
-
-先用 YOLO26s 完成一轮流程检查，再用上述命令运行最多 50 epoch 的基线，batch=4；连续 15 epoch 验证指标无改善时提前停止。训练和验证配置延续已跑通的入口：768 训练、2048 完整母图验证、验证 batch=1。本轮只使用现有两类标签，不扩充类别。
-
-完整基线结束后，读取 `results.csv` 和 `weights/best.pt`，在这 9 张开发验证母图上分析两类各自的 precision、recall、AP，以及小环、弱环、重叠环、暗斑和无目标图的错误。先记录当前基线，再依据漏检与误检补充仿真数据。1 epoch 仅用于流程检查，不能作为最终精度或模型优劣结论。
-
-## YOLO26s 实际执行结果（2026-12-09）
-
-已完成 `train_yolo26s.py --smoke --batch 4` 的 1 个完整 epoch：全部 603 张训练切块、9 张 2048×2048 完整母图验证，以及保存后 best.pt 的再次验证。实际模型 scale 已核对为 `s`；验证张量实测为 `[1,3,2048,2048]`。本机 batch=4 运行成功。
-
-输出目录：`training/runs/smoke_yolo26s_20261209_170954/`（相对数据集根目录）。已保存 `weights/best.pt`、`weights/last.pt`、`results.csv`、`native_validation_check.json`、两份训练脚本快照和状态为 `completed` 的 `run_summary.json`。控制台日志为 `training/logs/smoke_yolo26s_20261209_console.log`。
-
-1 epoch 仅用于确认训练流程，不作为最终性能结论。50 epoch 基线尚未运行；下一步直接运行 `python .\YOLO26_nearfield_dataset\training\train_yolo26s.py --epochs 50 --batch 4`，最多训练 50 epoch，早停 patience=15。

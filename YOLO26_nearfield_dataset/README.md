@@ -6,13 +6,13 @@
 
 依据研究者确认，每个可辨认的衍射源单独标框；环纹重叠、框相交或大小环套叠都不合并，也不因中心距阈值排除。54 张边界对照图已登记为双实例。新数据请使用 `Profile="small_defect_overlap"`，具体规则见 [RING_INSTANCE_ANNOTATION_POLICY_V4.md](RING_INSTANCE_ANNOTATION_POLICY_V4.md)。历史批次仍保留原有配置和报告，不能把历史统计改写成 v4 结果。
 
-## 可以开始首轮训练（2026-12-09）
+## 基线与定位实验
 
-首轮数据已准备好，并已分别实际完成 YOLO26n 和 YOLO26s 的 1 轮训练与 2048×2048 完整母图验证。603 张训练切块、9 张验证母图均可用，权重和日志已保存。详见 [可训练状态](DATASET_READY_FOR_TRAINING.md) 和 [训练入口说明](training/README.md)。下一步用 `training/train_yolo26s.py --epochs 50 --batch 4` 开展最多 50 轮探索性基线，数据完善随后按错误分析推进。
+YOLO26s 已完成 50 轮训练，训练输入为 603 个 768 px 原尺度切块，验证输入为 9 张 2048 px 整图。参见 [训练入口与最新进度](training/README.md) 和 [数据使用范围](DATASET_READY_FOR_TRAINING.md)。
 
-## 当前数据准备状态（2026-12-09）
+## v4 数据划分
 
-已准备 94 张母图的探索性试训候选集（75 train、9 val、10 development-test），包含 1,435 个环和 562 个暗斑；导出 774 张 768×768 切块，其中 603 张用于训练。候选集尚未全量人工签核；已分别完成 YOLO26n 和 YOLO26s 的 1 轮完整训练流程检查，50 轮基线尚未运行。状态、配置及下一步见 [v4 数据状态](annotation_experiments/ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e/DATASET_STATUS_AND_NEXT_STEPS.md)。验证需明确采用原分辨率整图或固定滑窗回映射；现有 YAML 只指定图像清单。
+94 张母图分为 75 train、9 val、10 development-test，含 1,435 个环和 562 个暗斑。其余数据审核任务见 [v4 数据状态](annotation_experiments/ring_instance_v4_tpa2d7288a_7b99_480e_93bb_5f8ba02ab87e/DATASET_STATUS_AND_NEXT_STEPS.md)。验证需明确采用原分辨率整图或固定滑窗回映射；现有 YAML 只指定图像清单。
 
 另完成 [3 张强弱近邻环校准及辅助复核](separability_experiments/nested_ring_calibration_v1_20261209_163100/VISUAL_REVIEW.md)：矩形框包含 2/3、径向支撑圆包含 0/3，最终图像双源归属仍有歧义，均不纳入训练候选。入口为 [generate_nested_ring_calibration.m](matlab/generate_nested_ring_calibration.m)。
 

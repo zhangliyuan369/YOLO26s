@@ -2,3 +2,5 @@ __pycache__/
 plans/
 runs/
 evaluations/
+logs/
+weights/mirror_verified.pt
