@@ -1,0 +1,12 @@
+{
+  "weights_sha256": "2d84638734f925ed66e7fe21eddb5291d9162d5c605746d3f84880d994d70826",
+  "data_sha256": "a3122d816ad60e21e3eeae789eb444fc95562dfbab04dae2400a65c131bb651a",
+  "ultralytics": "8.4.12",
+  "torch": "2.11.0+cpu",
+  "device": "cpu",
+  "conf": 0.25,
+  "outputs": {
+    "cal": "420ee9e51e0c6f6f6fe594aec2409f9a5a8d0f0f6dce61ada85b927502b49bcd",
+    "eval": "0549af937206c5078217f6b076d08fcbadd4a60742223ed9b5f230eeb4535792"
+  }
+}

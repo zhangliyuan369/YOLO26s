@@ -1,0 +1,8 @@
+{
+  "version": "dense-v1",
+  "samples_per_axis": 4,
+  "splits": {
+    "cal": "40ef292d91c11e3af0aefb3f634c35a20dc3fd0bfeea90d4014286ce53dcebaa",
+    "eval": "70fbc85ff06a1fdae6158d30a33cb9dcd26ccefc8635bb68f03b81ffbf81d74e"
+  }
+}
