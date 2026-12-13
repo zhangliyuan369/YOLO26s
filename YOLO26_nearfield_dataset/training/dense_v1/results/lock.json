@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "manifest": "a3122d816ad60e21e3eeae789eb444fc95562dfbab04dae2400a65c131bb651a",
+    "run": "253c1672505262bbad07cfceff9d9dacf0de5165a33d3229974b881d036830fe",
+    "algorithm": "9fb1c546e4b3595d8282c312ec899c716615736b82a2fd63132fc0a8483e0909",
+    "scorer": "4366bb384b3540c03d421293283e626239e84cdfe9e66f54b0a499130c85a101",
+    "budget": 0.05,
+    "grid": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8,
+      0.85,
+      0.9,
+      0.95,
+      1.01
+    ]
+  },
+  "thresholds": {
+    "radial": 0.65,
+    "radial_linear": 0.6,
+    "fusion": 0.35
+  },
+  "calibration": "82e0d11a9a083eec7239c0cd346bc4253f781d93006a0edd47531b5c144ca4d2",
+  "numpy": "2.3.5",
+  "opencv": "4.11.0"
+}

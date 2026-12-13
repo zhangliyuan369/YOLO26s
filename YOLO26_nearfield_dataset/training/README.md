@@ -1,5 +1,11 @@
 # YOLO26s 首轮训练入口（同时保留 YOLO26n）
 
+## 2026-12-13 实验进度
+
+已完成 50 轮 YOLO26s 基线与第一轮 [密集重叠环定位实验](dense_v1/README.md)。2,196 张仿真图按种子分组，冻结检测器。独立评估的 1,296 张多源图上，原始框中心严格 1 px 成功率为 21.37%，多模板融合为 54.63%。20 px 间距下弱源筛选仍有明显不足。
+
+直接查看 [分组结果](dense_v1/results/summary.csv) 或运行 `python dense_audit.py` 复核。下文 12 月 9 日的 smoke 记录仅为历史进度。
+
 ## Linux 运行命令
 
 在本目录中运行，使用已安装 CUDA 版 PyTorch 和配套 torchvision 的环境。
