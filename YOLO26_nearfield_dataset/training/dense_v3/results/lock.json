@@ -1,0 +1,19 @@
+{
+  "inputs": {
+    "dataset.json": "ea7806c22eff6b29dd5e99c5aee4851f31bb81a02f5241e49f2196238ab27e8d",
+    "run.json": "beb066e03e6cfdee73adf284d1f37ea0fd960b050090952b97fbbb97b8488ad4",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "joint_run.py": "d9c6b9b1eb24558eb40c872091d1fe87ae3f3d6e6acffddd3786ebf3293cc9ed",
+    "weak_predict.py": "a55313ecb67c5a2c04adb1dab4ded9e949c71e50ce4442eb9e460928aba135b5",
+    "weak_features.py": "95c3ed5ffa2e265075043bda3e6e613db76f9ddfa5d5beb4fef841f3c2e12449",
+    "weak_head.py": "4f12b40fab7dbd092c4a86cf7d2be9b64b8337d7722101771c1d8494e92cf8fc",
+    "head4.npz": "89aea817c56d2a399b4d786ec7145c4d9b352cfc258acea3f58dcfd77f487816",
+    "lock.json": "0ff5b131fb3b3febe515dd93136e1f46b7ce2a229673b5823f4a90d1d3c5fe8e",
+    "dense_score.py": "4366bb384b3540c03d421293283e626239e84cdfe9e66f54b0a499130c85a101"
+  },
+  "sweep": "7102db7f5cbf374a165d83eb714bbda0cd09deb2eeb33e385eb3d5c7359e47d3",
+  "thresholds": {
+    "residual": 0.016,
+    "corrected": 0.018
+  }
+}
