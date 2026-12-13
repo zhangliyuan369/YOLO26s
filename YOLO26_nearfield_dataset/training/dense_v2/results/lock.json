@@ -1,0 +1,28 @@
+{
+  "thresholds": {
+    "box": 0.25,
+    "v1_fixed": 0.35,
+    "relative": 0.31,
+    "local_mad": 1000000000000.0,
+    "linear": 0.31,
+    "gray": 0.54,
+    "gray_wide": 0.5,
+    "optical_score": 0.5,
+    "optical_xy": 0.12,
+    "score_at_xy": 0.12
+  },
+  "inputs": {
+    "dataset.json": "a65f64bcc7dd0ce39464dd8ecfb4b79d1c8359c0e298d5ad1aa8685d52a452f7",
+    "run.json": "39f65cc2420951c649baffbb6dc6712927e3ea0b375492178b128dc5b6c06595",
+    "fit.json": "0c476bd9094c31a211a69c620bc2036eeb45e181e56cf083ec7e33d5f3153d73",
+    "head1.npz": "ac6874df06ae076c9cdb7c80ca82d611eac9c012d1cfb958b9ad7061627020cb",
+    "head1_158.npz": "fa1e6b523988430f6efdee4e67faea1b689427f5934853fc5205747053f293cc",
+    "head4.npz": "89aea817c56d2a399b4d786ec7145c4d9b352cfc258acea3f58dcfd77f487816",
+    "weak_features.py": "95c3ed5ffa2e265075043bda3e6e613db76f9ddfa5d5beb4fef841f3c2e12449",
+    "weak_evaluate.py": "607f08733d4d462a15f6fbcf87f8bd1b9bafef985a9033b97fce7235a64293b4",
+    "weak_head.py": "4f12b40fab7dbd092c4a86cf7d2be9b64b8337d7722101771c1d8494e92cf8fc",
+    "dense_score.py": "4366bb384b3540c03d421293283e626239e84cdfe9e66f54b0a499130c85a101"
+  },
+  "budget": 0.05,
+  "sweep": "5050f53283c5a1a029d84933f10428e66de2697e03fcc56ab52b116857370c8c"
+}

@@ -16,14 +16,14 @@ from evaluate_baseline import CLASSES, CONF
 from train_yolo26_baseline import sha256, write_json
 
 
-def read_split(root, split):
+def read_split(root, split, *, seeds_by_split=SEEDS, version="dense-v1"):
     meta = json.loads((root/"dataset.json").read_text())
     path = root/f"{split}.csv"
-    if meta['version'] != 'dense-v1' or sha256(path) != meta['splits'][split]:
+    if meta['version'] != version or sha256(path) != meta['splits'][split]:
         raise ValueError("Dataset manifest mismatch")
     with path.open() as f:
         rows = list(csv.DictReader(f))
-    expected = [(seed, z, g, s) for seed in SEEDS[split] for z, g, s in design(seed)]
+    expected = [(seed, z, g, s) for seed in seeds_by_split[split] for z, g, s in design(seed)]
     for r, (seed, z, g, state) in zip(rows, expected, strict=True):
         if (r["scene"] != scene_id(seed, z, g, state) or r["split"] != split
                 or int(r["seed"]) != seed or int(r["gap_px"]) != g or int(r["z_mm"]) != z
@@ -42,14 +42,14 @@ def image(root, row):
         return np.asarray(im)
 
 
-def detect(root, weights, out, device):
+def detect(root, weights, out, device, *, seeds_by_split=SEEDS, version="dense-v1"):
     out.mkdir(parents=True, exist_ok=False)
     digest = sha256(weights)
     model = YOLO(str(weights))
     if model.names != dict(enumerate(CLASSES)):
         raise ValueError("Expected v4 detector")
-    for split in SEEDS:
-        rows = read_split(root, split)
+    for split in seeds_by_split:
+        rows = read_split(root, split, seeds_by_split=seeds_by_split, version=version)
         predictions = {}
         for i in range(0, len(rows), 16):
             batch = rows[i:i+16]
@@ -65,7 +65,7 @@ def detect(root, weights, out, device):
         write_json(out/f"{split}.json", predictions)
     write_json(out/"run.json", dict(weights_sha256=digest, data_sha256=sha256(root/"dataset.json"),
                ultralytics=ultralytics.__version__, torch=torch.__version__, device=device, conf=CONF,
-               outputs={k: sha256(out/f"{k}.json") for k in SEEDS}))
+               outputs={k: sha256(out/f"{k}.json") for k in seeds_by_split}))
 
 
 if __name__ == "__main__":

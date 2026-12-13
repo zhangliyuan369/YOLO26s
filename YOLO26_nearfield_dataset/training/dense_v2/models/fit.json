@@ -1,0 +1,13 @@
+{
+  "seed": 20261213,
+  "epochs": 32,
+  "samples": 8570,
+  "positive": 4706,
+  "torch": "2.11.0+cpu",
+  "numpy": "2.3.5",
+  "models": {
+    "head1.npz": "ac6874df06ae076c9cdb7c80ca82d611eac9c012d1cfb958b9ad7061627020cb",
+    "head4.npz": "89aea817c56d2a399b4d786ec7145c4d9b352cfc258acea3f58dcfd77f487816",
+    "head1_158.npz": "fa1e6b523988430f6efdee4e67faea1b689427f5934853fc5205747053f293cc"
+  }
+}

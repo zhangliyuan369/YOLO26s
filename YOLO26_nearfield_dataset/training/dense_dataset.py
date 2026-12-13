@@ -43,8 +43,8 @@ def scene_id(seed, z, gap, state):
     return f"{seed}_{z}_{gap}_{state}"
 
 
-def generate(directory, split, seed):
-    origin, offsets, radii, bg, noise, scale = layout(seed)
+def generate(directory, split, seed, *, geometry=layout):
+    origin, offsets, radii, bg, noise, scale = geometry(seed)
     axis = (np.arange(SIZE*SAMPLES)+.5)/SAMPLES
     cache, records = {}, []
     previous = None
@@ -81,20 +81,20 @@ def generate(directory, split, seed):
     return records
 
 
-def build(out, workers):
+def build(out, workers, *, seeds_by_split=SEEDS, geometry=layout, version="dense-v1"):
     out.mkdir(parents=True, exist_ok=False)
     cv2.setNumThreads(1)
-    for split, seeds in SEEDS.items():
+    for split, seeds in seeds_by_split.items():
         folder = out/split
         folder.mkdir()
         rows = []
         with ThreadPoolExecutor(workers) as pool:
-            for records in pool.map(lambda seed: generate(folder, split, seed), seeds):
+            for records in pool.map(lambda seed: generate(folder, split, seed, geometry=geometry), seeds):
                 rows.extend(records)
                 print(split, len(rows), flush=True)
         save_csv(out/f"{split}.csv", rows)
-    write_json(out/"dataset.json", dict(version="dense-v1", samples_per_axis=SAMPLES,
-               splits={k: sha256(out/f"{k}.csv") for k in SEEDS}))
+    write_json(out/"dataset.json", dict(version=version, samples_per_axis=SAMPLES,
+               splits={k: sha256(out/f"{k}.csv") for k in seeds_by_split}))
 
 
 if __name__ == "__main__":
