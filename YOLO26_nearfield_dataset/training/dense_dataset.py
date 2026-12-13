@@ -40,7 +40,9 @@ def design(seed):
 
 
 def scene_id(seed, z, gap, state):
-    return f"{seed}_{z}_{gap}_{state}"
+    # Keep strength pairs (e.g. aAa and aaa) distinct on case-insensitive volumes.
+    tag = "weak_" + state if state!="empty" and state.islower() else state
+    return f"{seed}_{z}_{gap}_{tag}"
 
 
 def generate(directory, split, seed, *, geometry=layout, cases=design):

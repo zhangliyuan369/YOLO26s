@@ -2,9 +2,11 @@
 
 ## 2026-12-13 实验进度
 
-最新结果见 [Dense-v3 多源联合拟合与残差补峰](dense_v3/README.md)。运行 `python joint_audit.py` 复核 10,080 条逐图记录及两组 FFT 对照。`joint_predict.py` 支持读取已归档的检测框或原始训练所得的 best.pt。
+最新结果见 [Dense-v4 混合透射、亚像素定位与无框召回](dense_v4/README.md)。执行 `python mixed_audit.py` 复核逐图记录。单图入口 `mixed_predict.py` 支持检测框、原始 best.pt 或独立光学搜索。
 
-上一轮见 [Dense-v2 弱源筛选和坐标修正](dense_v2/README.md)。运行 `python weak_audit.py` 可直接复核 14,640 条逐图记录。第一轮密集场景数据已用于训练定位头，第二轮独立使用新种子和非等边三源布局。
+第三轮见 [Dense-v3 多源联合拟合与残差补峰](dense_v3/README.md)。运行 `python joint_audit.py` 复核 10,080 条逐图记录及两组 FFT 对照。`joint_predict.py` 支持读取已归档的检测框或原始训练所得的 best.pt。
+
+第二轮见 [Dense-v2 弱源筛选和坐标修正](dense_v2/README.md)。运行 `python weak_audit.py` 可直接复核 14,640 条逐图记录。第一轮密集场景数据已用于训练定位头，第二轮独立使用新种子和非等边三源布局。
 
 已完成 50 轮 YOLO26s 基线与第一轮 [密集重叠环定位实验](dense_v1/README.md)。2,196 张仿真图按种子分组，冻结检测器。独立评估的 1,296 张多源图上，原始框中心严格 1 px 成功率为 21.37%，多模板融合为 54.63%。20 px 间距下弱源筛选仍有明显不足。
 

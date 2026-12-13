@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "mixed_run.py": "d9f54830a3a3517928b50f5d249520be6e3843e46f8f7ddbe18fdb1c8c2b1761",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "mixed_data.py": "44e2c6cdf78358876daaeec0fc8b8831f03aab9c647ac13d5ba7d0cae90b8751",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "weak_head.py": "4f12b40fab7dbd092c4a86cf7d2be9b64b8337d7722101771c1d8494e92cf8fc",
+    "weak_predict.py": "a55313ecb67c5a2c04adb1dab4ded9e949c71e50ce4442eb9e460928aba135b5",
+    "weak_features.py": "95c3ed5ffa2e265075043bda3e6e613db76f9ddfa5d5beb4fef841f3c2e12449",
+    "dense_score.py": "4366bb384b3540c03d421293283e626239e84cdfe9e66f54b0a499130c85a101",
+    "dense_localize.py": "9fb1c546e4b3595d8282c312ec899c716615736b82a2fd63132fc0a8483e0909",
+    "dense_detect.py": "68a8c40cbec2fa8bb7f86427a752d92ad7c0a49521f320371fe208118f8a76fd",
+    "dense_dataset.py": "c20836275114ed9cda83f1e51918861a8fff0b3c6b785ac5face18cbfedc3bf3",
+    "ring_center_study.py": "4c7205494e393554961de8eb30b8916923eb8452cc61a1f1e9f05a4451ff76bc",
+    "dense_v2/models/head4.npz": "89aea817c56d2a399b4d786ec7145c4d9b352cfc258acea3f58dcfd77f487816",
+    "dense_v2/results/lock.json": "0ff5b131fb3b3febe515dd93136e1f46b7ce2a229673b5823f4a90d1d3c5fe8e",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d",
+    "dataset.json": "dd525faaea83bb873784760b290589b19fc7da0dbb6448345a803785a72dac5b",
+    "run.json": "be9cd69cc4ab20170eb22991d324efc9d594941cda9a8a9a946fb9a1e1747736"
+  },
+  "thresholds": {
+    "magnitude": 0.07,
+    "rescue": 0.004
+  },
+  "sweep": "1a5a6f8230e95adf33215d59d34a237ae3c3c1bcf87ea97b770f3561302eda83"
+}
