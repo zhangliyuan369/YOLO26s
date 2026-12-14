@@ -1,0 +1,18 @@
+{
+  "code": {
+    "nearfield_data.py": "d152a60139a6096e361bdbe9ab3818b914b1495f245c84b02c75d482f233edea",
+    "nearfield_fit.py": "7e258c4b10f6bb20a43c1f18505fb348e67bd3588aa111f113b4c09fbe374bc3",
+    "nearfield_run.py": "4bfb77c6366542c6d01b927bd143390e0869fbd73dc3ac726b48c9d3d2693b06",
+    "joint_stress.py": "68c9b0c2c7ec89c2353dd6127823437f150effc39b3f0e158960cc6fa719331d",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "wide_fit.py": "bc34efb9f1eb4ca19deab2264c5efb17850c0611f8d93f093b777ab6a40a1982"
+  },
+  "data": {
+    "dev": "189e5dd5c1f598f6bc48477478f24f98c1a8c859cee4c96e41bb851a9c408f5b",
+    "eval": "0e304d65fc3f7c2356ca66433a9ba7d33af9d5e6fb2ae7f29b64744ba88437e6"
+  },
+  "numpy": "2.3.5",
+  "opencv": "4.11.0"
+}

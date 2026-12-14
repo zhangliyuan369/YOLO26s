@@ -2,6 +2,8 @@
 
 ## 2026-12-14 实验进度
 
+[Dense-v6 近场背景配准与历史帧偏差](dense_v6/README.md) 评估固定纹理、边缘截断、错位参考和参考帧旧环对近邻环心的影响。运行 `python nearfield_audit.py` 核对归档。运行 `python nearfield_predict.py --help` 查看 256 px 单图入口。[课题背景与实测方案](../../RESEARCH_SCOPE.md) 说明近场环系候选与元件缺陷证据的关系。
+
 [Dense-v5 大视场多簇与椭圆拟合](dense_v5/README.md) 提供原生 768 × 768 单图推理、四条流程的定位精度和 CPU 时延对照。运行 `python wide_audit.py` 核对逐图结果，运行 `python wide_view.py runs/wide/data runs/wide/review.html` 可用配套图像生成离线复核页面。
 
 ## 2026-12-13 实验进度
