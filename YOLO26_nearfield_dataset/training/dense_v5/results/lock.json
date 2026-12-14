@@ -1,0 +1,24 @@
+{
+  "files": {
+    "wide_run.py": "a20bce23fcff110de8231fd347dd5c60789a6c0d533ac9d747f9066140a3ea53",
+    "wide_data.py": "38a99a4b019a19c6c158c03a859a8ff800f99568de0cf54762c1f7cc1752e4b7",
+    "wide_fit.py": "bc34efb9f1eb4ca19deab2264c5efb17850c0611f8d93f093b777ab6a40a1982",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "mixed_data.py": "44e2c6cdf78358876daaeec0fc8b8831f03aab9c647ac13d5ba7d0cae90b8751",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d",
+    "dense_v4/results/lock.json": "ad4141cf6d0c60207b5a0e6a5fd7543d1e02ef6bd9b6498f6be91d7d63969659"
+  },
+  "data": {
+    "cal": "813c7d799d2d9f1161572f82df34085028f1130e1a66acdcb0d3984de893c736",
+    "eval": "290a456af60336ccb9ed4c327a8a832d85d3c6cb725c5e9178e7f4660400851b"
+  },
+  "weights": "2d84638734f925ed66e7fe21eddb5291d9162d5c605746d3f84880d994d70826",
+  "threshold": 0.004,
+  "torch": "2.11.0+cpu",
+  "ultralytics": "8.4.12",
+  "opencv": "4.11.0",
+  "numpy": "2.3.5",
+  "threads": 1,
+  "device": "cpu"
+}

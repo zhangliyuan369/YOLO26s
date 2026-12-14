@@ -1,8 +1,12 @@
 # YOLO26s 首轮训练入口（同时保留 YOLO26n）
 
+## 2026-12-14 实验进度
+
+[Dense-v5 大视场多簇与椭圆拟合](dense_v5/README.md) 提供原生 768 × 768 单图推理、四条流程的定位精度和 CPU 时延对照。运行 `python wide_audit.py` 核对逐图结果，运行 `python wide_view.py runs/wide/data runs/wide/review.html` 可用配套图像生成离线复核页面。
+
 ## 2026-12-13 实验进度
 
-最新结果见 [Dense-v4 混合透射、亚像素定位与无框召回](dense_v4/README.md)。执行 `python mixed_audit.py` 复核逐图记录。单图入口 `mixed_predict.py` 支持检测框、原始 best.pt 或独立光学搜索。
+第四轮见 [Dense-v4 混合透射、亚像素定位与无框召回](dense_v4/README.md)。执行 `python mixed_audit.py` 复核逐图记录。单图入口 `mixed_predict.py` 支持检测框、原始 best.pt 或独立光学搜索。
 
 第三轮见 [Dense-v3 多源联合拟合与残差补峰](dense_v3/README.md)。运行 `python joint_audit.py` 复核 10,080 条逐图记录及两组 FFT 对照。`joint_predict.py` 支持读取已归档的检测框或原始训练所得的 best.pt。
 
