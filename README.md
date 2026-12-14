@@ -1,14 +1,15 @@
 # 单帧相干衍射图像中的重叠环系辨识与亚像素定位
 
-当前以光学期刊论文为目标，研究无背景参考图时，怎样从同一曝光中的复合条纹判断可辨环心数量并估计坐标。先比较学习型条纹恢复、纯解析搜索与共享支撑域上的相干模型选择，再检验单个椭圆扰动与两个紧邻圆形扰动是否容易混淆。
+当前以光学期刊论文为目标，研究无背景参考图时，怎样从同一曝光中的复合条纹判断可辨环心数量并估计坐标。当前方法从原始图像中去掉单个环系的位置、形状和相位曲率等参数的局部变化，再核查剩余信号能否支持第二个环心。
 
-[论文问题与现有工作](PAPER.md) · [Dense-v8 间距与尺度检验](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [最新统计](YOLO26_nearfield_dataset/training/dense_v8/results/summary.csv)
+[论文问题与现有工作](PAPER.md) · [Dense-v9 第二环心的光学证据](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [最新统计](YOLO26_nearfield_dataset/training/dense_v9/results/summary.csv)
 
 当前没有可用的真实近场图像，结果限于数值模拟。大型装置的应用背景与实测标注方案保留在[学位论文资料](RESEARCH_SCOPE.md)，不作为当前期刊实验的前提。
 
 | 研究阶段 | 结果与复现 |
 |---|---|
-| Dense-v8 弱环数量判别与成像尺度 | [最新实验](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v8/protocol.md) |
+| Dense-v9 单环切空间投影与弱环辨识 | [方法与实验](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v9/protocol.md) |
+| Dense-v8 弱环数量判别与成像尺度 | [间距对照](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v8/protocol.md) |
 | Dense-v7 无参考单帧环系数量与位置估计 | [第七轮实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [配对差值](YOLO26_nearfield_dataset/training/dense_v7/results/paired.csv) |
 | Dense-v6 背景配准与历史帧偏差 | [第六轮实验](YOLO26_nearfield_dataset/training/dense_v6/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v6/results/eval_summary.csv) |
 | Dense-v5 大视场多簇与椭圆拟合 | [第五轮实验](YOLO26_nearfield_dataset/training/dense_v5/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v5/results/eval_summary.csv) |
@@ -18,6 +19,8 @@
 | Dense-v1 光学先验与多峰对照 | [第一轮密集场景实验](YOLO26_nearfield_dataset/training/dense_v1/README.md) |
 | YOLO26s 50 轮检测基线 | [训练与重启](YOLO26_nearfield_dataset/training/README.md) · [数据划分](YOLO26_nearfield_dataset/DATASET_READY_FOR_TRAINING.md) |
 | 仿真和标注 | [工程文档](YOLO26_nearfield_dataset/README.md) · [v4 标注规则](YOLO26_nearfield_dataset/RING_INSTANCE_ANNOTATION_POLICY_V4.md) |
+
+Dense-v9 用 1,792 张新仿真图检验单环误拆与弱环漏判。常规组相对仅重调增益阈值，双环完整定位从 412/512 提高到 427/512，单环误拆从 7/256 降至 0/256。组合扰动下双环改善尚不确定。
 
 Dense-v8 在 24 组新几何上复核了 Dense-v7 的间距效应。学习型恢复与傅里叶限幅均接相干拟合，在 6–8 px 时分别通过 85/96 和 37/96 张双环图，在 10–12 px 时均通过 79/96。另 16 组尺度、振幅比和相位对照提示，弱环数量判别值得单独建模。
 

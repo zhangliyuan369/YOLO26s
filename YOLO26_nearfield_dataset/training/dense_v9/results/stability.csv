@@ -1,0 +1,13 @@
+split,method,metric,p05,p50,p95
+standard,gain,single_over,2.7344,2.7344,5.4688
+standard,gain,pair_exact1,80.4688,80.4688,82.2266
+standard,projected,single_over,0.0,0.0,2.7344
+standard,projected,pair_exact1,83.3984,83.7891,84.1797
+stress,gain,single_over,2.0833,2.0833,3.6458
+stress,gain,pair_exact1,52.3438,52.3438,55.7292
+stress,projected,single_over,0.0,0.5208,4.1667
+stress,projected,pair_exact1,53.125,55.9896,60.1562
+direct,gain,single_over,8.3333,8.3333,10.4167
+direct,gain,pair_exact1,83.3333,83.3333,89.5833
+direct,projected,single_over,0.0,0.0,1.0417
+direct,projected,pair_exact1,94.7917,94.7917,95.8333

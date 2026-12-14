@@ -2,6 +2,8 @@
 
 ## 2026-12-14 实验进度
 
+[Dense-v9 第二环心的光学证据](dense_v9/README.md) 在相同候选上比较原图投影和重校准增益。运行 `python tangent_audit.py` 核查 1,792 张新仿真图的记录与预设统计，运行 `python tangent_control.py` 和 `python tangent_stability.py` 复核机制与标定敏感性。
+
 [Dense-v8 数量判别与尺度对照](dense_v8/README.md) 在 696 张新仿真图上复核间距效应，并分别控制振幅比和相位。运行 `python similarity_audit.py` 与 `python similarity_swap.py` 核对归档。复用 v7 权重，无须重新训练。
 
 [Dense-v7 单帧环系数量与位置估计](dense_v7/README.md) 使用合成图像训练条纹恢复与热图网络，并在无参考条件下比较圆形、椭圆形与联合模型。运行 `python fringe_audit.py` 复核逐图记录，GPU 计时入口为 `fringe_bench.py`。本轮[光学期刊研究问题](../../PAPER.md)与学位论文的应用背景分开。
