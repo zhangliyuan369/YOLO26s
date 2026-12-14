@@ -1,0 +1,64 @@
+{
+  "costs": {
+    "v6": [
+      0.0,
+      0.0
+    ],
+    "raw": [
+      0.7,
+      0.1
+    ],
+    "notch": [
+      0.5,
+      0.005
+    ],
+    "heat": [
+      0.4,
+      0.0
+    ],
+    "restore": [
+      0.0,
+      0.0
+    ],
+    "circle": [
+      0.06,
+      0.0
+    ],
+    "ellipse": [
+      0.15,
+      0.0
+    ],
+    "joint": [
+      0.06,
+      0.1
+    ]
+  },
+  "weights": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+  "calibration": "c0fdc37abddda6cdb2fdb556328b5b8f044afb3f3c307994836d00a3d4fa2beb",
+  "code": {
+    "fringe_run.py": "de5bf00702cdf1ee0d151378bcf981a345ad35438e29aa04fe9bc796fa7a1bfd",
+    "fringe_net.py": "36f5aad36695fe21e4c0bcee03ff6e82dbc6909018c1184f4bb41d91673ffd6a",
+    "fringe_fit.py": "71fb867990fa0e56579b8063663b515b35c0c948fc9fb499d7cde4a3fe3cf937",
+    "fringe_data.py": "0c4b7b53e2f3fc2c24a84be89c20542a8e5654d280825a4ad458807df979cf00",
+    "joint_audit.py": "dbc8de4be78a5935b6801f1d59eaa746ee6449bec0d3f329dbd53cb6e42c753c",
+    "nearfield_data.py": "d152a60139a6096e361bdbe9ab3818b914b1495f245c84b02c75d482f233edea",
+    "nearfield_fit.py": "7e258c4b10f6bb20a43c1f18505fb348e67bd3588aa111f113b4c09fbe374bc3",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "wide_fit.py": "bc34efb9f1eb4ca19deab2264c5efb17850c0611f8d93f093b777ab6a40a1982",
+    "joint_stress.py": "68c9b0c2c7ec89c2353dd6127823437f150effc39b3f0e158960cc6fa719331d",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d"
+  },
+  "data": {
+    "test": "7be6921d731aff123a28b9e340ce0d9bf97e7ca69d67d01c4206559d9a14a48e",
+    "stress": "819f8ef759a47e34ba51319905f5a15f91a8819ee682c6e074f482679585813b",
+    "balanced": "b4711886f9c209275a597fe89276826b8f4c3c31ae4dd1ac49967d4d8ae54f70"
+  },
+  "versions": [
+    "3.12.16",
+    "2.11.0+cpu",
+    "2.3.5",
+    "1.17.0",
+    "4.11.0"
+  ]
+}

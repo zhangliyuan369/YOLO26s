@@ -1,0 +1,28 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "torch": "2.11.0+cpu",
+  "cuda": null,
+  "weights": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+  "test": "7be6921d731aff123a28b9e340ce0d9bf97e7ca69d67d01c4206559d9a14a48e",
+  "reps": 1,
+  "warmup": 20,
+  "batch": 1,
+  "frames": 416,
+  "samples": 416,
+  "cpu_threads": 1,
+  "precision": "float32",
+  "exact1_by_count": [
+    32,
+    83,
+    208
+  ],
+  "resident_cnn": {
+    "median_ms": 28.915750499999998,
+    "p95_ms": 51.46783225
+  },
+  "image_to_centers": {
+    "median_ms": 82.907845,
+    "p95_ms": 142.52923399999997
+  }
+}

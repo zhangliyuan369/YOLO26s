@@ -1,12 +1,15 @@
-# 大型高功率激光装置近场图像的缺陷线索检测与定位
+# 单帧相干衍射图像中的重叠环系辨识与亚像素定位
 
-以中国神光Ⅲ和美国国家点火装置（NIF）的公开研究为背景，研究近场图像中哪些环纹值得复核、相邻环系能否分开，以及环心能定位到什么精度。详见[课题背景、论文引言与实测验证方案](RESEARCH_SCOPE.md)。
+当前以光学期刊论文为目标，研究无背景参考图时，怎样从同一曝光中的复合条纹判断可辨环心数量并估计坐标。先比较学习型条纹恢复、纯解析搜索与共享支撑域上的相干模型选择，再检验单个椭圆扰动与两个紧邻圆形扰动是否容易混淆。
 
-当前结果来自自建仿真，尚无两套装置的实测验证。YOLO26s 与光学搜索分别提出候选，相干多源拟合估计图像坐标。物理缺陷确认还需要独立检查证据。
+[论文问题与现有工作](PAPER.md) · [Dense-v7 配对实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [完整统计](YOLO26_nearfield_dataset/training/dense_v7/results/summary.csv)
+
+当前没有可用的真实近场图像，结果限于数值模拟。大型装置的应用背景与实测标注方案保留在[学位论文资料](RESEARCH_SCOPE.md)，不作为当前期刊实验的前提。
 
 | 研究阶段 | 结果与复现 |
 |---|---|
-| Dense-v6 背景配准与历史帧偏差 | [最新实验](YOLO26_nearfield_dataset/training/dense_v6/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v6/results/eval_summary.csv) |
+| Dense-v7 无参考单帧环系数量与位置估计 | [最新实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [配对差值](YOLO26_nearfield_dataset/training/dense_v7/results/paired.csv) |
+| Dense-v6 背景配准与历史帧偏差 | [第六轮实验](YOLO26_nearfield_dataset/training/dense_v6/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v6/results/eval_summary.csv) |
 | Dense-v5 大视场多簇与椭圆拟合 | [第五轮实验](YOLO26_nearfield_dataset/training/dense_v5/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v5/results/eval_summary.csv) |
 | Dense-v4 混合透射与无框召回 | [第四轮实验](YOLO26_nearfield_dataset/training/dense_v4/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v4/results/eval_summary.csv) |
 | Dense-v3 多源联合拟合与残差补峰 | [第三轮实验](YOLO26_nearfield_dataset/training/dense_v3/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v3/results/eval_summary.csv) |
@@ -31,6 +34,7 @@ python joint_audit.py
 python mixed_audit.py
 python wide_audit.py
 python nearfield_audit.py
+python fringe_audit.py
 ```
 
 历史数据批次用于追溯不同版本的仿真和标注。已过期的单轮试跑、生成缓存和重复权重从当前分支移除，旧记录可通过 Git 提交 be1d787 查阅。新训练的输出保存在本地 runs、plans 和 logs 目录中。
