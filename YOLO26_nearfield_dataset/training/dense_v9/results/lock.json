@@ -1,0 +1,35 @@
+{
+  "code": {
+    "tangent_run.py": "dc8f5a063edaac2993c38561cea672bcb5ee3662990804c60ed99b2ac9872a35",
+    "tangent_fit.py": "8af7598822052d53a6bf44f75f45d8e584f4cb00282b9a9be9c59d827dc5492b",
+    "tangent_data.py": "503cceca55b8776a6648facdc2d239594ed12ee1feb7ee3eead45dce0718725b",
+    "tangent_rule.py": "94a8ab67a7b31da2391a9f85b1372895bcfb693bf1187efda1525a61c3e5f6d4",
+    "similarity_run.py": "1b55949fc50374b0cbb72d5fd169043b608c422e4a4192dbef0935747850ad7e",
+    "dense_v7/fringe.npz": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+    "dense_v8/results/repeat.jsonl.gz": "768245d45055c0a80ae17075b5c9c92e4cb0e2e19d920cbd27eddb72f82d587b",
+    "dense_v9/protocol.md": "b08bee0f921efc10107a637bc3717b6020e2d3105e496fcd96d09f3a30719e10",
+    "fringe_run.py": "de5bf00702cdf1ee0d151378bcf981a345ad35438e29aa04fe9bc796fa7a1bfd",
+    "fringe_net.py": "36f5aad36695fe21e4c0bcee03ff6e82dbc6909018c1184f4bb41d91673ffd6a",
+    "fringe_fit.py": "71fb867990fa0e56579b8063663b515b35c0c948fc9fb499d7cde4a3fe3cf937",
+    "fringe_data.py": "0c4b7b53e2f3fc2c24a84be89c20542a8e5654d280825a4ad458807df979cf00",
+    "joint_audit.py": "dbc8de4be78a5935b6801f1d59eaa746ee6449bec0d3f329dbd53cb6e42c753c",
+    "nearfield_data.py": "d152a60139a6096e361bdbe9ab3818b914b1495f245c84b02c75d482f233edea",
+    "nearfield_fit.py": "7e258c4b10f6bb20a43c1f18505fb348e67bd3588aa111f113b4c09fbe374bc3",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "wide_fit.py": "bc34efb9f1eb4ca19deab2264c5efb17850c0611f8d93f093b777ab6a40a1982",
+    "joint_stress.py": "68c9b0c2c7ec89c2353dd6127823437f150effc39b3f0e158960cc6fa719331d",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d"
+  },
+  "development": "46df74e09b6d7d5681528e7dfbf2a7961f6ead7276288b3f0177e0914a57cc34",
+  "thresholds": {
+    "gain": 0.12422370086015544,
+    "fraction": 0.18777835270399093,
+    "bic": 603.8113992539202,
+    "raw": 0.6289897325733275,
+    "no_filter": 0.5569217805728949,
+    "no_shape": 0.38718610012671184,
+    "restored": 0.38940687346497577,
+    "projected": 0.32431903502130766
+  }
+}
