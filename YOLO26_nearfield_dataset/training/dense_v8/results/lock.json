@@ -1,0 +1,22 @@
+{
+  "code": {
+    "dense_v7/results/lock.json": "28df2a446e33ce57903240212e97836305683bdacd648311079eb13781925974",
+    "dense_v7/fringe.npz": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+    "dense_v8/protocol.md": "fb6cbf45c0a839db3edabe8447b3bfd3f92be68f3d7d78af4e6eb633740dc5dc",
+    "similarity_run.py": "1b55949fc50374b0cbb72d5fd169043b608c422e4a4192dbef0935747850ad7e",
+    "dense_v7/results/dev.jsonl.gz": "cfa9d9945c9b34d9f48cf91e8ccebd4df88bcbff31ae7356fae8ea66504abbce"
+  },
+  "costs": {
+    "joint": [
+      0.06,
+      0.1
+    ],
+    "notch": [
+      0.5,
+      0.005
+    ]
+  },
+  "numpy": "2.3.5",
+  "cv2": "4.11.0",
+  "torch": "2.11.0+cpu"
+}

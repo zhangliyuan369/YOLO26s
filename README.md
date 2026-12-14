@@ -2,13 +2,14 @@
 
 当前以光学期刊论文为目标，研究无背景参考图时，怎样从同一曝光中的复合条纹判断可辨环心数量并估计坐标。先比较学习型条纹恢复、纯解析搜索与共享支撑域上的相干模型选择，再检验单个椭圆扰动与两个紧邻圆形扰动是否容易混淆。
 
-[论文问题与现有工作](PAPER.md) · [Dense-v7 配对实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [完整统计](YOLO26_nearfield_dataset/training/dense_v7/results/summary.csv)
+[论文问题与现有工作](PAPER.md) · [Dense-v8 间距与尺度检验](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [最新统计](YOLO26_nearfield_dataset/training/dense_v8/results/summary.csv)
 
 当前没有可用的真实近场图像，结果限于数值模拟。大型装置的应用背景与实测标注方案保留在[学位论文资料](RESEARCH_SCOPE.md)，不作为当前期刊实验的前提。
 
 | 研究阶段 | 结果与复现 |
 |---|---|
-| Dense-v7 无参考单帧环系数量与位置估计 | [最新实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [配对差值](YOLO26_nearfield_dataset/training/dense_v7/results/paired.csv) |
+| Dense-v8 弱环数量判别与成像尺度 | [最新实验](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v8/protocol.md) |
+| Dense-v7 无参考单帧环系数量与位置估计 | [第七轮实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [配对差值](YOLO26_nearfield_dataset/training/dense_v7/results/paired.csv) |
 | Dense-v6 背景配准与历史帧偏差 | [第六轮实验](YOLO26_nearfield_dataset/training/dense_v6/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v6/results/eval_summary.csv) |
 | Dense-v5 大视场多簇与椭圆拟合 | [第五轮实验](YOLO26_nearfield_dataset/training/dense_v5/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v5/results/eval_summary.csv) |
 | Dense-v4 混合透射与无框召回 | [第四轮实验](YOLO26_nearfield_dataset/training/dense_v4/README.md) · [分组结果](YOLO26_nearfield_dataset/training/dense_v4/results/eval_summary.csv) |
@@ -17,6 +18,8 @@
 | Dense-v1 光学先验与多峰对照 | [第一轮密集场景实验](YOLO26_nearfield_dataset/training/dense_v1/README.md) |
 | YOLO26s 50 轮检测基线 | [训练与重启](YOLO26_nearfield_dataset/training/README.md) · [数据划分](YOLO26_nearfield_dataset/DATASET_READY_FOR_TRAINING.md) |
 | 仿真和标注 | [工程文档](YOLO26_nearfield_dataset/README.md) · [v4 标注规则](YOLO26_nearfield_dataset/RING_INSTANCE_ANNOTATION_POLICY_V4.md) |
+
+Dense-v8 在 24 组新几何上复核了 Dense-v7 的间距效应。学习型恢复与傅里叶限幅均接相干拟合，在 6–8 px 时分别通过 85/96 和 37/96 张双环图，在 10–12 px 时均通过 79/96。另 16 组尺度、振幅比和相位对照提示，弱环数量判别值得单独建模。
 
 2026-12-14 的 Dense-v6 在同一批 256 张固定纹理双环裁片上，使用错位的无环参考图时通过 178 张，估计平移后通过 249 张。另取 24 组仿真发现，历史参考帧中的旧环可能抵消当前帧的持续环纹。当前异常检测与跨帧变化检测应分别评价。
 
@@ -35,6 +38,8 @@ python mixed_audit.py
 python wide_audit.py
 python nearfield_audit.py
 python fringe_audit.py
+python similarity_audit.py
+python similarity_swap.py
 ```
 
 历史数据批次用于追溯不同版本的仿真和标注。已过期的单轮试跑、生成缓存和重复权重从当前分支移除，旧记录可通过 Git 提交 be1d787 查阅。新训练的输出保存在本地 runs、plans 和 logs 目录中。
