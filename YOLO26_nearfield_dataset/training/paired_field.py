@@ -10,7 +10,7 @@ from PIL import Image
 from scipy.fft import fft2, ifft2, fftfreq
 from scipy.ndimage import gaussian_filter
 
-SEEDS = range(910000, 910040)
+SEEDS = range(911000, 911040)
 GAPS = (6, 8, 10, 12)
 SHAPES = ('circle', 'ellipse')
 FIELDS = ('smooth', 'texture')
@@ -47,7 +47,7 @@ def design(seed):
     direction = np.array([np.cos(angle),np.sin(angle)])
     mid = rng.uniform(98,158,2)
     depth = rng.uniform(3,6)+6*abs(direction[axis])
-    mid[axis] = 128+sign*depth
+    mid[axis] = 128+depth if sign==1 else 256-depth
     origins = np.zeros((2,2),int)
     origins[:,axis] = [0,128] if sign==1 else [128,0]
     return (mid,direction,origins,rng.uniform(34,43,2),rng.uniform(0,np.pi,2),rng.uniform(85,132))
@@ -93,10 +93,43 @@ def frames(seed):
             yield from expose(shape,state,gap,xy,img)
 
 
+def validate(row):
+    xy = np.asarray(row['xy']).reshape(-1,2)
+    if not len(xy):
+        return
+    margin = np.minimum(xy,256-xy).min()
+    if row['window']=='inside':
+        assert margin>=80, row
+    else:
+        assert 2.99<=margin<=12.01, row
+        axis = row['seed']%2
+        depth = xy[:,axis] if row['seed']%4<2 else 256-xy[:,axis]
+        assert depth.max()<=18.01, row
+
+
+def overlap(inside,a,edge,b):
+    u,v = np.array(inside['origin']),np.array(edge['origin'])
+    assert np.linalg.norm(u-v)==128 and np.all((u-v)%2==0)
+    if inside['xy']:
+        np.testing.assert_allclose(np.array(inside['xy'])+u,np.array(edge['xy'])+v,rtol=0,atol=1e-9)
+    left,top = np.maximum(u,v)
+    right,bottom = np.minimum(u,v)+256
+    def crop(im,origin):
+        x,y = origin
+        return im[top-y:bottom-y,left-x:right-x]
+    assert np.array_equal(crop(a,u),crop(b,v))
+
+
 def save(job):
     folder,seed = job
     rows = []
+    inside = None
     for row,crop in frames(seed):
+        validate(row)
+        if row['window']=='inside':
+            inside = row,crop
+        else:
+            overlap(*inside,row,crop)
         Image.fromarray(crop).save(folder/row['file'], compress_level=3)
         rows.append(row)
     return rows
