@@ -1,5 +1,9 @@
 # YOLO26s 首轮训练入口（同时保留 YOLO26n）
 
+## 2026-12-15 实验进度
+
+[Dense-v10 双环坐标精修](dense_v10/README.md) 交叉测试背景、形状、截断和间距，归档 3 个训练种子在同一批 2,080 张仿真图上的结果。运行 `python paired_audit.py` 复算定位与数量误差，运行 `python -m unittest test_paired` 检查视窗对齐及 v9 回放。
+
 ## 2026-12-14 实验进度
 
 [Dense-v9 第二环心的光学证据](dense_v9/README.md) 在相同候选上比较原图投影和重校准增益。运行 `python tangent_audit.py` 核查 1,792 张新仿真图的记录与预设统计，运行 `python tangent_control.py` 和 `python tangent_stability.py` 复核机制与标定敏感性。

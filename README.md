@@ -2,12 +2,13 @@
 
 当前以光学期刊论文为目标，研究无背景参考图时，怎样从同一曝光中的复合条纹判断可辨环心数量并估计坐标。当前方法从原始图像中去掉单个环系的位置、形状和相位曲率等参数的局部变化，再核查剩余信号能否支持第二个环心。
 
-[论文问题与现有工作](PAPER.md) · [Dense-v9 第二环心的光学证据](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [最新统计](YOLO26_nearfield_dataset/training/dense_v9/results/summary.csv)
+[论文问题与现有工作](PAPER.md) · [Dense-v10 同源视窗与坐标精修](YOLO26_nearfield_dataset/training/dense_v10/README.md) · [最新统计](YOLO26_nearfield_dataset/training/dense_v10/results/summary.csv)
 
 当前没有可用的真实近场图像，结果限于数值模拟。大型装置的应用背景与实测标注方案保留在[学位论文资料](RESEARCH_SCOPE.md)，不作为当前期刊实验的前提。
 
 | 研究阶段 | 结果与复现 |
 |---|---|
+| Dense-v10 条纹背景与边缘截断下的双环精修 | [三套网络与复现](YOLO26_nearfield_dataset/training/dense_v10/README.md) · [配对统计](YOLO26_nearfield_dataset/training/dense_v10/results/paired.csv) |
 | Dense-v9 单环切空间投影与弱环辨识 | [方法与实验](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v9/protocol.md) |
 | Dense-v8 弱环数量判别与成像尺度 | [间距对照](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v8/protocol.md) |
 | Dense-v7 无参考单帧环系数量与位置估计 | [第七轮实验](YOLO26_nearfield_dataset/training/dense_v7/README.md) · [配对差值](YOLO26_nearfield_dataset/training/dense_v7/results/paired.csv) |
@@ -19,6 +20,8 @@
 | Dense-v1 光学先验与多峰对照 | [第一轮密集场景实验](YOLO26_nearfield_dataset/training/dense_v1/README.md) |
 | YOLO26s 50 轮检测基线 | [训练与重启](YOLO26_nearfield_dataset/training/README.md) · [数据划分](YOLO26_nearfield_dataset/DATASET_READY_FOR_TRAINING.md) |
 | 仿真和标注 | [工程文档](YOLO26_nearfield_dataset/README.md) · [v4 标注规则](YOLO26_nearfield_dataset/RING_INSTANCE_ANNOTATION_POLICY_V4.md) |
+
+Dense-v10 固定每张图的数量判断，在 2,080 张新仿真图上测试融合精修。主网络完整定位 992/1,280 张双环图，相同拟合预算的网络对照为 916/1,280。三次训练平均提高 4.74 个百分点。改善集中在条纹背景，6 px 组未见确定收益。
 
 Dense-v9 用 1,792 张新仿真图检验单环误拆与弱环漏判。常规组相对仅重调增益阈值，双环完整定位从 412/512 提高到 427/512，单环误拆从 7/256 降至 0/256。组合扰动下双环改善尚不确定。
 
@@ -43,6 +46,8 @@ python nearfield_audit.py
 python fringe_audit.py
 python similarity_audit.py
 python similarity_swap.py
+python tangent_audit.py
+python paired_audit.py
 ```
 
 历史数据批次用于追溯不同版本的仿真和标注。已过期的单轮试跑、生成缓存和重复权重从当前分支移除，旧记录可通过 Git 提交 be1d787 查阅。新训练的输出保存在本地 runs、plans 和 logs 目录中。
