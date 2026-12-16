@@ -1,0 +1,66 @@
+{
+  "code": {
+    "tangent_run.py": "dc8f5a063edaac2993c38561cea672bcb5ee3662990804c60ed99b2ac9872a35",
+    "tangent_fit.py": "8af7598822052d53a6bf44f75f45d8e584f4cb00282b9a9be9c59d827dc5492b",
+    "tangent_data.py": "503cceca55b8776a6648facdc2d239594ed12ee1feb7ee3eead45dce0718725b",
+    "tangent_rule.py": "94a8ab67a7b31da2391a9f85b1372895bcfb693bf1187efda1525a61c3e5f6d4",
+    "similarity_run.py": "1b55949fc50374b0cbb72d5fd169043b608c422e4a4192dbef0935747850ad7e",
+    "dense_v7/fringe.npz": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+    "dense_v8/results/repeat.jsonl.gz": "768245d45055c0a80ae17075b5c9c92e4cb0e2e19d920cbd27eddb72f82d587b",
+    "dense_v9/protocol.md": "b08bee0f921efc10107a637bc3717b6020e2d3105e496fcd96d09f3a30719e10",
+    "fringe_run.py": "de5bf00702cdf1ee0d151378bcf981a345ad35438e29aa04fe9bc796fa7a1bfd",
+    "fringe_net.py": "36f5aad36695fe21e4c0bcee03ff6e82dbc6909018c1184f4bb41d91673ffd6a",
+    "fringe_fit.py": "71fb867990fa0e56579b8063663b515b35c0c948fc9fb499d7cde4a3fe3cf937",
+    "fringe_data.py": "0c4b7b53e2f3fc2c24a84be89c20542a8e5654d280825a4ad458807df979cf00",
+    "joint_audit.py": "dbc8de4be78a5935b6801f1d59eaa746ee6449bec0d3f329dbd53cb6e42c753c",
+    "nearfield_data.py": "d152a60139a6096e361bdbe9ab3818b914b1495f245c84b02c75d482f233edea",
+    "nearfield_fit.py": "7e258c4b10f6bb20a43c1f18505fb348e67bd3588aa111f113b4c09fbe374bc3",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "wide_fit.py": "bc34efb9f1eb4ca19deab2264c5efb17850c0611f8d93f093b777ab6a40a1982",
+    "joint_stress.py": "68c9b0c2c7ec89c2353dd6127823437f150effc39b3f0e158960cc6fa719331d",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d",
+    "paired_refit.py": "4f19769ccafffabe019ad92a9d283c0d3688ed97458a862a41c627f1bfcd033b",
+    "paired_field.py": "5900db9e18c9284cf404f3c02b38311236d64cb0b659d2f69623b8bf5699e430",
+    "dense_v10/protocol.md": "d58b3eba6de81fdee104adc2f9c92a00760c564ae14779eee3fa3ca0752f2f9e",
+    "dense_v10/net871002.npz": "a7af4099ba2ec0931f4ce3423c3389d7644b0563460e311e0ecab2e0934619df",
+    "dense_v10/net871003.npz": "7d36d549c864baa48907c11480a83af4228d9db21f64c7f7f2e3a1b2f1f5156a",
+    "dense_v9/results/lock.json": "6d48a359843a179ccf21dfea9589311ec192338497d7f3e8ea12e598658f1692",
+    "refine_data.py": "b995f4f7e5e4b8f01f8421006a552167535bcbebca2e0ab0fe82bb6032aae2d2",
+    "refine_first.py": "55915818cfa581e3c2787fa7474dfc2a4f369f8ea8f37ef7c95e4792bef39acd",
+    "refine_rule.py": "53d4c95910feef2cacfd5b221b860b7e073fcabe4b44b9012399a27ac94f5e4c",
+    "dense_v11/protocol.md": "5e56df19edd9fd722f89a51c57ab86506ea7bca7970c3399dbd2b5ad29876437",
+    "dense_v10/lock.json": "dd6edb9ad01913ae2f3482dde2198216957ec3f4bb3810b9f6e683069a4f1bc9",
+    "disk_camera.py": "b52903504f1b33e0d49bb9fea6312bd9b360f8570d69739224926581fc68192d",
+    "disk_run.py": "94ebb0accc0e70d869958e2348e3d62fb3a3706e2652f57110da0ad84e14fe4e",
+    "disk_rule.py": "6757004158bd26d73c03c6d5c49556520a99a911f8eb1eb4cc01d0cffb64f776",
+    "dense_v12/protocol.md": "bde879e90466ebeb76f873b29793267588f2e4baa23ca053169854f9f9533044",
+    "refine_rescue.py": "4cc76938d2aad1aa8af82c95f320acee70f5270b6f24b94ca75d7de21f5b4978",
+    "dense_v11/results/lock.json": "39cd6753b2a2cf47be4150e66c212d15b5425d10f0f8db768063f4c6182a66e5",
+    "dense_v11/results/followup.json": "9810d3f2ff15345ddbc691e2951ab7d4d644574053f6f0977cee4b65a09813be"
+  },
+  "calibration": "d752d3ea6f053e4ca22ff2395ff5f95cab4c86e7fdb2b1e51f6d28956807c4bc",
+  "thresholds": {
+    "gain": 0.1965883740494787,
+    "after": 0.3174354529582235,
+    "before_gain": 0.021149183695158627,
+    "after_gain": 0.030569447766334946,
+    "raw_gain": 0.04870184493283683,
+    "joint": 0.008600898477295272,
+    "early_joint": 0.004263822584665169
+  },
+  "baselines": {
+    "heat": [
+      0.43,
+      0.0
+    ],
+    "optics": [
+      1.0,
+      0.1
+    ],
+    "restored": [
+      0.15,
+      0.1
+    ]
+  }
+}
