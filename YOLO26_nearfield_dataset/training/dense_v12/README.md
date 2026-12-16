@@ -119,3 +119,14 @@ python disk_plot.py "$data" runs/v12/figures --format pdf
 绘图与计时读取固定归档，去网络推理按归档核对文件名与像素摘要。坐标以左上角为原点，像素中心从 (0.5, 0.5) 起。数值库版本变化可能影响逐像素哈希与临界样本。
 
 [全量计数](results/summary.csv) · [逐几何配对差值](results/paired.csv) · [相位与振幅分层](results/strata.csv) · [去网络对照](results/optical.csv) · [积分收敛](results/convergence.csv) · [上轮失败及追加实验](../dense_v11/README.md)
+
+## 英文审阅稿排版
+
+[排版脚本](build_paper.py)直接读取本目录的 manuscript.md 和三张已归档图片。运行环境需要 Python 3.10 及以上、XeLaTeX、Liberation Serif 和 Noto Sans 字体。TeX Live 需提供 fontspec、amsmath、amssymb、graphicx、booktabs、xcolor、geometry 和 hyperref。进入本目录后执行以下命令，选择尚未存在的输出路径。
+
+```bash
+python -m pip install reportlab pymupdf
+python build_paper.py Fresnel_Ring_Localization.pdf
+```
+
+当前脚本对应这版八页英文稿，页码、书签和表头按现有结构设置。脚本检查页数、缺字与排版溢出。修改稿件后应重新核对分页和表头。文内项目链接指向实验归档与稿件对应的固定版本。本稿供审阅，尚未套用投稿模板或填写作者信息。
