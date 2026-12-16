@@ -22,6 +22,14 @@
 
 ![同源图像、精修差异与多次训练](YOLO26_nearfield_dataset/training/dense_v10/results/figure.png)
 
+## 为什么只补查被拒候选
+
+v10 中 75 张图已有合格的双环候选却没有保留两个中心。为检验这种错误是否来自核查顺序，[Dense-v11](YOLO26_nearfield_dataset/training/dense_v11/README.md)固定最终坐标，分别在精修前后评价双环模型。原主检验失败，主网络完整定位由 1,173/1,536 降至 374/1,536。追溯到同一个弱单环场景的两种形状决定了精修后的高阈值。后续研究必须同时考虑模型变化、标定中的场景相关性和数量错误。
+
+在另 40 组新几何中，保留原双环判断，只对被拒候选同时检验额外拟合增益和单环切空间外的残差信号。主网络由 v10 的 1,031/1,280 提高至 1,075/1,280。仅用增益补查为 1,056/1,280，联合判据相对它提高 1.48 个百分点 [0.39, 3.05]，三条路线均误拆 2/640 张单环图。额外达标的 44 张全来自条纹背景，6 px 子集增加 9 张。对照中简单的增益乘单项投影分数已达 1,077 张，尚无证据要求增加第二个投影因子或改变核查次序。
+
+![核查时机与独立补查实验](YOLO26_nearfield_dataset/training/dense_v11/results/figure.png)
+
 ## 前期证据一 · 弱环数量判断
 
 **单帧重叠衍射图像中，弱环定位失败有多少来自数量判别？** [Dense-v8](YOLO26_nearfield_dataset/training/dense_v8/README.md) 把这个问题与 v7 的等能量形状混淆联系起来。在 24 个新场景组上，学习型恢复相对傅里叶分带限幅的双环完整达标率优势，近档比远档大 50.00 个百分点（95% 配对区间 37.50–61.46）。预设的已知数量诊断把近档两者的差距从 50.00 个百分点缩小到 10.42 个百分点。这个结果提示，比较定位精度时需要同时追踪第二个候选被淘汰的原因。
@@ -67,10 +75,10 @@ $$
 
 ![间距、角向分量与独立积分复核](YOLO26_nearfield_dataset/training/dense_v7/results/figure.png)
 
-## 可证伪的下一步
+## 下一步与投稿边界
 
-v10 主网络在条纹条件下的 252 张失败图中，220 张只保留一个中心。其中 75 张被拒的双环候选经融合精修后已满足 1 px 标准，另有 145 张没有准确的双环候选。下一轮可在独立开发场景上检验是否应该先精修再判断数量。固定单环误拆约束，保留原顺序作为对照，并单列 6 px 和平滑背景的退化情况。只有新几何上的独立评估才能给出新增成功数。
+优先复核简单的增益与投影乘积。在另一套菲涅耳直接积分与相机噪声模型上，固定标定集和单环误拆预算，对照增益单项、投影单项及联合分数。把跨背景的标定稳定性、6 px 间距和被误拆的强单环列为预设诊断。如果换成像模型后联合判据的优势消失，应将结论限定在已验证的背景模型。
 
-目前所有数据均为仿真，三个训练种子仍使用同一批训练图像。尚无独立实测或多簇部署证据。
+所有数据为仿真，三套网络使用同一批训练图像。尚无实测或多簇部署证据。区分 v11 失败的原检验与后续独立追加检验，两个批次不可合并计算方法增益。
 
-[Dense-v10 同源对照](YOLO26_nearfield_dataset/training/dense_v10/README.md) · [Dense-v9 光学核查](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [Dense-v8 数量与位置](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [Dense-v7 形状与计数](YOLO26_nearfield_dataset/training/dense_v7/README.md)
+[Dense-v11 补查实验](YOLO26_nearfield_dataset/training/dense_v11/README.md) · [Dense-v10 同源对照](YOLO26_nearfield_dataset/training/dense_v10/README.md) · [Dense-v9 光学核查](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [Dense-v8 数量与位置](YOLO26_nearfield_dataset/training/dense_v8/README.md) · [Dense-v7 形状与计数](YOLO26_nearfield_dataset/training/dense_v7/README.md)

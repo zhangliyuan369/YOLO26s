@@ -1,5 +1,9 @@
 # YOLO26s 首轮训练入口（同时保留 YOLO26n）
 
+## 2026-12-16 实验进度
+
+[Dense-v11 弱环补查与标定敏感性](dense_v11/README.md) 分开记录原顺序检验和新场景追加检验。运行 `python refine_audit.py` 和 `python rescue_audit.py` 核查逐图结果，运行 `python -m unittest test_refine` 检查回放与决策边界。
+
 ## 2026-12-15 实验进度
 
 [Dense-v10 双环坐标精修](dense_v10/README.md) 交叉测试背景、形状、截断和间距，归档 3 个训练种子在同一批 2,080 张仿真图上的结果。运行 `python paired_audit.py` 复算定位与数量误差，运行 `python -m unittest test_paired` 检查视窗对齐及 v9 回放。
