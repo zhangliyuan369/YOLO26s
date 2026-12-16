@@ -1,6 +1,6 @@
 # Dense-v12 · 换一种衍射积分和相机模型后，能否找回弱环心？
 
-2026-12-16 · [中文修订稿](manuscript_zh.md) · [补充验证 C](confirmation.md) · [新几何结果](results/confirmation.csv) · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
+2026-12-16 · [等半径圆盘相位对照](aps/README.md) · [中文修订稿](manuscript_zh.md) · [补充验证 C](confirmation.md) · [新几何结果](results/confirmation.csv) · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
 
 ## 中文稿表 1、表 2 的补充分析
 
