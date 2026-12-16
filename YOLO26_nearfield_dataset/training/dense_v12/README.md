@@ -2,6 +2,24 @@
 
 2026-12-16 · [中文修订稿](manuscript_zh.md) · [补充验证 C](confirmation.md) · [新几何结果](results/confirmation.csv) · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
 
+## 中文稿表 1、表 2 的补充分析
+
+[计算脚本](decision_controls.py) · [原标定集的单环分数](results/controls.jsonl.gz) · [对照结果](results/decision_controls.csv)
+
+第 5 节按实验 C 的原定阈值报告主要比较。补充对照在看到 C 的结果后设计，未增补测试图，不能当作独立验证。以实验 B 的 576 张单环图重新计算存档未包含的分数，逐张核对像素摘要、单环与双环坐标、原始拟合增益及投影得分。所有方法均在这批单环图上标定至 6 次误拆。固定原图和差分处理，投影前后分别完整定位 711 和 924 张双环图，误拆 7 和 2 张单环图。该对照估计分别标定后增加投影步骤的效果。
+
+表 2 先检查双环坐标，再检查判别结果。1,152 张双环图中有 31 张未得到双环候选、185 张坐标超差、936 张具有合格坐标。后者中增益与投影分别舍弃 214 和 12 张。表 2 的 185 张包含被拒绝的超差候选，图 3 仅将通过判别的 115 张算为投影法的坐标超差。6 px 组的 288 张中，226 张有合格候选，投影保留 224 张。
+
+在 training 目录复算。最后两行可选，重新生成模拟图并复核原标定集记录，请使用新目录。
+
+~~~bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python dense_v12/decision_controls.py > controls_check.csv
+diff -u dense_v12/results/decision_controls.csv controls_check.csv
+python dense_v12/decision_controls.py --recover runs/b_singles_check > recovered.csv
+diff -u dense_v12/results/decision_controls.csv recovered.csv
+~~~
+
 ## 补充验证 C · 单环误拆上限相同，首次投影判断是否仍有帮助
 
 [内部方案与固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/0ac4e565c38bfe04d78f9b02b114baaa51f59928) · [逐图结果](results/confirm.jsonl.gz) · [完整配对统计](results/confirmation.csv) · [开发批敏感性分析](results/split_sensitivity.csv)
@@ -35,7 +53,7 @@ python dense_v12/confirmation_audit.py --images runs/c_check
 
 ## 论文主线与证据边界
 
-[英文稿](manuscript.md)围绕一个问题展开。第二个环心能否解释单环的位置、振幅、宽度、形状和相位曲率发生小幅变化后仍解释不了的条纹？英文稿保留原有的两项内部预设检验，分别回答首次判别和补查问题。中文修订稿另列实验 C。实验 A 与 B 的历史阈值和原始比较保持不变。
+[英文稿](manuscript.md)围绕一个问题展开。第二个环心能否解释单环的位置、振幅、宽度、形状和相位曲率发生小幅变化后仍解释不了的条纹？英文稿保留原有的两项内部预设检验，分别回答首次判别和补查问题。中文稿以实验 C 为正文，附录保留实验 A、B。实验 A 与 B 的历史阈值和原始比较保持不变。
 
 | 判断环节 | 固定的比较 | 结果与限制 |
 |---|---|---|
@@ -164,11 +182,11 @@ python build_paper.py Fresnel_Ring_Localization.pdf
 
 ## 中文稿与首次判别回放
 
-[中文稿](manuscript_zh.md)的图 3 区分两个问题。实验 B 的**预设补查对照**中，两组都已做初次投影核查，仅补查规则不同。新增的[首次判别回放](results/first_decision.csv)是看到实验 B 结果后的诊断。沿用实验 A 的增益阈值和投影阈值，使用归档中的原始候选坐标，关闭后续精修和补查。没有新增图像、调参或独立重复，不能作为另一项事前检验。三套网络共享同一批测试图。
+[中文稿](manuscript_zh.md)的图 B1 区分两个问题。实验 B 的**预设补查对照**中，两组都已做初次投影核查，仅补查规则不同。新增的[首次判别回放](results/first_decision.csv)是看到实验 B 结果后的诊断。沿用实验 A 的增益阈值和投影阈值，使用归档中的原始候选坐标，关闭后续精修和补查。没有新增图像、调参或独立重复，不能作为另一项事前检验。三套网络共享同一批测试图。
 
 首次投影判别相对增益在主网络上增加 149 张完整双环，144 张净增来自平滑组，条纹组差值区间跨零。该回放只支持比较冻结工作点的迁移，独立重标定验证见上方实验 C。初判中 855 张完整定位用的是原始坐标，经固定坐标精修后为 856 张。补查增益相对仅增益补查为 15 张，两项差值不能相加。表中 split 行统计单环误拆，其余行统计完整达标。plus 和 minus 是逐图指示量从 0 到 1 及从 1 到 0 的变化。groups_up 和 groups_down 统计组内净差为正、负的几何组数。区间为 72 组配对重采样 10,000 次，种子 931，未校正多重比较。
 
-在完整分支的 training 目录复算并排版。脚本依赖原实验环境及 Matplotlib、Noto CJK 字体、python-docx、Pandoc 和 LibreOffice。图 1 与图 4 重新生成 931030 号几何并校验像素摘要。图 2 对模型在棋盘格上的有符号残差做线性插值以便显示，数值取自插值前数据。
+在完整分支的 training 目录复算并排版。脚本依赖原实验环境及 Matplotlib、Noto CJK 字体、python-docx、Pandoc 和 LibreOffice。图 1 与图 B2 重新生成 931030 号几何并校验像素摘要。图 2 对模型在棋盘格上的有符号残差做线性插值以便显示，数值取自插值前数据。
 
 ~~~bash
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1

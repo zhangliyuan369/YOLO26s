@@ -1,5 +1,6 @@
 """Editable Chinese manuscript. Requires pandoc, python-docx, Noto CJK fonts and soffice."""
 import argparse
+import re
 from pathlib import Path
 import subprocess
 import tempfile
@@ -13,7 +14,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH as Align
 ROOT = Path(__file__).resolve().parent
 NAME = 'Fresnel_Rings_ZH_R2'
 SONG, HEI = 'Noto Serif CJK SC', 'Noto Sans CJK SC'
-NAVY, GRAY = '17354A', '405669'
+NAVY, GRAY = '152A38', '303E45'
 
 
 def tag(parent, name, **attrs):
@@ -39,7 +40,9 @@ def font(x, size, family=SONG, color='141C22', bold=None):
 def build(out):
     with tempfile.TemporaryDirectory() as tmp:
         src=Path(tmp)/'source.docx'
-        subprocess.run(['pandoc','-f','markdown+tex_math_dollars','manuscript_zh.md','-o',src],cwd=ROOT,check=True)
+        md=(ROOT/'manuscript_zh.md').read_text(encoding='utf-8')
+        subprocess.run(['pandoc','-f','markdown+tex_math_dollars','-o',src],cwd=ROOT,check=True,
+                       input=md.replace('<!-- page -->','PAGESEPARATOR').encode('utf-8'))
         doc=Document(src)
     sec=doc.sections[0]
     sec.page_height,sec.page_width=Mm(297),Mm(210)
@@ -50,26 +53,31 @@ def build(out):
         font(next(st for st in doc.styles if st.name==name),11)
     p=sec.header.paragraphs[0]
     p.alignment=Align.RIGHT
-    font(p.add_run('计算光学  /  数值研究      ·      中文审阅稿'),8.5,HEI,GRAY)
+    font(p.add_run('单环切空间投影与重叠衍射环判别'),8.5,HEI,GRAY)
     p=sec.footer.paragraphs[0]
     p.alignment=Align.CENTER
-    font(p.add_run('重叠衍射环判别与定位       /       '),9,HEI,GRAY)
+
     tag(p._p,'fldSimple',instr='PAGE')
-    for sh,w in zip(doc.inline_shapes,[159,139,157,159,159],strict=True):
+    for sh,w in zip(doc.inline_shapes,[149,118,147,139,147],strict=True):
         h=sh.height/sh.width
         sh.width=Mm(w)
         sh.height=Mm(w*h)
-    breaks=['2　单帧','3　单环','4　判别','5　结果','5.3　','5.4　','5.6　','6　讨论']
+    new_page=False
     page=0
     for i,p in enumerate(doc.paragraphs):
         s=p.text
         fmt=p.paragraph_format
-        if any(s.startswith(x) for x in breaks):
+        if s=='PAGESEPARATOR':
+            p._p.getparent().remove(p._p)
+            new_page=True
+            continue
+        if new_page:
+            new_page=False
             fmt.page_break_before=True
             page+=1
-        size=[11.5,10.8,10.8,11,10.7,10.7,10.7,10.6,10.7][page]
+        size=[11.5,10.7,10.6,10.6,10.6,10.6,10.5,10.5,10.5,10.7][page]
         family,color,bold=SONG,'141C22',None
-        before,after,spacing=0,5,(1.09 if page in (5,6,7) else 1.15)
+        before,after,spacing=0,5,[1.18,1.11,1.07,1.07,1.05,1.07,1.08,1.06,1.045,1.085][page]
         fmt.first_line_indent=Pt(0)
         fmt.widow_control=True
         p.alignment=Align.JUSTIFY
@@ -88,16 +96,16 @@ def build(out):
         elif p._p.xpath('.//m:oMathPara'):
             p.alignment=Align.CENTER
             after,spacing=4,1.0
-        elif s.startswith(('图 ','表 ')):
+        elif re.match(r'^[图表] [AB]?\d+　',s):
             size,family,color=9.2,HEI,GRAY
             spacing=1.02
             after=5
             fmt.keep_with_next=s.startswith('表 ')
         elif s.startswith('['):
-            size=9.6
+            size=9.3
             fmt.left_indent=Pt(13)
             fmt.first_line_indent=Pt(-13)
-            spacing=1.05
+            spacing=1.01
             after=3
             p.alignment=Align.LEFT
         elif s.startswith('关键词'):
@@ -111,9 +119,9 @@ def build(out):
         fmt.line_spacing=spacing
         for r in p.runs:
             font(r,size,family,color,bold)
-    assert page==8
+    assert page==9
     for n,t in enumerate(doc.tables):
-        widths=[[35,33,20,20,56],[56,40,41,27],[63,36,26,39],[36,26,26,76]][n]
+        widths=[[67,25,17,55],[68,30,39,27],[36,26,26,76],[35,33,20,20,56],[56,40,41,27],[63,36,26,39]][n]
         t.autofit=False
         t.style=None
         borders=tag(t._tbl.tblPr,'tblBorders')
@@ -128,12 +136,12 @@ def build(out):
                 tag(tr,'tblHeader')
             for j,c in enumerate(row.cells):
                 c.width=Mm(widths[j])
-                tag(c._tc.get_or_add_tcPr(),'shd',fill='E4EDF1' if not k else ('F4F7F8' if k%2==0 else 'FFFFFF'))
+                tag(c._tc.get_or_add_tcPr(),'shd',fill='ECF1F3' if not k else 'FFFFFF')
                 for p in c.paragraphs:
                     p.alignment=Align.RIGHT if j else Align.LEFT
                     fmt=p.paragraph_format
                     fmt.first_line_indent=Pt(0)
-                    fmt.space_before=fmt.space_after=Pt(2.1)
+                    fmt.space_before=fmt.space_after=Pt(1.7)
                     fmt.line_spacing=1.02
                     for r in p.runs:
                         font(r,9.3,HEI,NAVY,not k)
