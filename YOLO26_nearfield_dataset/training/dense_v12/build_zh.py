@@ -11,7 +11,7 @@ from docx.oxml.ns import qn
 from docx.enum.text import WD_ALIGN_PARAGRAPH as Align
 
 ROOT = Path(__file__).resolve().parent
-NAME = 'Fresnel_Rings_ZH'
+NAME = 'Fresnel_Rings_ZH_R2'
 SONG, HEI = 'Noto Serif CJK SC', 'Noto Sans CJK SC'
 NAVY, GRAY = '17354A', '405669'
 
@@ -55,11 +55,11 @@ def build(out):
     p.alignment=Align.CENTER
     font(p.add_run('重叠衍射环判别与定位       /       '),9,HEI,GRAY)
     tag(p._p,'fldSimple',instr='PAGE')
-    for sh,w in zip(doc.inline_shapes,[159,139,157,159],strict=True):
+    for sh,w in zip(doc.inline_shapes,[159,139,157,159,159],strict=True):
         h=sh.height/sh.width
         sh.width=Mm(w)
         sh.height=Mm(w*h)
-    breaks=['2　单帧','3　单环','4　判别','5　结果','5.3　','5.4　','6　讨论']
+    breaks=['2　单帧','3　单环','4　判别','5　结果','5.3　','5.4　','5.6　','6　讨论']
     page=0
     for i,p in enumerate(doc.paragraphs):
         s=p.text
@@ -67,9 +67,9 @@ def build(out):
         if any(s.startswith(x) for x in breaks):
             fmt.page_break_before=True
             page+=1
-        size=[11.5,10.8,10.8,11,10.7,10.7,10.7,10.7][page]
+        size=[11.5,10.8,10.8,11,10.7,10.7,10.7,10.6,10.7][page]
         family,color,bold=SONG,'141C22',None
-        before,after,spacing=0,5,(1.09 if page in (5,6) else 1.15)
+        before,after,spacing=0,5,(1.09 if page in (5,6,7) else 1.15)
         fmt.first_line_indent=Pt(0)
         fmt.widow_control=True
         p.alignment=Align.JUSTIFY
@@ -111,9 +111,9 @@ def build(out):
         fmt.line_spacing=spacing
         for r in p.runs:
             font(r,size,family,color,bold)
-    assert page==7
+    assert page==8
     for n,t in enumerate(doc.tables):
-        widths=[[35,33,20,20,56],[56,40,41,27],[63,36,26,39]][n]
+        widths=[[35,33,20,20,56],[56,40,41,27],[63,36,26,39],[36,26,26,76]][n]
         t.autofit=False
         t.style=None
         borders=tag(t._tbl.tblPr,'tblBorders')

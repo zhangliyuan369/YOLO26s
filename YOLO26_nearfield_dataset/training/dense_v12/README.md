@@ -1,10 +1,41 @@
 # Dense-v12 · 换一种衍射积分和相机模型后，能否找回弱环心？
 
-2026-12-16 · [中文论文工作稿](manuscript_zh.md) · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
+2026-12-16 · [中文修订稿](manuscript_zh.md) · [补充验证 C](confirmation.md) · [新几何结果](results/confirmation.csv) · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
+
+## 补充验证 C · 单环误拆上限相同，首次投影判断是否仍有帮助
+
+[内部方案与固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/0ac4e565c38bfe04d78f9b02b114baaa51f59928) · [逐图结果](results/confirm.jsonl.gz) · [完整配对统计](results/confirmation.csv) · [开发批敏感性分析](results/split_sensitivity.csv)
+
+本次只评估首次判别。将实验 B 的旧测试批转作实验 C 的开发数据。两种方法在开发批 576 张单环图中均误拆 6 张。固定主网络和阈值后，实验 C 使用同一硬边圆盘模拟器的新几何 931072–931143，独立于此前标定图、测试图。实验 C 没有重训、补查或坐标精修，不能把其差值和实验 B 的差值合计。
+
+![新场景中的错误分解与配对差值](zh/confirmation.png)
+
+双环完整定位从 722/1,152 提高至 924/1,152，配对差值为 +17.53 个百分点，95% 区间 [12.76, 22.40]。单环实际误拆从 3/576 到 2/576，差值区间含零。两种方法均漏掉 130 个孤立弱环。收益源于少报减少 234 张，同时数量正确但坐标超差增加 32 张。实验覆盖新仿真几何，尚无实物验证。
+
+在 training 目录核查已有记录。第一项读取实验 B 和早期常规组，复核冻结阈值、独立标定与描述性曲线。第二项读取 C 的记录与 B 的单环图，核查分组、图像摘要、阈值和配对区间。绘图时用两种排列下的最小最大距离再独立核对完整双环数。
+
+~~~bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python dense_v12/split_sensitivity.py > sensitivity_check.csv
+diff -u dense_v12/results/split_sensitivity.csv sensitivity_check.csv
+python dense_v12/confirmation_audit.py
+python dense_v12/confirmation_plot.py
+python dense_v12/build_zh.py runs/cn_review_r2
+~~~
+
+完整再生成可另执行以下命令，输出目录须为空且尚未创建。脚本逐组生成图像并推理。比较解压后的 JSON 行可排除 gzip 文件头时间差。浮点运算版本若有差异，请核对逐项误差。
+
+~~~bash
+python dense_v12/confirmation_run.py runs/c_check --workers 4
+cmp <(gzip -dc runs/c_check/confirm.jsonl.gz) <(gzip -dc dense_v12/results/confirm.jsonl.gz)
+python dense_v12/confirmation_audit.py --images runs/c_check
+~~~
+
+开发批表中 calibration 只在 144 张原标定单环图上选择阈值，leave_one_out 每次剔除一个标定几何，test_diagnostic 直接用 B 旧测试单环标签描绘误拆上限为 0–12 张时的排序曲线，未对该曲线计算推断区间。C 表的 cap6 为主比较，cap0、cap1、cap12 和 original_A 为敏感性分析。split、single_miss、empty_fp 行表示误拆、漏检和空场误报，数值越小越好。smooth_minus_texture 以组内增幅之差为统计量。所有区间均为给定阈值下的几何组重采样区间。
 
 ## 论文主线与证据边界
 
-[英文稿](manuscript.md)围绕一个问题展开。第二个环心能否解释单环的位置、振幅、宽度、形状和相位曲率发生小幅变化后仍解释不了的条纹？保留两项已有的内部预设检验，分别回答首次判别和补查问题。没有重新选取主网络或按测试结果更换阈值。
+[英文稿](manuscript.md)围绕一个问题展开。第二个环心能否解释单环的位置、振幅、宽度、形状和相位曲率发生小幅变化后仍解释不了的条纹？英文稿保留原有的两项内部预设检验，分别回答首次判别和补查问题。中文修订稿另列实验 C。实验 A 与 B 的历史阈值和原始比较保持不变。
 
 | 判断环节 | 固定的比较 | 结果与限制 |
 |---|---|---|
@@ -135,7 +166,7 @@ python build_paper.py Fresnel_Ring_Localization.pdf
 
 [中文稿](manuscript_zh.md)的图 3 区分两个问题。实验 B 的**预设补查对照**中，两组都已做初次投影核查，仅补查规则不同。新增的[首次判别回放](results/first_decision.csv)是看到实验 B 结果后的诊断。沿用实验 A 的增益阈值和投影阈值，使用归档中的原始候选坐标，关闭后续精修和补查。没有新增图像、调参或独立重复，不能作为另一项事前检验。三套网络共享同一批测试图。
 
-首次投影判别相对增益在主网络上增加 149 张完整双环，144 张净增来自平滑组，条纹组差值区间跨零。重新标定增益可能改变差距，当前数据只支持比较冻结工作点的迁移。初判中 855 张完整定位用的是原始坐标，经固定坐标精修后为 856 张。补查增益相对仅增益补查为 15 张，两项差值不能相加。表中 split 行统计单环误拆，其余行统计完整达标。plus 和 minus 是逐图指示量从 0 到 1 及从 1 到 0 的变化。groups_up 和 groups_down 统计组内净差为正、负的几何组数。区间为 72 组配对重采样 10,000 次，种子 931，未校正多重比较。
+首次投影判别相对增益在主网络上增加 149 张完整双环，144 张净增来自平滑组，条纹组差值区间跨零。该回放只支持比较冻结工作点的迁移，独立重标定验证见上方实验 C。初判中 855 张完整定位用的是原始坐标，经固定坐标精修后为 856 张。补查增益相对仅增益补查为 15 张，两项差值不能相加。表中 split 行统计单环误拆，其余行统计完整达标。plus 和 minus 是逐图指示量从 0 到 1 及从 1 到 0 的变化。groups_up 和 groups_down 统计组内净差为正、负的几何组数。区间为 72 组配对重采样 10,000 次，种子 931，未校正多重比较。
 
 在完整分支的 training 目录复算并排版。脚本依赖原实验环境及 Matplotlib、Noto CJK 字体、python-docx、Pandoc 和 LibreOffice。图 1 与图 4 重新生成 931030 号几何并校验像素摘要。图 2 对模型在棋盘格上的有符号残差做线性插值以便显示，数值取自插值前数据。
 
