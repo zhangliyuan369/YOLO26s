@@ -1,0 +1,43 @@
+{
+  "device": "cpu",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "gpu": null,
+  "torch": "2.11.0+cpu",
+  "cuda": null,
+  "opencv": "4.11.0",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.12.16",
+  "script": "c0f9b1ba2c217b8448729ce92aaedebd6a690b1b867865ebc9df5f96d177e869",
+  "predict": "8a942f68fc5720ba0771239bb77290f896d8302c80717456b632ec85b0c83bad",
+  "archive": "4b716930dca722857179a4ef2beda07fc49eaf53916abb641f5b13966958ffc1",
+  "weights": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+  "batch": 1,
+  "cpu_threads": 1,
+  "warmup": 24,
+  "groups": 72,
+  "frames": 2016,
+  "reps": 1,
+  "exact1_by_count": [
+    288,
+    440,
+    888
+  ],
+  "branch": {
+    "empty": 414,
+    "retained": 956,
+    "single": 609,
+    "rescued": 37
+  },
+  "match_archive_atol_1e_minus_5": 2016,
+  "cnn_only": {
+    "samples": 2016,
+    "p50_ms": 17.205,
+    "p95_ms": 20.2457
+  },
+  "image_to_centers": {
+    "samples": 2016,
+    "p50_ms": 54.919,
+    "p95_ms": 65.2799
+  }
+}

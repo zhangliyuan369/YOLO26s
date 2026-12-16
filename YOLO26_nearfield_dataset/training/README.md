@@ -2,6 +2,8 @@
 
 ## 2026-12-16 实验进度
 
+[Dense-v12 跨成像模型检验](dense_v12/README.md) 与[英文论文工作稿](dense_v12/manuscript.md)已归档。运行 `python disk_audit.py` 和 `python disk_checks.py` 复算逐图结果与积分对照。单裁片推理用 `disk_predict.py`，全量计时用 `autodl_disk.sh`。
+
 [Dense-v11 弱环补查与标定敏感性](dense_v11/README.md) 分开记录原顺序检验和新场景追加检验。运行 `python refine_audit.py` 和 `python rescue_audit.py` 核查逐图结果，运行 `python -m unittest test_refine` 检查回放与决策边界。
 
 ## 2026-12-15 实验进度

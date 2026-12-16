@@ -2,12 +2,15 @@
 
 当前以光学期刊论文为目标，研究无背景参考图时，怎样从同一曝光中的复合条纹判断可辨环心数量并估计坐标。当前方法从原始图像中去掉单个环系的位置、形状和相位曲率等参数的局部变化，再核查剩余信号能否支持第二个环心。
 
-[论文问题与现有工作](PAPER.md) · [Dense-v11 被拒环心的补查](YOLO26_nearfield_dataset/training/dense_v11/README.md) · [独立追加统计](YOLO26_nearfield_dataset/training/dense_v11/results/validation.csv)
+[英文论文工作稿](YOLO26_nearfield_dataset/training/dense_v12/manuscript.md) · [Dense-v12 跨成像模型实验](YOLO26_nearfield_dataset/training/dense_v12/README.md) · [论文问题与既有工作](PAPER.md)
+
+换用硬边圆盘菲涅耳积分与新的相机噪声模型后，沿用既有阈值。增益与投影联合补查在 1,152 张双环图中完整定位 888 张，仅用增益为 873 张。两者均误拆 1/576 张单环图。改进集中在条纹背景，6 px 组的差异仍不确定。
 
 当前没有可用的真实近场图像，结果限于数值模拟。大型装置的应用背景与实测标注方案保留在[学位论文资料](RESEARCH_SCOPE.md)，不作为当前期刊实验的前提。
 
 | 研究阶段 | 结果与复现 |
 |---|---|
+| Dense-v12 硬边圆盘、相机噪声与固定判据迁移 | [结果与复现](YOLO26_nearfield_dataset/training/dense_v12/README.md) · [主检验](YOLO26_nearfield_dataset/training/dense_v12/results/paired.csv) · [推理计时](YOLO26_nearfield_dataset/training/dense_v12/results/cpu.json) |
 | Dense-v11 精修顺序、标定敏感性与候选补查 | [失败与追加检验](YOLO26_nearfield_dataset/training/dense_v11/README.md) · [配对比较](YOLO26_nearfield_dataset/training/dense_v11/results/comparisons.csv) |
 | Dense-v10 条纹背景与边缘截断下的双环精修 | [三套网络与复现](YOLO26_nearfield_dataset/training/dense_v10/README.md) · [配对统计](YOLO26_nearfield_dataset/training/dense_v10/results/paired.csv) |
 | Dense-v9 单环切空间投影与弱环辨识 | [方法与实验](YOLO26_nearfield_dataset/training/dense_v9/README.md) · [预设方案](YOLO26_nearfield_dataset/training/dense_v9/protocol.md) |
