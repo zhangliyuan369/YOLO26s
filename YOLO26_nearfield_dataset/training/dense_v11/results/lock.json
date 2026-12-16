@@ -1,0 +1,88 @@
+{
+  "code": {
+    "tangent_run.py": "dc8f5a063edaac2993c38561cea672bcb5ee3662990804c60ed99b2ac9872a35",
+    "tangent_fit.py": "8af7598822052d53a6bf44f75f45d8e584f4cb00282b9a9be9c59d827dc5492b",
+    "tangent_data.py": "503cceca55b8776a6648facdc2d239594ed12ee1feb7ee3eead45dce0718725b",
+    "tangent_rule.py": "94a8ab67a7b31da2391a9f85b1372895bcfb693bf1187efda1525a61c3e5f6d4",
+    "similarity_run.py": "1b55949fc50374b0cbb72d5fd169043b608c422e4a4192dbef0935747850ad7e",
+    "dense_v7/fringe.npz": "eff79fd95612f730124ded0ece7bd88013cc5a3973408f53b084fb87badba1dd",
+    "dense_v8/results/repeat.jsonl.gz": "768245d45055c0a80ae17075b5c9c92e4cb0e2e19d920cbd27eddb72f82d587b",
+    "dense_v9/protocol.md": "b08bee0f921efc10107a637bc3717b6020e2d3105e496fcd96d09f3a30719e10",
+    "fringe_run.py": "de5bf00702cdf1ee0d151378bcf981a345ad35438e29aa04fe9bc796fa7a1bfd",
+    "fringe_net.py": "36f5aad36695fe21e4c0bcee03ff6e82dbc6909018c1184f4bb41d91673ffd6a",
+    "fringe_fit.py": "71fb867990fa0e56579b8063663b515b35c0c948fc9fb499d7cde4a3fe3cf937",
+    "fringe_data.py": "0c4b7b53e2f3fc2c24a84be89c20542a8e5654d280825a4ad458807df979cf00",
+    "joint_audit.py": "dbc8de4be78a5935b6801f1d59eaa746ee6449bec0d3f329dbd53cb6e42c753c",
+    "nearfield_data.py": "d152a60139a6096e361bdbe9ab3818b914b1495f245c84b02c75d482f233edea",
+    "nearfield_fit.py": "7e258c4b10f6bb20a43c1f18505fb348e67bd3588aa111f113b4c09fbe374bc3",
+    "joint_fit.py": "e83f4f6f2541ba9f2cf31868fdf00da903968d0c677be2b4012d58d8a9be1617",
+    "mixed_fit.py": "dbbe120e3cae1016137d938f88ed4345ae8b05d913fec2661756de1747f7bc54",
+    "wide_fit.py": "bc34efb9f1eb4ca19deab2264c5efb17850c0611f8d93f093b777ab6a40a1982",
+    "joint_stress.py": "68c9b0c2c7ec89c2353dd6127823437f150effc39b3f0e158960cc6fa719331d",
+    "pair_distance_study.py": "ed9c310f1bd643bc65f7b2084c086f2b43971fff87a258d04af5170cc9340b4d",
+    "paired_refit.py": "4f19769ccafffabe019ad92a9d283c0d3688ed97458a862a41c627f1bfcd033b",
+    "paired_field.py": "5900db9e18c9284cf404f3c02b38311236d64cb0b659d2f69623b8bf5699e430",
+    "dense_v10/protocol.md": "d58b3eba6de81fdee104adc2f9c92a00760c564ae14779eee3fa3ca0752f2f9e",
+    "dense_v10/net871002.npz": "a7af4099ba2ec0931f4ce3423c3389d7644b0563460e311e0ecab2e0934619df",
+    "dense_v10/net871003.npz": "7d36d549c864baa48907c11480a83af4228d9db21f64c7f7f2e3a1b2f1f5156a",
+    "dense_v9/results/lock.json": "6d48a359843a179ccf21dfea9589311ec192338497d7f3e8ea12e598658f1692",
+    "refine_data.py": "b995f4f7e5e4b8f01f8421006a552167535bcbebca2e0ab0fe82bb6032aae2d2",
+    "refine_first.py": "55915818cfa581e3c2787fa7474dfc2a4f369f8ea8f37ef7c95e4792bef39acd",
+    "refine_rule.py": "53d4c95910feef2cacfd5b221b860b7e073fcabe4b44b9012399a27ac94f5e4c",
+    "dense_v11/protocol.md": "5e56df19edd9fd722f89a51c57ab86506ea7bca7970c3399dbd2b5ad29876437",
+    "dense_v10/lock.json": "dd6edb9ad01913ae2f3482dde2198216957ec3f4bb3810b9f6e683069a4f1bc9"
+  },
+  "calibration": {
+    "871001": {
+      "sha": "09234fc876ad475860584368713bab6eab7242b25675d694e081b13ef18529df",
+      "cuts": {
+        "v10": 0.32431903502130766,
+        "adaptive_only": 0.32431903502130766,
+        "recal": 0.3284410460895789,
+        "raw_after": 0.32182925200078805,
+        "early": 0.219202512905889,
+        "late": 0.4774954914196719,
+        "fixed": 0.47044466481133235,
+        "plane": 0.524761470911677,
+        "cnn": 0.5666195421044073,
+        "gain": 0.2997997712137672,
+        "same_early": 0.4774954914196719,
+        "same_late": 0.4774954914196719
+      }
+    },
+    "871002": {
+      "sha": "fc54a5281410250a35912f06e72154b5e611361b126fd2a0df64695c01abcea7",
+      "cuts": {
+        "v10": 0.32431903502130766,
+        "adaptive_only": 0.32431903502130766,
+        "recal": 0.27690238348023566,
+        "raw_after": 0.298833683153135,
+        "early": 0.16784977360049766,
+        "late": 0.20337547899114333,
+        "fixed": 0.2701107681787009,
+        "plane": 0.4029849784524529,
+        "cnn": 0.47354712307535496,
+        "gain": 0.17448311547885287,
+        "same_early": 0.20337547899114333,
+        "same_late": 0.20337547899114333
+      }
+    },
+    "871003": {
+      "sha": "66e65fe334ef4a76311f1aded65c6518510246ccffe64084d80da8c362e3fead",
+      "cuts": {
+        "v10": 0.32431903502130766,
+        "adaptive_only": 0.32431903502130766,
+        "recal": 0.2747779826581128,
+        "raw_after": 0.2877188211476388,
+        "early": 0.1142318744008246,
+        "late": 0.24617875149563886,
+        "fixed": 0.2754408252144292,
+        "plane": 0.2942505274058979,
+        "cnn": 0.5543405690743504,
+        "gain": 0.17687408681068173,
+        "same_early": 0.24617875149563886,
+        "same_late": 0.24617875149563886
+      }
+    }
+  }
+}
