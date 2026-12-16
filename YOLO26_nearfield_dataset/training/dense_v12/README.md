@@ -1,6 +1,6 @@
 # Dense-v12 · 换一种衍射积分和相机模型后，能否找回弱环心？
 
-2026-12-16 · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
+2026-12-16 · [中文论文工作稿](manuscript_zh.md) · [英文论文工作稿](manuscript.md) · [内部实验方案](protocol.md) · [固定时点](https://github.com/zhangliyuan369/YOLO26s/commit/80d8cccdde8d2579279e385c4dd7259900ea40cb) · [代码指纹与阈值](results/lock.json)
 
 ## 论文主线与证据边界
 
@@ -130,3 +130,21 @@ python build_paper.py Fresnel_Ring_Localization.pdf
 ```
 
 当前脚本对应这版八页英文稿，页码、书签和表头按现有结构设置。脚本检查页数、缺字与排版溢出。修改稿件后应重新核对分页和表头。文内项目链接指向实验归档与稿件对应的固定版本。本稿供审阅，尚未套用投稿模板或填写作者信息。
+
+## 中文稿与首次判别回放
+
+[中文稿](manuscript_zh.md)的图 3 区分两个问题。实验 B 的**预设补查对照**中，两组都已做初次投影核查，仅补查规则不同。新增的[首次判别回放](results/first_decision.csv)是看到实验 B 结果后的诊断。沿用实验 A 的增益阈值和投影阈值，使用归档中的原始候选坐标，关闭后续精修和补查。没有新增图像、调参或独立重复，不能作为另一项事前检验。三套网络共享同一批测试图。
+
+首次投影判别相对增益在主网络上增加 149 张完整双环，144 张净增来自平滑组，条纹组差值区间跨零。重新标定增益可能改变差距，当前数据只支持比较冻结工作点的迁移。初判中 855 张完整定位用的是原始坐标，经固定坐标精修后为 856 张。补查增益相对仅增益补查为 15 张，两项差值不能相加。表中 split 行统计单环误拆，其余行统计完整达标。plus 和 minus 是逐图指示量从 0 到 1 及从 1 到 0 的变化。groups_up 和 groups_down 统计组内净差为正、负的几何组数。区间为 72 组配对重采样 10,000 次，种子 931，未校正多重比较。
+
+在完整分支的 training 目录复算并排版。脚本依赖原实验环境及 Matplotlib、Noto CJK 字体、python-docx、Pandoc 和 LibreOffice。图 1 与图 4 重新生成 931030 号几何并校验像素摘要。图 2 对模型在棋盘格上的有符号残差做线性插值以便显示，数值取自插值前数据。
+
+~~~bash
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python dense_v12/first_decision.py > first_check.csv
+diff -u dense_v12/results/first_decision.csv first_check.csv
+python dense_v12/figures_zh.py
+python dense_v12/build_zh.py runs/chinese_review
+~~~
+
+排版程序生成可编辑的中文 Word 稿和同版 PDF，输出目录需使用新路径。英文稿与既有实验方案未修改。
