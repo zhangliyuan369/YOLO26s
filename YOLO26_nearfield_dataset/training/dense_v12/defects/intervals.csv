@@ -1,0 +1,5 @@
+group,metric,gain,projected,difference_pp,lower95,upper95
+C,precision,95.4281,94.6571,-0.771,-1.6404,0.0514
+C,recall,79.7222,86.7361,7.0139,5.1389,8.9931
+P,precision,79.4045,87.9466,8.5421,7.2594,9.93
+P,recall,77.7778,77.7778,0.0,-0.4167,0.4514
