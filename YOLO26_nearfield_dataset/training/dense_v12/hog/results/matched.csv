@@ -1,0 +1,3 @@
+method,pairs,amplitude_split,phase_split,only_amp,only_phase,delta_phase_minus_amp_pp,lo95,hi95
+gain,288,6,163,3,160,54.5139,47.2222,61.4583
+projection,288,4,4,4,4,0.0,-2.0833,2.0833
