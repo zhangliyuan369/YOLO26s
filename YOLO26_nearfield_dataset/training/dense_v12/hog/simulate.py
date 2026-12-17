@@ -17,7 +17,7 @@ def frames(seed,phase):
     bg=dc.backgrounds(seed)
     for i,(state,gap) in enumerate(dc.CASES):
         xy,origins,p=dc.geometry(seed,state,gap)
-        if phase:
+        if phase and len(xy):
             t=(np.arange(dc.SIDE*2)+.5)/2
             field=np.ones((len(t),len(t)),complex)
             for j,(x,y) in zip(state,xy,strict=True):
