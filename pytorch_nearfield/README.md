@@ -45,3 +45,22 @@ For a fixed seed and identical physical parameters, compare the MATLAB and PyTor
 - camera noise mean and standard deviation
 
 The PyTorch implementation should be treated as equivalent only after these checks pass on a small golden set.
+
+## Full density-stratified dataset
+
+The complete MATLAB-style split distribution is available from the final entry point:
+
+```bash
+python -m pytorch_nearfield.generate_final_dataset \
+  --output runs/pytorch_final_v1 --size 2048 \
+  --samples-per-pixel 2 --guard-pixels 256 --device cuda
+```
+
+For a smoke run, limit both the number of distribution groups and scenes per group:
+
+```bash
+python -m pytorch_nearfield.generate_final_dataset \
+  --output runs/pytorch_final_smoke --limit-groups 2 \
+  --limit-per-group 1 --size 512 --samples-per-pixel 1 \
+  --guard-pixels 64 --device cpu
+```

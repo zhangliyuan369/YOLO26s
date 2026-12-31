@@ -32,3 +32,7 @@ The Python renderer is validated against the MATLAB implementation on a fixed
 golden set before using it for benchmark claims. Ring label extents are based on
 a Fresnel support estimate and still require calibration against measured
 near-field images.
+
+For the full MATLAB-style train, validation, standard-test and hard-test quota,
+use `pytorch_nearfield.generate_final_dataset`. The `--limit-groups` and
+`--limit-per-group` options provide a small smoke run before a full GPU batch.
