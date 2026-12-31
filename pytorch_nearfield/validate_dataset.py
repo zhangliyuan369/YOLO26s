@@ -6,12 +6,14 @@ from pathlib import Path
 
 
 def validate(root: Path) -> dict[str, int]:
-    images = sorted((root / "images").glob("*.png"))
-    labels = sorted((root / "labels").glob("*.txt"))
-    metadata = sorted((root / "metadata").glob("*.json"))
-    label_names = {path.stem for path in labels}
-    image_names = {path.stem for path in images}
-    metadata_names = {path.stem for path in metadata}
+    images = sorted((root / "images").rglob("*.png"))
+    labels = sorted((root / "labels").rglob("*.txt"))
+    metadata = sorted((root / "metadata").rglob("*.json"))
+    def relative_stem(path: Path, folder: str) -> str:
+        return path.relative_to(root / folder).with_suffix("").as_posix()
+    label_names = {relative_stem(path, "labels") for path in labels}
+    image_names = {relative_stem(path, "images") for path in images}
+    metadata_names = {relative_stem(path, "metadata") for path in metadata}
     if image_names != label_names or image_names != metadata_names:
         raise AssertionError("image, label, and metadata stems do not match")
     label_count = 0
