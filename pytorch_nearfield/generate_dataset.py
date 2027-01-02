@@ -12,6 +12,7 @@ from PIL import Image
 import torch
 
 from .config import make_scene_config
+from .device import resolve_device
 from .renderer import render_scene
 
 
@@ -49,8 +50,9 @@ def main() -> None:
     parser.add_argument("--samples-per-pixel", type=int, default=1)
     parser.add_argument("--guard-pixels", type=int, default=64)
     parser.add_argument("--device", default="cuda", help="cuda, cpu, or cuda:0")
+    parser.add_argument("--require-cuda", action="store_true", help="fail instead of silently falling back to CPU")
     args = parser.parse_args()
-    device = args.device if args.device != "cuda" or torch.cuda.is_available() else "cpu"
+    device = resolve_device(args.device, require_cuda=args.require_cuda)
     root = args.output
     for split in ("images", "images16", "labels", "metadata"):
         (root / split).mkdir(parents=True, exist_ok=True)
