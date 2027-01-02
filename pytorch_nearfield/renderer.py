@@ -8,6 +8,7 @@ import torch
 import torch.nn.functional as F
 
 from .config import SceneConfig
+from .device import resolve_device
 
 
 @dataclass
@@ -137,17 +138,19 @@ def _make_boxes(cfg: SceneConfig, device: torch.device) -> tuple[torch.Tensor, t
     return torch.tensor(boxes, dtype=torch.float32, device=device), torch.tensor(classes, dtype=torch.int64, device=device)
 
 
-def render_scene(cfg: SceneConfig, device: str | torch.device = "cuda") -> RenderResult:
-    """Render one scene on CUDA when available, with CPU fallback.
+def render_scene(
+    cfg: SceneConfig,
+    device: str | torch.device = "cuda",
+    *,
+    require_cuda: bool = False,
+) -> RenderResult:
+    """Render one scene on the requested device.
 
     The propagation uses a scalar paraxial Fresnel transfer function. The
     returned labels describe physical screen support estimates. Calibrate the
     ring support factor against real images before reporting detector metrics.
     """
-    if isinstance(device, str):
-        if device == "cuda" and not torch.cuda.is_available():
-            device = "cpu"
-        device = torch.device(device)
+    device = resolve_device(str(device), require_cuda=require_cuda)
     torch.manual_seed(cfg.seed)
     if device.type == "cuda":
         torch.cuda.manual_seed_all(cfg.seed)
