@@ -29,7 +29,7 @@ python -m pytorch_nearfield.validate_dataset runs/pytorch_smoke
 python -m pytorch_nearfield.generate_dataset \
   --output runs/pytorch_dense_v1 \
   --scenes 100 --size 2048 --samples-per-pixel 2 --guard-pixels 256 \
-  --density D5 --style crowded --device cuda
+  --density D5 --style crowded --device cuda --require-cuda
 ```
 
 The output contains 8-bit YOLO images, 16-bit image masters, labels, per-scene JSON metadata, `manifest.json`, `manifest.csv`, and `data.yaml`.
@@ -62,5 +62,5 @@ For a smoke run, limit both the number of distribution groups and scenes per gro
 python -m pytorch_nearfield.generate_final_dataset \
   --output runs/pytorch_final_smoke --limit-groups 2 \
   --limit-per-group 1 --size 512 --samples-per-pixel 1 \
-  --guard-pixels 64 --device cpu --no-require-cuda
+  --guard-pixels 64 --device cpu
 ```
