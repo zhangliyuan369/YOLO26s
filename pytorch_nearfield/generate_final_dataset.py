@@ -9,19 +9,21 @@ import time
 import torch
 
 from .config import make_scene_config
+from .device import resolve_device
 from .generate_dataset import _save_gray, _sha256, _write_labels
 from .renderer import render_scene
 
 
 DISTRIBUTION = (
-    ("train", "D2", 40), ("train", "D3", 70), ("train", "D4", 120),
-    ("train", "D5", 130), ("train", "D6", 80), ("train", "D7", 40),
-    ("train", "D8", 20),
-    ("val", "D3", 10), ("val", "D4", 20), ("val", "D5", 25),
-    ("val", "D6", 20), ("val", "D7", 15), ("val", "D8", 10),
-    ("test_standard", "D2", 40), ("test_standard", "D3", 60),
-    ("test_hard", "D4", 15), ("test_hard", "D5", 25), ("test_hard", "D6", 25),
-    ("test_hard", "D7", 20), ("test_hard", "D8", 10), ("test_hard", "D9", 5),
+    # Half-size profile: 250 train + 50 val + 50 standard test + 50 hard test = 400.
+    ("train", "D2", 20), ("train", "D3", 35), ("train", "D4", 60),
+    ("train", "D5", 65), ("train", "D6", 40), ("train", "D7", 20),
+    ("train", "D8", 10),
+    ("val", "D3", 5), ("val", "D4", 10), ("val", "D5", 13),
+    ("val", "D6", 10), ("val", "D7", 7), ("val", "D8", 5),
+    ("test_standard", "D2", 20), ("test_standard", "D3", 30),
+    ("test_hard", "D4", 8), ("test_hard", "D5", 12), ("test_hard", "D6", 12),
+    ("test_hard", "D7", 10), ("test_hard", "D8", 5), ("test_hard", "D9", 3),
 )
 
 
@@ -36,7 +38,7 @@ def _write_yaml(root: Path, name: str, test_folder: str) -> None:
 
 
 def generate(args: argparse.Namespace) -> Path:
-    device = args.device if args.device != "cuda" or torch.cuda.is_available() else "cpu"
+    device = resolve_device(args.device, require_cuda=args.require_cuda)
     root = args.output
     for split in ("train", "val", "test_standard", "test_hard"):
         for folder in ("images", "images16", "labels", "metadata"):
@@ -105,7 +107,7 @@ def generate(args: argparse.Namespace) -> Path:
         for row in manifest:
             writer.writerow({key: row.get(key, "") for key in fields})
     spec = {
-        "profile": "pytorch_nearfield_v1",
+        "profile": "pytorch_nearfield_v2_gpu_half",
         "generated_records": len(manifest),
         "requested_distribution": [{"split": s, "density": d, "count": c} for s, d, c in DISTRIBUTION],
         "size": args.size,
@@ -127,6 +129,7 @@ def main() -> None:
     parser.add_argument("--samples-per-pixel", type=int, default=2)
     parser.add_argument("--guard-pixels", type=int, default=256)
     parser.add_argument("--device", default="cuda")
+    parser.add_argument("--require-cuda", action="store_true", help="fail instead of silently falling back to CPU")
     parser.add_argument("--max-attempts-per-scene", type=int, default=24)
     parser.add_argument("--limit-groups", type=int, default=0, help="Generate only the first N distribution groups for smoke tests")
     parser.add_argument("--limit-per-group", type=int, default=0, help="Cap scenes per selected group for smoke tests")
