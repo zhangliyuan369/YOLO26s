@@ -12,12 +12,13 @@ python -m pip install -r pytorch_nearfield/requirements.txt
 python -m pytorch_nearfield.generate_dataset \
   --output runs/pytorch_smoke --scenes 4 --size 512 \
   --samples-per-pixel 1 --guard-pixels 64 --density D3 \
-  --style mixed --device cuda
+  --style mixed --device cuda --require-cuda
 python -m pytorch_nearfield.validate_dataset runs/pytorch_smoke
 ```
 
-Use a CUDA-enabled PyTorch build for GPU execution. The renderer falls back to
-CPU when CUDA is requested but unavailable.
+Use a CUDA-enabled PyTorch build for GPU execution. Production commands pass
+`--require-cuda`, so a CPU-only PyTorch installation fails before generating a
+misleading CPU dataset.
 
 ## Production generation
 
@@ -25,7 +26,7 @@ CPU when CUDA is requested but unavailable.
 python -m pytorch_nearfield.generate_dataset \
   --output runs/pytorch_dense_v1 --scenes 100 --size 2048 \
   --samples-per-pixel 2 --guard-pixels 256 --density D5 \
-  --style crowded --device cuda
+  --style crowded --device cuda --require-cuda
 ```
 
 The Python renderer is validated against the MATLAB implementation on a fixed
@@ -33,6 +34,8 @@ golden set before using it for benchmark claims. Ring label extents are based on
 a Fresnel support estimate and still require calibration against measured
 near-field images.
 
-For the full MATLAB-style train, validation, standard-test and hard-test quota,
-use `pytorch_nearfield.generate_final_dataset`. The `--limit-groups` and
-`--limit-per-group` options provide a small smoke run before a full GPU batch.
+The final profile is the half-size 400-parent-image split: 250 train, 50
+validation, 50 standard test and 50 hard test. Use
+`pytorch_nearfield.generate_final_dataset` with `--device cuda --require-cuda`.
+The `--limit-groups` and `--limit-per-group` options provide a small smoke run
+before a full GPU batch.
