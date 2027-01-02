@@ -11,7 +11,7 @@ The ring label extent is a Fresnel-support estimate. It must be calibrated again
 python -m pip install -r pytorch_nearfield/requirements.txt
 ```
 
-Use a CUDA-enabled PyTorch build for GPU generation. The renderer falls back to CPU when `--device cuda` is requested without CUDA.
+Use a CUDA-enabled PyTorch build for GPU generation. Production commands include `--require-cuda`, so a CPU-only install fails immediately instead of silently producing a CPU dataset.
 
 ## Smoke test
 
@@ -19,7 +19,7 @@ Use a CUDA-enabled PyTorch build for GPU generation. The renderer falls back to 
 python -m pytorch_nearfield.generate_dataset \
   --output runs/pytorch_smoke \
   --scenes 4 --size 512 --samples-per-pixel 1 --guard-pixels 64 \
-  --density D3 --style mixed --device cuda
+  --density D3 --style mixed --device cuda --require-cuda
 python -m pytorch_nearfield.validate_dataset runs/pytorch_smoke
 ```
 
@@ -48,12 +48,12 @@ The PyTorch implementation should be treated as equivalent only after these chec
 
 ## Full density-stratified dataset
 
-The complete MATLAB-style split distribution is available from the final entry point:
+The half-size final profile contains 400 parent images: 250 train, 50 validation, 50 standard test and 50 hard test. The complete density-stratified split distribution is available from the final entry point:
 
 ```bash
 python -m pytorch_nearfield.generate_final_dataset \
   --output runs/pytorch_final_v1 --size 2048 \
-  --samples-per-pixel 2 --guard-pixels 256 --device cuda
+  --samples-per-pixel 2 --guard-pixels 256 --device cuda --require-cuda
 ```
 
 For a smoke run, limit both the number of distribution groups and scenes per group:
@@ -62,5 +62,5 @@ For a smoke run, limit both the number of distribution groups and scenes per gro
 python -m pytorch_nearfield.generate_final_dataset \
   --output runs/pytorch_final_smoke --limit-groups 2 \
   --limit-per-group 1 --size 512 --samples-per-pixel 1 \
-  --guard-pixels 64 --device cpu
+  --guard-pixels 64 --device cpu --no-require-cuda
 ```
